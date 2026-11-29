@@ -82,7 +82,7 @@ Obtain Approach Chart Files
   from Germany's official `AIP <https://aip.dfs.de/basicAIP>`_, as provided by
   `DFS Deutsche Flugsicherung GmbH <https://www.dfs.de/homepage>`_.
 
-- `GeoRef Tool <https://georefsite.onrender.com/>`_ is a free, web-based
+- `GeoRef Tool <https://hangarnorth.de/pilot-tools/georefsetter/>`_ is a free, web-based
   application that allows users to upload an image (e.g., aerodrome charts,
   approach plates) and manually georeference it by assigning reference points.
   The tool then generates a GeoTIFF file that can be imported into **Enroute
@@ -90,7 +90,7 @@ Obtain Approach Chart Files
   and navigators to integrate custom maps with accurate geographic positioning,
   enhancing situational awareness during flight planning and navigation.
 
-  For more details, visit the `GeoRef Tool Website <https://georefsite.onrender.com/>`_.
+  For more details, visit the `GeoRef Tool Website <https://hangarnorth.de/pilot-tools/georefsetter/>`_.
 
 Please get in touch with us if you are aware of other data sources. We will be
 glad to list them here.
