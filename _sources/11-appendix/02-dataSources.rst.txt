@@ -49,80 +49,94 @@ For simplicity, our maps are divided into "Class 1" and "Class 2".
 
 Below is a complete list of the maps that we offer.
 
-=================== ============== =======
-Continent           Region         Class
-=================== ============== =======
-Africa              Algeria        Class 2
-Africa              Botswana       Class 2
-Africa              Canary Islands Class 1
-Africa              Kenya          Class 2
-Africa              Madagascar     Class 2
-Africa              Malawi         Class 2
-Africa              Mauritius      Class 2
-Africa              Morocco        Class 2
-Africa              Namibia        Class 1
-Africa              Réunion        Class 2
-Africa              South Africa   Class 1
-Africa              Tunisia        Class 2
-Asia                Bahrain        Class 2
-Asia                Brunei         Class 2
-Asia                Japan          Class 2
-Asia                Laos           Class 2
-Asia                Malaysia       Class 2
-Asia                Nepal          Class 2
-Asia                Qatar          Class 2
-Asia                Sri Lanka      Class 2
-Asia                Thailand       Class 2
-Asia                Unit. Emirates Class 2
-Australia Oceanica  Australia      Class 2
-Australia Oceanica  New Zealand    Class 2
-Australia Oceanica  Vanuatu        Class 2
-Europe              Albania        Class 2
-Europe              Austria        Class 1
-Europe              Belgium        Class 1
-Europe              Bosnia and H.  Class 2
-Europe              Bulgaria       Class 1
-Europe              Croatia        Class 1
-Europe              Cyprus         Class 2
-Europe              Czech Republic Class 1
-Europe              Denmark        Class 1
-Europe              Estonia        Class 2
-Europe              Finland        Class 1
-Europe              France         Class 2
-Europe              Germany        Class 1
-Europe              Great Britain  Class 1
-Europe              Greece         Class 1
-Europe              Hungary        Class 1
-Europe              Iceland        Class 2
-Europe              Ireland        Class 2
-Europe              Italy          Class 1
-Europe              Latvia         Class 2
-Europe              Liechtenstein  Class 2
-Europe              Lithuania      Class 2
-Europe              Luxembourg     Class 2
-Europe              Malta          Class 2
-Europe              Moldova        Class 2
-Europe              Montenegro     Class 2
-Europe              Netherlands    Class 1
-Europe              North. Ireland Class 1
-Europe              Norway         Class 2
-Europe              Poland         Class 1
-Europe              Portugal       Class 2
-Europe              Romania        Class 1
-Europe              Serbia         Class 2
-Europe              Slovakia       Class 1
-Europe              Slovenia       Class 1
-Europe              Spain          Class 2
-Europe              Sweden         Class 1
-Europe              Switzerland    Class 1
-Europe              Turkey         Class 2
-North America       Canada         Class 2
-North America       United States  Class 2
-South America       Argentina      Class 2
-South America       Brazil         Class 2
-South America       Colombia       Class 2
-South America       Falkland Is.   Class 2
-=================== ============== =======
+================== ====================== =======
+Continent          Region                 Class
+================== ====================== =======
+Africa             Algeria                Class 2
+Africa             Botswana               Class 2
+Africa             Canary Islands         Class 2
+Africa             Kenya                  Class 2
+Africa             Madagascar             Class 2
+Africa             Malawi                 Class 2
+Africa             Mauritius              Class 2
+Africa             Morocco                Class 2
+Africa             Mozambique             Class 2
+Africa             Namibia                Class 1
+Africa             Réunion                Class 2
+Africa             South Africa           Class 1
+Africa             Tunisia                Class 2
+Asia               Bahrain                Class 2
+Asia               Brunei                 Class 2
+Asia               Japan                  Class 2
+Asia               Laos                   Class 2
+Asia               Malaysia               Class 2
+Asia               Nepal                  Class 2
+Asia               Pakistan               Class 2
+Asia               Philippines            Class 2
+Asia               Qatar                  Class 2
+Asia               Saudi Arabia           Class 2
+Asia               Sri Lanka              Class 2
+Asia               Thailand               Class 2
+Asia               United Arab Emirates   Class 2
+Australia Oceanica Australia              Class 2
+Australia Oceanica French Polynesia       Class 2
+Australia Oceanica New Caledonia          Class 2
+Australia Oceanica New Zealand            Class 2
+Australia Oceanica Vanuatu                Class 2
+Europe             Albania                Class 2
+Europe             Austria                Class 1
+Europe             Belgium                Class 1
+Europe             Bosnia and Herzegovina Class 2
+Europe             Bulgaria               Class 1
+Europe             Croatia                Class 1
+Europe             Cyprus                 Class 2
+Europe             Czech Republic         Class 1
+Europe             Denmark                Class 1
+Europe             Estonia                Class 2
+Europe             Finland                Class 1
+Europe             France                 Class 1
+Europe             Germany                Class 1
+Europe             Great Britain          Class 2
+Europe             Greece                 Class 1
+Europe             Hungary                Class 1
+Europe             Iceland                Class 2
+Europe             Ireland                Class 2
+Europe             Italy                  Class 1
+Europe             Latvia                 Class 2
+Europe             Liechtenstein          Class 2
+Europe             Lithuania              Class 2
+Europe             Luxembourg             Class 2
+Europe             Malta                  Class 2
+Europe             Moldova                Class 2
+Europe             Montenegro             Class 2
+Europe             Netherlands            Class 1
+Europe             North Macedonia        Class 2
+Europe             Northern Ireland       Class 2
+Europe             Norway                 Class 2
+Europe             Poland                 Class 1
+Europe             Portugal               Class 2
+Europe             Romania                Class 1
+Europe             Serbia                 Class 2
+Europe             Slovakia               Class 1
+Europe             Slovenia               Class 1
+Europe             Spain                  Class 2
+Europe             Sweden                 Class 1
+Europe             Switzerland            Class 1
+Europe             Turkey                 Class 2
+North America      Canada East            Class 2
+North America      Canada North           Class 2
+North America      Canada West            Class 2
+North America      USA Midwest            Class 2
+North America      USA Northeast          Class 2
+North America      USA Pacific            Class 2
+North America      USA South              Class 2
+North America      USA West               Class 2
+South America      Argentina              Class 2
+South America      Brazil                 Class 2
+South America      Colombia               Class 2
+South America      Falkland Islands       Class 2
+South America      Uruguay                Class 2
+================== ====================== =======
 
 
 .. _rasterData:
