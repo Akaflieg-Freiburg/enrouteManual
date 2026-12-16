@@ -172,13 +172,14 @@ with every AIRAC cycle:
 
 Official charts by national agencies:
 
-- France, ICAO chart 1:500,000 provided by the `Service de l'Information
-  Aéronautique (SIA) <https://www.sia.aviation-civile.gouv.fr/>`__
-- Switzerland, Digital Glider Map provided by the `Federal Office of Topography
-  swisstopo <https://www.swisstopo.admin.ch/en/digital-glider-map>`__
-- Switzerland, Digital Aeronautical Chart ICAO provided by the `Federal Office
-  of Topography swisstopo
-  <https://www.swisstopo.admin.ch/en/digital-aeronautical-chart-icao>`__
+- France ICAO Chart: the ICAO chart 1:500,000, provided by the `Service de
+  l'Information Aéronautique (SIA) <https://www.sia.aviation-civile.gouv.fr/>`__
+- Switzerland Glider Chart: the `Digital Glider Map
+  <https://www.swisstopo.admin.ch/en/digital-glider-map>`__, provided by the
+  Federal Office of Topography swisstopo
+- Switzerland ICAO Chart: the `Digital Aeronautical Chart ICAO
+  <https://www.swisstopo.admin.ch/en/digital-aeronautical-chart-icao>`__,
+  provided by the Federal Office of Topography swisstopo
 
 The provider of a chart installed on your device is also named in the app: open
 the main menu, go to "Library/Maps and Data", tap on the chart and choose
