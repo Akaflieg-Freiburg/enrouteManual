@@ -26,7 +26,7 @@ Contributions
   received his PPL license in late 2024. Tom works as a development
   engineer for safety systems.
 - **Programming:** Markus Marks helped to implement the side view. Based
-  in southern Germany, Markus is an enthusiastic glider pilot software
+  in southern Germany, Markus is an enthusiastic glider pilot and software
   developer working in embedded systems.
 - **Programming:** Simon Schneider implemented the first working version
   of the side view.
