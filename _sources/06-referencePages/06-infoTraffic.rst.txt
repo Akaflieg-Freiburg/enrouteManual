@@ -5,7 +5,7 @@ Information/Traffic Data Receiver
 
 The page **Traffic Data Receiver** provides status information on the data
 connection between **Enroute Flight Navigation** and your traffic data receiver.
-To access the page, open the main menu and choose "Information/Traffic Data
+To access the page, open the main menu and choose "Information/Traffic
 Receiver."
 
 

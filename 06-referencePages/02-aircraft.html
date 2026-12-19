@@ -9,6 +9,7 @@
   <title>Aircraft &mdash; Enroute Flight Navigation  documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=62ed1f07" />
 
   
     <link rel="shortcut icon" href="../_static/de.akaflieg_freiburg.enroute.png"/>
@@ -20,8 +21,8 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Settings" href="03-settings.html" />
-    <link rel="prev" title="Route and Wind" href="09-routeAndWind.html" /> 
+    <link rel="next" title="Route and Wind" href="09-routeAndWind.html" />
+    <link rel="prev" title="Main Page and Moving Map" href="01-mainPage.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -57,7 +58,6 @@
 <ul class="current">
 <li class="toctree-l1 current"><a class="reference internal" href="../06-referencePages.html">User Interface: Pages</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="01-mainPage.html">Main Page and Moving Map</a></li>
-<li class="toctree-l2"><a class="reference internal" href="09-routeAndWind.html">Route and Wind</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">Aircraft</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#page-header">Page Header</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#page-body">Page Body</a><ul>
@@ -69,12 +69,21 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l2"><a class="reference internal" href="09-routeAndWind.html">Route and Wind</a></li>
+<li class="toctree-l2"><a class="reference internal" href="10-approachCharts.html">Approach Charts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="11-nearby.html">Nearby Waypoints</a></li>
+<li class="toctree-l2"><a class="reference internal" href="12-weather.html">Weather</a></li>
+<li class="toctree-l2"><a class="reference internal" href="13-aircraftLibrary.html">Library/Aircraft</a></li>
+<li class="toctree-l2"><a class="reference internal" href="14-routeLibrary.html">Library/Flight Routes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="15-mapsAndData.html">Library/Maps and Data</a></li>
+<li class="toctree-l2"><a class="reference internal" href="16-waypointLibrary.html">Library/Waypoints</a></li>
 <li class="toctree-l2"><a class="reference internal" href="03-settings.html">Settings</a></li>
 <li class="toctree-l2"><a class="reference internal" href="04-settingsDataConnections.html">Settings: Data Connections</a></li>
 <li class="toctree-l2"><a class="reference internal" href="05-infoSatNav.html">Information/SatNav Positioning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="06-infoTraffic.html">Information/Traffic Data Receiver</a></li>
 <li class="toctree-l2"><a class="reference internal" href="07-infoSensors.html">Information/Device Sensors</a></li>
 <li class="toctree-l2"><a class="reference internal" href="08-about.html">Information/About</a></li>
+<li class="toctree-l2"><a class="reference internal" href="17-bugReport.html">Bug Report</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../07-referenceDialogs.html">User Interface: Dialogs</a></li>
@@ -123,13 +132,20 @@
 aircraft. For convenience, you can save the current settings as a new aircraft
 in the aircraft library, and you can select an aircraft from the library to load
 its settings.</p>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="../_images/01-03-04-Aircraft.webp"><img alt="Aircraft Page" height="360" src="../_images/01-03-04-Aircraft.webp" width="240" />
+</a>
+<figcaption>
+<p><span class="caption-text">Aircraft Page</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+</figcaption>
+</figure>
 <section id="page-header">
 <h2>Page Header<a class="headerlink" href="#page-header" title="Link to this heading"></a></h2>
 <p>The three-dot-menu in the top right corner of the page header opens a menu with
 the following functions.</p>
 <dl class="simple">
-<dt>View Library…</dt><dd><p>Open the Aircraft Library Page, where you can select an aircraft from the
-library.</p>
+<dt>View Library…</dt><dd><p>Open the page <a class="reference internal" href="13-aircraftLibrary.html#aircraftlibrarypage"><span class="std std-ref">Library/Aircraft</span></a>, where you can select an aircraft
+from the library.</p>
 </dd>
 <dt>Save to library…</dt><dd><p>Save the current aircraft settings as a new aircraft in the aircraft library.</p>
 </dd>
@@ -236,7 +252,9 @@ time of arrival (ETA) for your route.</p>
 <dt>Descent</dt><dd><p>This speed is currently not used. It will be used in future versions to
 improve the accuracy of ETE and ETA calculations.</p>
 </dd>
-<dt>Minimum</dt><dd><p>This speed is used to determine whether your aircraft is flying or not.</p>
+<dt>Minimum</dt><dd><p>This speed is used to determine whether your aircraft is flying or not.  If
+you leave the field empty, the app assumes that you are flying when the ground
+speed exceeds 30 knots.</p>
 </dd>
 </dl>
 </section>
@@ -252,8 +270,8 @@ calculate a very rough estimate of the fuel required for your route.</p>
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="09-routeAndWind.html" class="btn btn-neutral float-left" title="Route and Wind" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="03-settings.html" class="btn btn-neutral float-right" title="Settings" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="01-mainPage.html" class="btn btn-neutral float-left" title="Main Page and Moving Map" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="09-routeAndWind.html" class="btn btn-neutral float-right" title="Route and Wind" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

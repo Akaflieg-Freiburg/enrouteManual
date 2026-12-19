@@ -54,7 +54,9 @@ scenario, do the following.
 4. The operating system will identify the file type and present you with a list
    of apps known to handle files of this type. Choose **Enroute Flight
    Navigation** from this list.
-5. **Enroute Flight Navigation** will open and import the file.
+5. **Enroute Flight Navigation** will open the file. Depending on the content, the
+   app will ask how to import the data. The section :ref:`importDialogs`
+   describes the dialogs.
 
 .. note:: TripKits are ZIP files with specialized content. Trying to open a
   TripKit file, some file management utilities will automatically unpack the ZIP
@@ -84,7 +86,9 @@ import files.
    the pages listed below.
 3. Open the three-dot-menu in the top right corner of the screen and choose the
    item "Import".  A file dialog will open.
-4. Select the file and click on the button "Import".
+4. Select the file and click on the button "Import". Depending on the content, the
+   app will ask how to import the data. The section :ref:`importDialogs`
+   describes the dialogs.
 
 .. note:: There are systems where the file dialog shows only files of one specific
    type. If you cannot see your file, look for a button or drop-down-menu in the
@@ -103,8 +107,8 @@ Route                 Garmin FPL  Flight Route (replaces current flight route)
 Route                 GeoJSON     Flight Route (replaces current flight route)
 Route                 GPX         Flight Route (replaces current flight route)
 Route                 MSFS PLN    Flight Route (replaces current flight route)
-Library/Route         GeoJSON     Flight Route (added to library)
-Library/Route         GPX         Flight Route (added to library)
+Library/Flight Routes GeoJSON     Flight Route (added to library)
+Library/Flight Routes GPX         Flight Route (added to library)
 Library/Maps and Data MBTILES     Raster Maps
 Library/Maps and Data MBTILES     Vector Maps
 Library/Maps and Data CUB         Airspace Data

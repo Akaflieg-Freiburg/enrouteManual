@@ -1,0 +1,184 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Waypoint to Route &mdash; Enroute Flight Navigation  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=62ed1f07" />
+
+  
+    <link rel="shortcut icon" href="../_static/de.akaflieg_freiburg.enroute.png"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="User Interface: Other Elements" href="../08-referenceItems.html" />
+    <link rel="prev" title="Import Dialogs" href="06-import.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Enroute Flight Navigation
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="../01-gettingStarted.html">Getting Started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../02-senseAndAvoid.html">Sense and Avoid</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../03-tutorialBasic.html">Basic Use</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../04-tutorialAdvanced.html">Advanced Use</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../05-additionalSoftware.html">Additional Software</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference Manual</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../06-referencePages.html">User Interface: Pages</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../07-referenceDialogs.html">User Interface: Dialogs</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="01-connectionInfo.html">Connection Info</a></li>
+<li class="toctree-l2"><a class="reference internal" href="02-metar.html">METAR and TAF Dialog</a></li>
+<li class="toctree-l2"><a class="reference internal" href="03-waypointDescription.html">Waypoint Description</a></li>
+<li class="toctree-l2"><a class="reference internal" href="04-waypointEditor.html">Waypoint Editor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="05-notam.html">NOTAM List</a></li>
+<li class="toctree-l2"><a class="reference internal" href="06-import.html">Import Dialogs</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Add Waypoint to Route</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#choose-a-waypoint-from-the-list">Choose a Waypoint from the List</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#enter-coordinates-manually">Enter Coordinates Manually</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#change-the-position-in-the-route">Change the Position in the Route</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../08-referenceItems.html">User Interface: Other Elements</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../09-referenceWorkflow.html">User Interface: Workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../10-referenceTechnology.html">Technology</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Appendix</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/01-troubleshooting.html">Known Issues and Troubleshooting</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/02-dataSources.html">Data Sources</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/03-license.html">Software and Data Licenses</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/04-privacy.html">Privacy Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/05-authors.html">Authors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/06-awards.html">Awards</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Enroute Flight Navigation</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../07-referenceDialogs.html">User Interface: Dialogs</a></li>
+      <li class="breadcrumb-item active">Add Waypoint to Route</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/07-referenceDialogs/07-addWaypoint.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="add-waypoint-to-route">
+<span id="addwaypointdialog"></span><h1>Add Waypoint to Route<a class="headerlink" href="#add-waypoint-to-route" title="Link to this heading"></a></h1>
+<p>This dialog adds a waypoint to the end of your flight route. To open the dialog,
+tap on the button “Add Waypoint” on the page <a class="reference internal" href="../06-referencePages/09-routeAndWind.html#routeandwindpage"><span class="std std-ref">Route and Wind</span></a>.</p>
+<figure class="align-center" id="id1">
+<a class="reference internal image-reference" href="../_images/02-02-03-AddWP.webp"><img alt="Dialog &quot;Add Waypoint to Route&quot;" height="360" src="../_images/02-02-03-AddWP.webp" width="240" />
+</a>
+<figcaption>
+<p><span class="caption-text">Dialog “Add Waypoint to Route”</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<section id="choose-a-waypoint-from-the-list">
+<h2>Choose a Waypoint from the List<a class="headerlink" href="#choose-a-waypoint-from-the-list" title="Link to this heading"></a></h2>
+<p>The list shows the waypoints from your
+<a class="reference internal" href="../06-referencePages/16-waypointLibrary.html#waypointlibrarypage"><span class="std std-ref">waypoint library</span></a>, followed by the airfields, navaids
+and reporting points from all installed aviation maps. Enter a few letters of the
+name or the ICAO code in the text field to narrow the list down. The section
+<a class="reference internal" href="../08-referenceItems/02-lists.html#listitems"><span class="std std-ref">Lists</span></a> explains the filter in more detail.</p>
+<p>Tap on an entry to add the waypoint to the route, or press the Return key to add
+the first waypoint in the list.</p>
+</section>
+<section id="enter-coordinates-manually">
+<h2>Enter Coordinates Manually<a class="headerlink" href="#enter-coordinates-manually" title="Link to this heading"></a></h2>
+<p>Tap on the link “enter coordinates manually” to add a point that is not contained
+in the list. The <a class="reference internal" href="04-waypointEditor.html#waypointeditordialog"><span class="std std-ref">Waypoint Editor</span></a> opens, where you can enter a name and
+the position of the point. The link is visible only while the text field is empty.</p>
+<p>The new point is added to the route only. To use it again later, open the
+three-dot-menu of the waypoint on the page <a class="reference internal" href="../06-referencePages/09-routeAndWind.html#routeandwindpage"><span class="std std-ref">Route and Wind</span></a> and choose “Add
+to waypoint library”.</p>
+</section>
+<section id="change-the-position-in-the-route">
+<h2>Change the Position in the Route<a class="headerlink" href="#change-the-position-in-the-route" title="Link to this heading"></a></h2>
+<p>New waypoints are always added to the end of the route. Drag the waypoint to its
+intended position afterwards, as described in the section
+<a class="reference internal" href="../06-referencePages/09-routeAndWind.html#routeandwindpage"><span class="std std-ref">Route and Wind</span></a>. Alternatively, find the point in the moving map and use
+the item “Insert” in the <a class="reference internal" href="03-waypointDescription.html#waypointdescriptiondialog"><span class="std std-ref">Waypoint Description</span></a>.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="06-import.html" class="btn btn-neutral float-left" title="Import Dialogs" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../08-referenceItems.html" class="btn btn-neutral float-right" title="User Interface: Other Elements" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2024, Stefan Kebekus.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

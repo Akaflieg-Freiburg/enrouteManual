@@ -1,0 +1,253 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waypoint Description &mdash; Enroute Flight Navigation  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=62ed1f07" />
+
+  
+    <link rel="shortcut icon" href="../_static/de.akaflieg_freiburg.enroute.png"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Waypoint Editor" href="04-waypointEditor.html" />
+    <link rel="prev" title="METAR and TAF Dialog" href="02-metar.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Enroute Flight Navigation
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="../01-gettingStarted.html">Getting Started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../02-senseAndAvoid.html">Sense and Avoid</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../03-tutorialBasic.html">Basic Use</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../04-tutorialAdvanced.html">Advanced Use</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../05-additionalSoftware.html">Additional Software</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference Manual</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../06-referencePages.html">User Interface: Pages</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../07-referenceDialogs.html">User Interface: Dialogs</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="01-connectionInfo.html">Connection Info</a></li>
+<li class="toctree-l2"><a class="reference internal" href="02-metar.html">METAR and TAF Dialog</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Waypoint Description</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#weather-and-notams">Weather and NOTAMs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#description">Description</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#airspaces">Airspaces</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#approach-charts-and-satellite-view">Approach Charts and Satellite View</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#buttons">Buttons</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="04-waypointEditor.html">Waypoint Editor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="05-notam.html">NOTAM List</a></li>
+<li class="toctree-l2"><a class="reference internal" href="06-import.html">Import Dialogs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="07-addWaypoint.html">Add Waypoint to Route</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../08-referenceItems.html">User Interface: Other Elements</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../09-referenceWorkflow.html">User Interface: Workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../10-referenceTechnology.html">Technology</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Appendix</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/01-troubleshooting.html">Known Issues and Troubleshooting</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/02-dataSources.html">Data Sources</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/03-license.html">Software and Data Licenses</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/04-privacy.html">Privacy Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/05-authors.html">Authors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/06-awards.html">Awards</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Enroute Flight Navigation</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../07-referenceDialogs.html">User Interface: Dialogs</a></li>
+      <li class="breadcrumb-item active">Waypoint Description</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/07-referenceDialogs/03-waypointDescription.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="waypoint-description">
+<span id="waypointdescriptiondialog"></span><h1>Waypoint Description<a class="headerlink" href="#waypoint-description" title="Link to this heading"></a></h1>
+<p>This dialog shows what <strong>Enroute Flight Navigation</strong> knows about a point: the
+facility itself, the current weather, NOTAMs and the airspaces above it. There
+are several ways to open the dialog.</p>
+<ul class="simple">
+<li><p>Double-tap or tap-and-hold anywhere in the moving map.</p></li>
+<li><p>Tap on an entry in the page <a class="reference internal" href="../06-referencePages/11-nearby.html#nearbypage"><span class="std std-ref">Nearby Waypoints</span></a> or <a class="reference internal" href="../06-referencePages/16-waypointLibrary.html#waypointlibrarypage"><span class="std std-ref">Library/Waypoints</span></a>.</p></li>
+</ul>
+<figure class="align-center" id="id1">
+<a class="reference internal image-reference" href="../_images/01-03-03-EDFEinfo.webp"><img alt="Waypoint Description for the EDFE Airport" height="360" src="../_images/01-03-03-EDFEinfo.webp" width="240" />
+</a>
+<figcaption>
+<p><span class="caption-text">Waypoint Description for the EDFE Airport</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>The title shows the name of the point. If your position is known, the line below
+the title shows a <a class="reference internal" href="../08-referenceItems/01-directionItem.html#directionitem"><span class="std std-ref">direction summary</span></a>.</p>
+<section id="weather-and-notams">
+<h2>Weather and NOTAMs<a class="headerlink" href="#weather-and-notams" title="Link to this heading"></a></h2>
+<p>If a METAR or a TAF is available for the point, a colored box shows a summary.
+Tap on the link in the box to open the <a class="reference internal" href="02-metar.html#metardialog"><span class="std std-ref">METAR and TAF Dialog</span></a>.</p>
+<p>If NOTAMs are available, or if the app has no current NOTAM data for the point, a
+yellow box is shown. Tap on “full report” to open the <a class="reference internal" href="05-notam.html#notamdialog"><span class="std std-ref">NOTAM List</span></a>.</p>
+</section>
+<section id="description">
+<h2>Description<a class="headerlink" href="#description" title="Link to this heading"></a></h2>
+<p>The dialog lists the following data, to the extent known.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Code</p></th>
+<th class="head"><p>Meaning</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>ID</p></td>
+<td><p>ICAO code or identifier, with Morse code for navaids.</p></td>
+</tr>
+<tr class="row-odd"><td><p>INF</p></td>
+<td><p>Information frequencies, such as ATIS.</p></td>
+</tr>
+<tr class="row-even"><td><p>COM</p></td>
+<td><p>Communication frequencies.</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAV</p></td>
+<td><p>Navaids and their frequencies.</p></td>
+</tr>
+<tr class="row-even"><td><p>OTH</p></td>
+<td><p>Other frequencies.</p></td>
+</tr>
+<tr class="row-odd"><td><p>RWY</p></td>
+<td><p>Runways, with dimensions, surface and direction.</p></td>
+</tr>
+<tr class="row-even"><td><p>ELEV</p></td>
+<td><p>Elevation above mean sea level.</p></td>
+</tr>
+<tr class="row-odd"><td><p>NOTE</p></td>
+<td><p>Your own notes, for waypoints from the waypoint library.</p></td>
+</tr>
+<tr class="row-even"><td><p>VAR</p></td>
+<td><p>Magnetic variation.</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="airspaces">
+<h2>Airspaces<a class="headerlink" href="#airspaces" title="Link to this heading"></a></h2>
+<p>The next section lists the airspaces at the given point. Every entry shows the
+class or type of the airspace in the same style as the moving map, followed by
+the name and by the upper and lower limits. Two limits separated by a slash, such
+as “FL 115 / 3000 AGL,” indicate that a second limit applies.</p>
+</section>
+<section id="approach-charts-and-satellite-view">
+<h2>Approach Charts and Satellite View<a class="headerlink" href="#approach-charts-and-satellite-view" title="Link to this heading"></a></h2>
+<p>If approach charts are installed that cover the point, the dialog shows one
+button for each chart. Tap on the button to show the chart in the moving map.</p>
+<p>The button “Satellite View” opens a satellite image of the point in Google Earth
+or Google Maps. Since this involves an external service, the app asks for your
+consent first.</p>
+</section>
+<section id="buttons">
+<h2>Buttons<a class="headerlink" href="#buttons" title="Link to this heading"></a></h2>
+<dl>
+<dt>Route</dt><dd><p>Opens a menu that allows using the point in your flight route.</p>
+<dl class="simple">
+<dt>Direct</dt><dd><p>Replace the current route by a route that leads from your position directly
+to the point. This entry is only available if your position is known.</p>
+</dd>
+<dt>Append</dt><dd><p>Add the point to the end of the route.</p>
+</dd>
+<dt>Insert</dt><dd><p>Insert the point into the route where the detour is shortest. This entry is
+only available if the route has at least two waypoints.</p>
+</dd>
+<dt>Remove</dt><dd><p>Remove the point from the route.</p>
+</dd>
+</dl>
+</dd>
+<dt>Library</dt><dd><p>Opens a menu that allows adding the point to your
+<a class="reference internal" href="../06-referencePages/16-waypointLibrary.html#waypointlibrarypage"><span class="std std-ref">waypoint library</span></a>, or to edit or remove a point
+that is already in the library. The button is disabled for airfields, navaids
+and reporting points, because these are already contained in the aviation maps.</p>
+</dd>
+</dl>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="02-metar.html" class="btn btn-neutral float-left" title="METAR and TAF Dialog" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="04-waypointEditor.html" class="btn btn-neutral float-right" title="Waypoint Editor" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2024, Stefan Kebekus.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

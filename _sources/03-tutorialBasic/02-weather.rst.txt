@@ -5,9 +5,7 @@ Check Weather
 nearby airfields along your route.  The data is updated frequently, provided
 that an internet connection is available.  To check weather, open the main menu
 and choose the item "Weather".  The weather information comes from the "Aviation
-Weather Center", a website of the US government.  When you open the page for the
-first time, **Enroute Flight Navigation** asks for your permission to access
-that site.
+Weather Center", a website of the US government.
 
 .. warning::
 
@@ -86,11 +84,12 @@ The footer of the page shows the following data.
 * Remaining time until sunset
 
 
-Refresh Button
+Manual Updates
 --------------
 
-The refresh button in the title bar at the top right of the page allows checking
-for updates of METAR and TAF data.  **Enroute Flight Navigation** checks for
-updates at regular intervals, so that there is no need to trigger an update
-manually.  The refresh button might however be useful to force an update in
-settings where the device had no internet connection for a while.
+**Enroute Flight Navigation** checks for updates of METAR and TAF data at regular
+intervals, so that there is no need to trigger an update manually.  If the device
+had no internet connection for a while, it might however be useful to force an
+update.  To do so, scroll to the top of the list and pull the list down.
+
+The section :ref:`weatherPage` describes the page in full detail.

@@ -9,6 +9,7 @@
   <title>Route and Wind &mdash; Enroute Flight Navigation  documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=62ed1f07" />
 
   
     <link rel="shortcut icon" href="../_static/de.akaflieg_freiburg.enroute.png"/>
@@ -20,8 +21,8 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Aircraft" href="02-aircraft.html" />
-    <link rel="prev" title="Main Page and Moving Map" href="01-mainPage.html" /> 
+    <link rel="next" title="Approach Charts" href="10-approachCharts.html" />
+    <link rel="prev" title="Aircraft" href="02-aircraft.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -57,6 +58,7 @@
 <ul class="current">
 <li class="toctree-l1 current"><a class="reference internal" href="../06-referencePages.html">User Interface: Pages</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="01-mainPage.html">Main Page and Moving Map</a></li>
+<li class="toctree-l2"><a class="reference internal" href="02-aircraft.html">Aircraft</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">Route and Wind</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#page-header">Page Header</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#page-body-route-tab">Page Body: Route Tab</a><ul>
@@ -66,13 +68,20 @@
 <li class="toctree-l3"><a class="reference internal" href="#page-body-wind-tab">Page Body: Wind Tab</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="02-aircraft.html">Aircraft</a></li>
+<li class="toctree-l2"><a class="reference internal" href="10-approachCharts.html">Approach Charts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="11-nearby.html">Nearby Waypoints</a></li>
+<li class="toctree-l2"><a class="reference internal" href="12-weather.html">Weather</a></li>
+<li class="toctree-l2"><a class="reference internal" href="13-aircraftLibrary.html">Library/Aircraft</a></li>
+<li class="toctree-l2"><a class="reference internal" href="14-routeLibrary.html">Library/Flight Routes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="15-mapsAndData.html">Library/Maps and Data</a></li>
+<li class="toctree-l2"><a class="reference internal" href="16-waypointLibrary.html">Library/Waypoints</a></li>
 <li class="toctree-l2"><a class="reference internal" href="03-settings.html">Settings</a></li>
 <li class="toctree-l2"><a class="reference internal" href="04-settingsDataConnections.html">Settings: Data Connections</a></li>
 <li class="toctree-l2"><a class="reference internal" href="05-infoSatNav.html">Information/SatNav Positioning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="06-infoTraffic.html">Information/Traffic Data Receiver</a></li>
 <li class="toctree-l2"><a class="reference internal" href="07-infoSensors.html">Information/Device Sensors</a></li>
 <li class="toctree-l2"><a class="reference internal" href="08-about.html">Information/About</a></li>
+<li class="toctree-l2"><a class="reference internal" href="17-bugReport.html">Bug Report</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../07-referenceDialogs.html">User Interface: Dialogs</a></li>
@@ -129,8 +138,8 @@ the tab bar below the page header.</p>
 the following functions. Except for “View Library…,” all entries are disabled
 while the route is empty or while the “Wind” tab is selected.</p>
 <dl class="simple">
-<dt>View Library…</dt><dd><p>Open the Route Library Page, where you can select a route that you have saved
-earlier.</p>
+<dt>View Library…</dt><dd><p>Open the page <a class="reference internal" href="14-routeLibrary.html#routelibrarypage"><span class="std std-ref">Library/Flight Routes</span></a>, where you can select a route that you
+have saved earlier.</p>
 </dd>
 <dt>Save to library…</dt><dd><p>Save the current route to the route library for future use.</p>
 </dd>
@@ -205,8 +214,9 @@ user-defined waypoints that are not yet contained in the library.</p>
 <p>At the bottom of the tab, a summary line shows the total distance, the estimated
 time en route, and the estimated fuel consumption for the whole route. The
 estimates depend on the aircraft data and on the wind; if either is incomplete,
-the summary explains what is missing. The button “Add Waypoint” opens a dialog
-that lets you append a further waypoint to the route.</p>
+the summary explains what is missing. The button “Add Waypoint” opens the
+dialog <a class="reference internal" href="../07-referenceDialogs/07-addWaypoint.html#addwaypointdialog"><span class="std std-ref">Add Waypoint to Route</span></a>, which lets you append a further waypoint to the
+route.</p>
 <section id="reordering-waypoints">
 <h3>Reordering Waypoints<a class="headerlink" href="#reordering-waypoints" title="Link to this heading"></a></h3>
 <p>To change the order of the waypoints, press the drag handle <a class="reference internal" href="../_images/ic_drag_handle.webp"><img alt="drag" src="../_images/ic_drag_handle.webp" style="height: 1.7ex;" /></a> of a waypoint
@@ -251,8 +261,8 @@ of <strong>Enroute Flight Navigation</strong>.</p>
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="01-mainPage.html" class="btn btn-neutral float-left" title="Main Page and Moving Map" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="02-aircraft.html" class="btn btn-neutral float-right" title="Aircraft" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="02-aircraft.html" class="btn btn-neutral float-left" title="Aircraft" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="10-approachCharts.html" class="btn btn-neutral float-right" title="Approach Charts" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

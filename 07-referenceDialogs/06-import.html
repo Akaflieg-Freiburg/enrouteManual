@@ -1,0 +1,241 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Import Dialogs &mdash; Enroute Flight Navigation  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=62ed1f07" />
+
+  
+    <link rel="shortcut icon" href="../_static/de.akaflieg_freiburg.enroute.png"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Add Waypoint to Route" href="07-addWaypoint.html" />
+    <link rel="prev" title="NOTAM List" href="05-notam.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Enroute Flight Navigation
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="../01-gettingStarted.html">Getting Started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../02-senseAndAvoid.html">Sense and Avoid</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../03-tutorialBasic.html">Basic Use</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../04-tutorialAdvanced.html">Advanced Use</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../05-additionalSoftware.html">Additional Software</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference Manual</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../06-referencePages.html">User Interface: Pages</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../07-referenceDialogs.html">User Interface: Dialogs</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="01-connectionInfo.html">Connection Info</a></li>
+<li class="toctree-l2"><a class="reference internal" href="02-metar.html">METAR and TAF Dialog</a></li>
+<li class="toctree-l2"><a class="reference internal" href="03-waypointDescription.html">Waypoint Description</a></li>
+<li class="toctree-l2"><a class="reference internal" href="04-waypointEditor.html">Waypoint Editor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="05-notam.html">NOTAM List</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Import Dialogs</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#route-or-waypoint-library">Route or Waypoint Library</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#flight-routes">Flight Routes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#waypoints">Waypoints</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#maps-and-airspace-data">Maps and Airspace Data</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#approach-charts">Approach Charts</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#error-messages">Error Messages</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="07-addWaypoint.html">Add Waypoint to Route</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../08-referenceItems.html">User Interface: Other Elements</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../09-referenceWorkflow.html">User Interface: Workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../10-referenceTechnology.html">Technology</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Appendix</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/01-troubleshooting.html">Known Issues and Troubleshooting</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/02-dataSources.html">Data Sources</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/03-license.html">Software and Data Licenses</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/04-privacy.html">Privacy Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/05-authors.html">Authors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../11-appendix/06-awards.html">Awards</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Enroute Flight Navigation</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../07-referenceDialogs.html">User Interface: Dialogs</a></li>
+      <li class="breadcrumb-item active">Import Dialogs</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/07-referenceDialogs/06-import.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="import-dialogs">
+<span id="importdialogs"></span><h1>Import Dialogs<a class="headerlink" href="#import-dialogs" title="Link to this heading"></a></h1>
+<p>When you open a file with <strong>Enroute Flight Navigation</strong>, the app looks at the
+content of the file and decides what to do with it. In most cases, it asks a
+question before it imports the data. This section describes the dialogs. The
+section <a class="reference internal" href="../09-referenceWorkflow/01-share.html#importdata"><span class="std std-ref">Import Data</span></a> explains how to open a file and lists the supported
+file formats.</p>
+<section id="route-or-waypoint-library">
+<h2>Route or Waypoint Library<a class="headerlink" href="#route-or-waypoint-library" title="Link to this heading"></a></h2>
+<p>GPX files and many GeoJSON files contain a list of waypoints, but do not say what
+the list is meant for. In that case, the app asks.</p>
+<figure class="align-center" id="id1">
+<a class="reference internal image-reference" href="../_images/06-06-01-Import.webp"><img alt="Dialog &quot;Import Waypoint Data&quot;" height="360" src="../_images/06-06-01-Import.webp" width="240" />
+</a>
+<figcaption>
+<p><span class="caption-text">Dialog “Import Waypoint Data”</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<dl class="simple">
+<dt>Route</dt><dd><p>Use the waypoints as your current flight route, in the order in which they
+appear in the file.</p>
+</dd>
+<dt>Library</dt><dd><p>Add the waypoints to your <a class="reference internal" href="../06-referencePages/16-waypointLibrary.html#waypointlibrarypage"><span class="std std-ref">waypoint library</span></a>.</p>
+</dd>
+<dt>Abort</dt><dd><p>Do not import the file.</p>
+</dd>
+</dl>
+</section>
+<section id="flight-routes">
+<h2>Flight Routes<a class="headerlink" href="#flight-routes" title="Link to this heading"></a></h2>
+<p>An imported route replaces the current route. If the current route is not empty,
+the app asks for confirmation first.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The current route cannot be restored once it has been overwritten. If
+you would like to keep it, choose “No,” save the route to the
+<a class="reference internal" href="../06-referencePages/14-routeLibrary.html#routelibrarypage"><span class="std std-ref">flight route library</span></a> and import the file again.</p>
+</div>
+</section>
+<section id="waypoints">
+<h2>Waypoints<a class="headerlink" href="#waypoints" title="Link to this heading"></a></h2>
+<p>Waypoints are added to the waypoint library; existing waypoints are never
+overwritten. Check the item “Skip over waypoints that already exist in the
+library” to avoid duplicates when you import a newer version of a file that you
+have imported before.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The app compares positions, not names. If the item is checked, the app
+skips every waypoint that is less than 2 km away from a waypoint that is
+already in the library. Leave the item unchecked if your file contains
+waypoints that are close to one another.</p>
+</div>
+</section>
+<section id="maps-and-airspace-data">
+<h2>Maps and Airspace Data<a class="headerlink" href="#maps-and-airspace-data" title="Link to this heading"></a></h2>
+<p>For raster maps, vector maps and airspace data, the app asks you to enter a name.
+The data appears under this name on the page
+<a class="reference internal" href="../06-referencePages/15-mapsAndData.html#mapsanddatapage"><span class="std std-ref">Map and Data Library</span></a>.</p>
+<p>If you have already imported a map of the same kind under the same name, the app
+asks before it replaces the old map. This is the easiest way to update a map or
+airspace data. Choose “No” to go back and enter another name.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Version 3.5.17 and earlier versions of <strong>Enroute Flight Navigation</strong>
+replace the old map without asking.</p>
+</div>
+<p>For airspace data, the dialog also lists problems that the app found in the file.
+Read the list with care, since airspaces might be missing or incorrect.</p>
+</section>
+<section id="approach-charts">
+<h2>Approach Charts<a class="headerlink" href="#approach-charts" title="Link to this heading"></a></h2>
+<p>For a single approach chart, the app suggests a name that you can change. For a
+TripKit, which contains several charts, the app uses the names found in the
+TripKit and asks for confirmation before it starts.</p>
+<p>In both cases, imported charts with the same name are overwritten. Importing a
+large TripKit takes a while. Do not close the app while the progress bar is
+shown.</p>
+</section>
+<section id="error-messages">
+<h2>Error Messages<a class="headerlink" href="#error-messages" title="Link to this heading"></a></h2>
+<p>The dialog “Data Import Error” appears if the app cannot use the file. Typical
+reasons are the following.</p>
+<ul class="simple">
+<li><p>The file type is not supported. Check the section <a class="reference internal" href="../09-referenceWorkflow/01-share.html#supportedfileformats"><span class="std std-ref">Supported File Formats</span></a>.</p></li>
+<li><p>The file contains an image without georeferencing information, so that the app
+does not know where to show the image. The section
+<a class="reference internal" href="../05-additionalSoftware/04-geotiff.html#geotiffconversiontools"><span class="std std-ref">Approach Chart Conversion Tools</span></a> describes possible remedies.</p></li>
+<li><p>The file is a ZIP file, but not a TripKit. Unpack the ZIP file and open the
+files that it contains.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="05-notam.html" class="btn btn-neutral float-left" title="NOTAM List" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="07-addWaypoint.html" class="btn btn-neutral float-right" title="Add Waypoint to Route" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2024, Stefan Kebekus.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
