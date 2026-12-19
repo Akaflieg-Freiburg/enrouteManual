@@ -13,7 +13,7 @@ Jump to the field "Filter by Name"       Ctrl+F           ⌘F
 Open this manual                         F1               ⌘?
 Zoom in on the moving map                Ctrl++           ⌘+
 Zoom out on the moving map               Ctrl+-           ⌘-
-Add a waypoint to the route              Ctrl+A           ⌘A
+Add a new entry                          Ctrl+N           ⌘N
 Import text data from the clipboard      Ctrl+V           ⌘V
 Open the settings                                         ⌘,
 Exit the app                             Ctrl+Q or Ctrl+W ⌘Q or ⌘W
@@ -28,8 +28,10 @@ The following points are worth knowing.
 - The shortcut for "Filter by Name" works on all pages that have this field.  On
   the page "Nearby Waypoints", it switches to the search tab.
 
-- The shortcut for adding a waypoint works on the page "Route and Wind" while the
-  tab "Route" is shown.
+- The shortcut for adding a new entry does the same as the button at the bottom
+  of the page.  It adds a waypoint on the page "Waypoint Library" and on the tab
+  "Route" of the page "Route and Wind".  On the page "Data Connections", it opens
+  the menu "New Connection".
 
 - The section :ref:`importData` explains which text data can be imported from the
   clipboard.
