@@ -148,7 +148,9 @@ Descent
   improve the accuracy of ETE and ETA calculations.
 
 Minimum
-  This speed is used to determine whether your aircraft is flying or not.
+  This speed is used to determine whether your aircraft is flying or not.  If
+  you leave the field empty, the app assumes that you are flying when the ground
+  speed exceeds 30 knots.
 
 
 Fuel Consumption
