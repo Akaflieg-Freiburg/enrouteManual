@@ -66,8 +66,12 @@ For raster maps, vector maps and airspace data, the app asks you to enter a name
 The data appears under this name on the page
 :ref:`Map and Data Library <mapsAndDataPage>`.
 
-.. warning:: If you have already imported a map of the same kind under the same
-  name, the new map replaces the old one. The app does not ask for confirmation.
+If you have already imported a map of the same kind under the same name, the app
+asks before it replaces the old map. This is the easiest way to update a map or
+airspace data. Choose "No" to go back and enter another name.
+
+.. warning:: Version 3.5.17 and earlier versions of **Enroute Flight Navigation**
+  replace the old map without asking.
 
 For airspace data, the dialog also lists problems that the app found in the file.
 Read the list with care, since airspaces might be missing or incorrect.
