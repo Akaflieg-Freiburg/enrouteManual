@@ -30,6 +30,8 @@ Contributions
   developer working in embedded systems.
 - **Programming:** Simon Schneider implemented the first working version
   of the side view.
+- **Programming:** Leonard von Hagen implemented the display of the magnetic
+  variation in waypoint descriptions.
 
 Translations
 ~~~~~~~~~~~~
