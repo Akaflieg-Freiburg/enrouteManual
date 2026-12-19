@@ -1,0 +1,38 @@
+{
+ "enroute": "flight route",
+ "features": [
+  {
+   "geometry": {
+    "coordinates": [
+     8.148,
+     47.894
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "CAT": "WP",
+    "ELE": 845,
+    "NAM": "Titisee",
+    "TYP": "WP"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     8.6155,
+     47.678
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "CAT": "WP",
+    "ELE": 364,
+    "NAM": "Rhine Falls",
+    "TYP": "WP"
+   },
+   "type": "Feature"
+  }
+ ],
+ "type": "FeatureCollection"
+}

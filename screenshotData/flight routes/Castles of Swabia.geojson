@@ -1,0 +1,39 @@
+{
+ "enroute": "flight route",
+ "features": [
+  {
+   "geometry": {
+    "coordinates": [
+     8.9676,
+     48.3231
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "CAT": "WP",
+    "ELE": 855,
+    "NAM": "Hohenzollern Castle",
+    "TYP": "WP",
+    "NOT": "Seat of the Hohenzollern family"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     9.2581,
+     48.4066
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "CAT": "WP",
+    "ELE": 817,
+    "NAM": "Lichtenstein Castle",
+    "TYP": "WP"
+   },
+   "type": "Feature"
+  }
+ ],
+ "type": "FeatureCollection"
+}

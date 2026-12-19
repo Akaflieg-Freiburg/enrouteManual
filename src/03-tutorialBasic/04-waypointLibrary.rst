@@ -1,3 +1,5 @@
+.. _waypointLibraryTutorial:
+
 Manage a Waypoint Library
 =========================
 
@@ -20,10 +22,11 @@ are shown in the moving map.
 Add Waypoints to the Library
 ----------------------------
 
-There are two ways to add waypoints to the library.
+There are three ways to add waypoints to the library.
 
 - Select points from the moving map
 - Import waypoint files
+- Enter name and coordinates
 
 
 Option 1: Select Points from the Moving Map
@@ -55,8 +58,17 @@ of landout fields that can be downloaded `here
 <https://landout.streckenflug.at>`_.
 
 
+Option 3: Enter Name and Coordinates
+....................................
+
+Open the waypoint library, as described below, and tap on the button "Add
+Waypoint" at the bottom of the page.  The section :ref:`waypointEditorDialog`
+describes the dialog that will then open.
+
+
 View the waypoint library
 -------------------------
 
 To open the waypoint library, go to the main menu and choose the item
-"Library/Waypoints."
+"Library/Waypoints."  There, you can edit, share and remove waypoints.  The section
+:ref:`waypointLibraryPage` describes the page in full detail.

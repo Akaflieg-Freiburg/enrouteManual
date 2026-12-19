@@ -103,8 +103,8 @@ Route                 Garmin FPL  Flight Route (replaces current flight route)
 Route                 GeoJSON     Flight Route (replaces current flight route)
 Route                 GPX         Flight Route (replaces current flight route)
 Route                 MSFS PLN    Flight Route (replaces current flight route)
-Library/Route         GeoJSON     Flight Route (added to library)
-Library/Route         GPX         Flight Route (added to library)
+Library/Flight Routes GeoJSON     Flight Route (added to library)
+Library/Flight Routes GPX         Flight Route (added to library)
 Library/Maps and Data MBTILES     Raster Maps
 Library/Maps and Data MBTILES     Vector Maps
 Library/Maps and Data CUB         Airspace Data

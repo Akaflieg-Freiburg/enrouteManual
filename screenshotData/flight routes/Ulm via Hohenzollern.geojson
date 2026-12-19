@@ -1,0 +1,55 @@
+{
+ "enroute": "flight route",
+ "features": [
+  {
+   "geometry": {
+    "coordinates": [
+     8.0045,
+     47.874
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "CAT": "WP",
+    "ELE": 1493,
+    "NAM": "Feldberg Summit",
+    "TYP": "WP"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     8.9676,
+     48.3231
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "CAT": "WP",
+    "ELE": 855,
+    "NAM": "Hohenzollern Castle",
+    "TYP": "WP",
+    "NOT": "Seat of the Hohenzollern family"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     9.9926,
+     48.3985
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "CAT": "WP",
+    "ELE": 478,
+    "NAM": "Ulm Minster",
+    "TYP": "WP"
+   },
+   "type": "Feature"
+  }
+ ],
+ "type": "FeatureCollection"
+}

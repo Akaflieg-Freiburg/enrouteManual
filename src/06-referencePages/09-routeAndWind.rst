@@ -23,8 +23,8 @@ the following functions. Except for "View Library…," all entries are disabled
 while the route is empty or while the "Wind" tab is selected.
 
 View Library…
-  Open the Route Library Page, where you can select a route that you have saved
-  earlier.
+  Open the page :ref:`routeLibraryPage`, where you can select a route that you
+  have saved earlier.
 
 Save to library…
   Save the current route to the route library for future use.
