@@ -2,3 +2,15 @@
 
 \newunicodechar{☰}{\ensuremath{\equiv}}
 \newunicodechar{⌘}{Cmd+}
+
+% Draw a thin frame around screenshots. Screenshots are included with the figure
+% directive, icons with the image directive. Icons are therefore not affected.
+\usepackage{etoolbox}
+\usepackage{xcolor}
+\let\enrouteincludegraphics\sphinxincludegraphics
+\newcommand{\enrouteframedgraphics}[2][]{%
+  {\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0.4pt}%
+   \leavevmode\kern-\fboxrule
+   \fcolorbox{black!30}{white}{\enrouteincludegraphics[#1]{#2}}%
+   \kern-\fboxrule}}
+\AtBeginEnvironment{figure}{\let\sphinxincludegraphics\enrouteframedgraphics}
