@@ -10,10 +10,10 @@ club. Stefan flies gliders and motor planes.
 Contributions
 ~~~~~~~~~~~~~
 
-- **iOS and macOS Versions:** The app has been ported to iOS and macOS
-  by Simon Schneider, who also maintains both ports. Simon received his
-  PPL license in 2024. Like Stefan, he is a member of the Akaflieg
-  Freiburg flight club.
+- **iOS Version:** The app has been ported to iOS by Simon Schneider,
+  who also maintains the iOS port. Simon received his PPL license in
+  2024. Like Stefan, he is a member of the Akaflieg Freiburg flight
+  club.
 - **Programming:** Heinz Blöchinger has helped us with file import
   functionality. After 15 years of alpine gliding, Heinz has fulfilled a
   big dream and now flies helicopters.
@@ -26,12 +26,10 @@ Contributions
   received his PPL license in late 2024. Tom works as a development
   engineer for safety systems.
 - **Programming:** Markus Marks helped to implement the side view. Based
-  in southern Germany, Markus is an enthusiastic glider pilot and software
+  in southern Germany, Markus is an enthusiastic glider pilot software
   developer working in embedded systems.
 - **Programming:** Simon Schneider implemented the first working version
   of the side view.
-- **Programming:** Leonard von Hagen implemented the display of the magnetic
-  variation in waypoint descriptions.
 
 Translations
 ~~~~~~~~~~~~

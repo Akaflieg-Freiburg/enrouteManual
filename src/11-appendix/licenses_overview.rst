@@ -67,13 +67,6 @@
 - `SQLite <https://www.sqlite.org/>`_. SQLite Blessing.
 - `sRGB color profile icc file <http://www.color.org/>`_. International Color Consortium License.
 - `sunset <https://github.com/buelowp/sunset>`_. GNU General Public License v2.0 or later.
-- Text Codec: EUC-JP. BSD 2-clause "Simplified" License.
-- Text Codec: EUC-KR. BSD 2-clause "Simplified" License.
-- Text Codec: GBK. BSD 2-clause "Simplified" License.
-- Text Codec: ISO 2022-JP (JIS). BSD 2-clause "Simplified" License.
-- Text Codec: Shift-JIS. BSD 2-clause "Simplified" License.
-- Text Codec: TSCII. BSD 2-clause "Simplified" License.
-- Text Codecs: Big5, Big5-HKSCS. BSD 2-clause "Simplified" License.
 - `The Public Suffix List <http://publicsuffix.org/>`_. Mozilla Public License 2.0.
 - `TIFF Software Distribution (libtiff) <http://www.simplesystems.org/libtiff/>`_. libtiff License.
 - `TinyCBOR <https://github.com/intel/tinycbor>`_. MIT License.
@@ -92,6 +85,7 @@
 - `Wayland Fullscreen Shell Protocol <https://wayland.freedesktop.org>`_. MIT License.
 - `Wayland KDE DBus Menu Protocol <https://kde.org>`_. GNU Lesser General Public License 2.1 or later.
 - `Wayland Linux Dmabuf Unstable V1 Protocol <https://wayland.freedesktop.org>`_. MIT License.
+- `Wayland Linux Dmabuf V1 Protocol <https://wayland.freedesktop.org>`_. MIT License.
 - `Wayland Pointer Gestures Protocol <https://wayland.freedesktop.org>`_. MIT License.
 - `Wayland Pointer Warp Protocol <https://wayland.freedesktop.org>`_. MIT License.
 - `Wayland Primary Selection Protocol <https://wayland.freedesktop.org>`_. MIT License.
@@ -116,5 +110,5 @@
 - `Wlr Data Control Unstable V1 Protocol <https://gitlab.freedesktop.org/wlroots/wlr-protocols/>`_. MIT License.
 - `X Server helper <https://www.x.org/>`_. X11 License and Historical Permission Notice and Disclaimer.
 - `XCB-XInput <https://xcb.freedesktop.org/>`_. MIT License.
-- XSVG. Historical Permission Notice and Disclaimer - sell variant.
+- `XSVG <https://cairographics.org/snapshots/>`_. Historical Permission Notice and Disclaimer - sell variant.
 - `Yoga <https://www.yogalayout.dev/>`_. MIT License.
