@@ -112,8 +112,9 @@ Three-dot-menu
 At the bottom of the tab, a summary line shows the total distance, the estimated
 time en route, and the estimated fuel consumption for the whole route. The
 estimates depend on the aircraft data and on the wind; if either is incomplete,
-the summary explains what is missing. The button "Add Waypoint" opens a dialog
-that lets you append a further waypoint to the route.
+the summary explains what is missing. The button "Add Waypoint" opens the
+dialog :ref:`addWaypointDialog`, which lets you append a further waypoint to the
+route.
 
 
 Reordering Waypoints

@@ -111,7 +111,9 @@ click will add it to the route.
 
    Enter Waypoints by Name
 
-Click on the field "Add Waypoint" again to enter more waypoints.
+Click on the field "Add Waypoint" again to enter more waypoints.  If a point is
+not contained in the list, use the link "enter coordinates manually". The section
+:ref:`addWaypointDialog` explains the details.
 
 
 Option 2: Select Waypoints in the Moving Map

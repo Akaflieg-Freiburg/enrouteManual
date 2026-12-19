@@ -164,7 +164,10 @@ Information
   :ref:`make a donation <donate>`.
 
 Manual
-  Read this manual, or download it as an ebook or PDF file.
+  Read this manual, or download it as an ebook or PDF file. Before the app opens an
+  external web site, it asks for your consent. Check "Always open external web
+  sites, do not ask again" if you do not want to be asked every time. Use "Show
+  All Warnings" on the page :ref:`settings_page` to revert this decision.
 
 Bug Report
   Report a problem or make a suggestion, see :ref:`bugReportPage`.

@@ -103,7 +103,7 @@ To configure a new TCP data connection, proceed as follows.
 - Connect to the Wi-Fi or LAN network of your traffic data receiver.
 
 - Open **Enroute Flight Navigation** on your phone, navigate to this page and
-  tap on "New Connection" at the bottom of the page and choose "TCP Connection"
+  tap on "New Connection" at the bottom of the page and choose "Network/TCP"
   from the menu.  A dialog will open.
 
 - Enter the IP address and port number used by your traffic data receiver. While
@@ -148,7 +148,7 @@ To configure a new UDP data connection, proceed as follows.
 - Connect to the Wi-Fi or LAN network of your traffic data receiver.
 
 - Open **Enroute Flight Navigation** on your phone, navigate to this page and
-  tap on "New Connection" at the bottom of the page and choose "UDP Connection"
+  tap on "New Connection" at the bottom of the page and choose "Network/UDP"
   from the menu.  A dialog will open.
 
 - Enter the port number used by your traffic data receiver.  Tap on "OK".  A new
@@ -289,8 +289,8 @@ traffic data from the Open Glider Network in its moving map. To configure a data
 connection to the Open Glider Network, proceed as follows.
 
 - Open **Enroute Flight Navigation** on your phone, navigate to this page and
-  tap on "New Connection" at the bottom of the page and choose "OGN
-  glidernet.org Connection" from the menu.
+  tap on "New Connection" at the bottom of the page and choose "Open
+  Glider Network" from the menu.
 
 - **Enroute Flight Navigation** will show two warning dialogs, pointing to
   technical restrictions of internet services in flight, aviation safety

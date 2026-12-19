@@ -12,3 +12,5 @@ Navigation** in full detail.
    07-referenceDialogs/03-waypointDescription
    07-referenceDialogs/04-waypointEditor
    07-referenceDialogs/05-notam
+   07-referenceDialogs/06-import
+   07-referenceDialogs/07-addWaypoint
