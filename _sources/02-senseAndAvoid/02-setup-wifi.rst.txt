@@ -49,7 +49,21 @@ device will automatically connect to this Wi-Fi in the future. We recommend
 using this option.
 
 
-Step 2: Check Connectivity
+Step 2: Enter the Traffic Receiver's Password
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Skip this step unless your traffic receiver requires a password in addition to the
+Wi-Fi password. If it does, **Enroute Flight Navigation** opens a dialog as soon
+as it has reached the receiver. Enter the password and tap on "OK".
+
+Once the connection is established, the app offers to store the password, so that
+you need not enter it again. Stored passwords are not encrypted. To delete them,
+use the item "Clear Password Storage" on the page :ref:`settings_page`.
+
+.. note:: Passwords cannot be stored on iPhone and iPad devices.
+
+
+Step 3: Check Connectivity
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 After your device has entered the traffic receiver's Wi-Fi network in Step 1,

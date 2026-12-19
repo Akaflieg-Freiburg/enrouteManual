@@ -9,6 +9,7 @@
   <title>Settings &mdash; Enroute Flight Navigation  documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=62ed1f07" />
 
   
     <link rel="shortcut icon" href="../_static/de.akaflieg_freiburg.enroute.png"/>
@@ -21,7 +22,7 @@
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Settings: Data Connections" href="04-settingsDataConnections.html" />
-    <link rel="prev" title="Aircraft" href="02-aircraft.html" /> 
+    <link rel="prev" title="Library/Waypoints" href="16-waypointLibrary.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -57,8 +58,15 @@
 <ul class="current">
 <li class="toctree-l1 current"><a class="reference internal" href="../06-referencePages.html">User Interface: Pages</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="01-mainPage.html">Main Page and Moving Map</a></li>
-<li class="toctree-l2"><a class="reference internal" href="09-routeAndWind.html">Route and Wind</a></li>
 <li class="toctree-l2"><a class="reference internal" href="02-aircraft.html">Aircraft</a></li>
+<li class="toctree-l2"><a class="reference internal" href="09-routeAndWind.html">Route and Wind</a></li>
+<li class="toctree-l2"><a class="reference internal" href="10-approachCharts.html">Approach Charts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="11-nearby.html">Nearby Waypoints</a></li>
+<li class="toctree-l2"><a class="reference internal" href="12-weather.html">Weather</a></li>
+<li class="toctree-l2"><a class="reference internal" href="13-aircraftLibrary.html">Library/Aircraft</a></li>
+<li class="toctree-l2"><a class="reference internal" href="14-routeLibrary.html">Library/Flight Routes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="15-mapsAndData.html">Library/Maps and Data</a></li>
+<li class="toctree-l2"><a class="reference internal" href="16-waypointLibrary.html">Library/Waypoints</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">Settings</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#moving-map">Moving Map</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="#airspace-altitude-limit">Airspace Altitude Limit</a></li>
@@ -87,6 +95,7 @@
 <li class="toctree-l2"><a class="reference internal" href="06-infoTraffic.html">Information/Traffic Data Receiver</a></li>
 <li class="toctree-l2"><a class="reference internal" href="07-infoSensors.html">Information/Device Sensors</a></li>
 <li class="toctree-l2"><a class="reference internal" href="08-about.html">Information/About</a></li>
+<li class="toctree-l2"><a class="reference internal" href="17-bugReport.html">Bug Report</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../07-referenceDialogs.html">User Interface: Dialogs</a></li>
@@ -134,6 +143,13 @@
 <p><strong>Enroute Flight Navigation</strong> is designed to be simple. The number of user
 settings is deliberately small. To access the user settings, open the main menu
 and choose “Settings.”</p>
+<figure class="align-center" id="id1">
+<a class="reference internal image-reference" href="../_images/05-03-01-Settings.webp"><img alt="Settings Page" height="360" src="../_images/05-03-01-Settings.webp" width="240" />
+</a>
+<figcaption>
+<p><span class="caption-text">Settings Page</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
+</figcaption>
+</figure>
 <section id="moving-map">
 <h2>Moving Map<a class="headerlink" href="#moving-map" title="Link to this heading"></a></h2>
 <p>The settings grouped under “Moving Map” change the appearance of the map
@@ -187,7 +203,18 @@ apps, you will find that the display is quite dark indeed.</p>
 <p>Pilots should not be looking at their mobile devices for extended periods of
 time. <strong>Enroute Flight Navigation</strong> is therefore able to read notification texts in
 addition to showing them on the screen. Since we expect that not everybody likes
-this feature, this setting item allows switching voice notification on and off.</p>
+this feature, this setting item opens a dialog where you can choose the
+categories of notifications that you would like to hear.</p>
+<ul class="simple">
+<li><p><strong>Information • Generic:</strong> General information, for instance about map updates.</p></li>
+<li><p><strong>Information • Navigation:</strong> Information about your flight.</p></li>
+<li><p><strong>Warning • Generic:</strong> General warnings, for instance about problems with the
+traffic data receiver.</p></li>
+<li><p><strong>Warning • Navigation:</strong> Warnings about your flight.</p></li>
+<li><p><strong>Alert:</strong> Situations that require immediate action.</p></li>
+</ul>
+<p>To switch voice notifications off, deselect all categories. Use the button “Voice
+Test” to check that the speech output of your device works.</p>
 </section>
 <section id="show-all-warnings">
 <h3>Show All Warnings<a class="headerlink" href="#show-all-warnings" title="Link to this heading"></a></h3>
@@ -253,7 +280,7 @@ app to remember the password. Tap on this entry to clear the password storage.</
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="02-aircraft.html" class="btn btn-neutral float-left" title="Aircraft" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="16-waypointLibrary.html" class="btn btn-neutral float-left" title="Library/Waypoints" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="04-settingsDataConnections.html" class="btn btn-neutral float-right" title="Settings: Data Connections" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 

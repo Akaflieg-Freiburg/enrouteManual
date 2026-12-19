@@ -1,3 +1,5 @@
+.. _aboutPage:
+
 Information/About
 =================
 

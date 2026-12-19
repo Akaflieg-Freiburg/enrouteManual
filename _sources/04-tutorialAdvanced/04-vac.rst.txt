@@ -127,7 +127,8 @@ appear under the heading "Manually Imported".
 The text field "Filter by Name" at the top of the tab narrows the list down to
 charts whose name contains the text that you enter.  You can enter several
 words; the list then shows only charts that match all of them.  The "Maps" tab
-of the same page offers a similar filter for the list of maps.
+of the same page offers a similar filter for the list of maps.  The section
+:ref:`mapsAndDataPage` describes the page in full detail.
 
 Use the context menus to retrieve basic information about a chart.  The context
 menu entries "Rename" and "Uninstall" are available only for charts that you

@@ -9,6 +9,7 @@
   <title>Main Page and Moving Map &mdash; Enroute Flight Navigation  documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=62ed1f07" />
 
   
     <link rel="shortcut icon" href="../_static/de.akaflieg_freiburg.enroute.png"/>
@@ -20,7 +21,7 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Route and Wind" href="09-routeAndWind.html" />
+    <link rel="next" title="Aircraft" href="02-aircraft.html" />
     <link rel="prev" title="User Interface: Pages" href="../06-referencePages.html" /> 
 </head>
 
@@ -82,14 +83,22 @@
 </li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="09-routeAndWind.html">Route and Wind</a></li>
 <li class="toctree-l2"><a class="reference internal" href="02-aircraft.html">Aircraft</a></li>
+<li class="toctree-l2"><a class="reference internal" href="09-routeAndWind.html">Route and Wind</a></li>
+<li class="toctree-l2"><a class="reference internal" href="10-approachCharts.html">Approach Charts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="11-nearby.html">Nearby Waypoints</a></li>
+<li class="toctree-l2"><a class="reference internal" href="12-weather.html">Weather</a></li>
+<li class="toctree-l2"><a class="reference internal" href="13-aircraftLibrary.html">Library/Aircraft</a></li>
+<li class="toctree-l2"><a class="reference internal" href="14-routeLibrary.html">Library/Flight Routes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="15-mapsAndData.html">Library/Maps and Data</a></li>
+<li class="toctree-l2"><a class="reference internal" href="16-waypointLibrary.html">Library/Waypoints</a></li>
 <li class="toctree-l2"><a class="reference internal" href="03-settings.html">Settings</a></li>
 <li class="toctree-l2"><a class="reference internal" href="04-settingsDataConnections.html">Settings: Data Connections</a></li>
 <li class="toctree-l2"><a class="reference internal" href="05-infoSatNav.html">Information/SatNav Positioning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="06-infoTraffic.html">Information/Traffic Data Receiver</a></li>
 <li class="toctree-l2"><a class="reference internal" href="07-infoSensors.html">Information/Device Sensors</a></li>
 <li class="toctree-l2"><a class="reference internal" href="08-about.html">Information/About</a></li>
+<li class="toctree-l2"><a class="reference internal" href="17-bugReport.html">Bug Report</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../07-referenceDialogs.html">User Interface: Dialogs</a></li>
@@ -234,9 +243,9 @@ brief error message.</p></li>
 </tbody>
 </table>
 <ul class="simple">
-<li><p>Depending on the settings made in the <a class="reference internal" href="03-settings.html#settings-page"><span class="std std-ref">Settings</span></a>, the field T.ALT
-shows the altitude above sea level or the altitude above ground. This is
-indicated with the standard abbreviation “AMSL” or “AGL”.</p></li>
+<li><p>The field T.ALT shows the altitude above sea level or the altitude above
+ground. This is indicated with the standard abbreviation “AMSL” or “AGL”. Tap
+on the field to switch between the two.</p></li>
 <li><p>The units for the altitude display are chosen according to the settings on the
 Aircraft Page.</p></li>
 <li><p>The pressure altitude is only available if your device is connected to a traffic
@@ -310,6 +319,47 @@ together with the standard gestures to operate the app.</p>
 <section id="main-menu">
 <h3>Main Menu<a class="headerlink" href="#main-menu" title="Link to this heading"></a></h3>
 <p>Use this menu to access all other pages, access settings and exit the app.</p>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="../_images/05-01-02-MainMenu.webp"><img alt="Main Menu" height="360" src="../_images/05-01-02-MainMenu.webp" width="240" />
+</a>
+<figcaption>
+<p><span class="caption-text">Main Menu</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<dl class="simple">
+<dt>Aircraft</dt><dd><p>Enter the data of your aircraft, see <a class="reference internal" href="02-aircraft.html#aircraftpage"><span class="std std-ref">Aircraft</span></a>.</p>
+</dd>
+<dt>Route and Wind</dt><dd><p>Plan a flight, see <a class="reference internal" href="09-routeAndWind.html#routeandwindpage"><span class="std std-ref">Route and Wind</span></a>.</p>
+</dd>
+<dt>Approach Charts</dt><dd><p>Show an approach chart, see <a class="reference internal" href="10-approachCharts.html#approachchartspage"><span class="std std-ref">Approach Charts</span></a>. This entry is only
+visible when approach charts are installed.</p>
+</dd>
+<dt>Nearby Waypoints</dt><dd><p>Find airfields, waypoints and navaids, see <a class="reference internal" href="11-nearby.html#nearbypage"><span class="std std-ref">Nearby Waypoints</span></a>.</p>
+</dd>
+<dt>Weather</dt><dd><p>Read METARs and TAFs, see <a class="reference internal" href="12-weather.html#weatherpage"><span class="std std-ref">Weather</span></a>.</p>
+</dd>
+<dt>Library</dt><dd><p>Manage your aircraft, flight routes, maps and waypoints, see
+<a class="reference internal" href="13-aircraftLibrary.html#aircraftlibrarypage"><span class="std std-ref">Library/Aircraft</span></a>, <a class="reference internal" href="14-routeLibrary.html#routelibrarypage"><span class="std std-ref">Library/Flight Routes</span></a>, <a class="reference internal" href="15-mapsAndData.html#mapsanddatapage"><span class="std std-ref">Library/Maps and Data</span></a>
+and <a class="reference internal" href="16-waypointLibrary.html#waypointlibrarypage"><span class="std std-ref">Library/Waypoints</span></a>.</p>
+</dd>
+<dt>Settings</dt><dd><p>Configure the app, see <a class="reference internal" href="03-settings.html#settings-page"><span class="std std-ref">Settings</span></a>.</p>
+</dd>
+<dt>Information</dt><dd><p>Check the status of satellite navigation, traffic receiver and device sensors,
+see <a class="reference internal" href="05-infoSatNav.html#infosatnav"><span class="std std-ref">Information/SatNav Positioning</span></a>, <a class="reference internal" href="06-infoTraffic.html#traffic-infopage"><span class="std std-ref">Information/Traffic Data Receiver</span></a> and <a class="reference internal" href="07-infoSensors.html#infosensors"><span class="std std-ref">Information/Device Sensors</span></a>. The menu
+also leads to information about the app (see <a class="reference internal" href="08-about.html#aboutpage"><span class="std std-ref">Information/About</span></a>), to the privacy
+policy, and to pages that explain how to participate in the project or how to
+<a class="reference internal" href="../03-tutorialBasic/07-donate.html#donate"><span class="std std-ref">make a donation</span></a>.</p>
+</dd>
+<dt>Manual</dt><dd><p>Read this manual, or download it as an ebook or PDF file. Before the app opens an
+external web site, it asks for your consent. Check “Always open external web
+sites, do not ask again” if you do not want to be asked every time. Use “Show
+All Warnings” on the page <a class="reference internal" href="03-settings.html#settings-page"><span class="std std-ref">Settings</span></a> to revert this decision.</p>
+</dd>
+<dt>Bug Report</dt><dd><p>Report a problem or make a suggestion, see <a class="reference internal" href="17-bugReport.html#bugreportpage"><span class="std std-ref">Bug Report</span></a>.</p>
+</dd>
+<dt>Exit</dt><dd><p>Quit the app. This entry is not available on iOS and macOS.</p>
+</dd>
+</dl>
 </section>
 <section id="raster-map-menu">
 <h3>Raster Map Menu<a class="headerlink" href="#raster-map-menu" title="Link to this heading"></a></h3>
@@ -354,14 +404,15 @@ map and sets the autopan mode to “off”.</p></li>
 <li><p><strong>Tap-and-hold Gesture:</strong> Tap-and-hold anywhere in the map to open the
 waypoint description dialog. This is the quickest way to obtain information
 about airfields, navaids, reporting points, terrain elevation and airspace.
-The figure <a class="reference internal" href="#wpinfo2"><span class="std std-ref">Information about EDFE Airport</span></a> shows how this will typically look.</p></li>
+The figure <a class="reference internal" href="#wpinfo2"><span class="std std-ref">Information about EDFE Airport</span></a> shows how this will typically look. The section
+<a class="reference internal" href="../07-referenceDialogs/03-waypointDescription.html#waypointdescriptiondialog"><span class="std std-ref">Waypoint Description</span></a> describes the dialog in full detail.</p></li>
 <li><p><strong>Double Tap Gesture:</strong> The double tap gesture is equivalent to tap-and-hold.</p></li>
 </ul>
-<figure class="align-center" id="id2">
+<figure class="align-center" id="id3">
 <span id="wpinfo2"></span><a class="reference internal image-reference" href="../_images/01-03-03-EDFEinfo.webp"><img alt="Information about EDFE Airport" height="360" src="../_images/01-03-03-EDFEinfo.webp" width="240" />
 </a>
 <figcaption>
-<p><span class="caption-text">Information about EDFE Airport</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+<p><span class="caption-text">Information about EDFE Airport</span><a class="headerlink" href="#id3" title="Link to this image"></a></p>
 </figcaption>
 </figure>
 </section>
@@ -393,11 +444,11 @@ following symbols.</p>
 <p>As soon as you are flying, the app shows the projected flight path for the next
 five minutes. The flight path vector is sized so that each of the black and
 white segments corresponds to one minute.</p>
-<figure class="align-center" id="id3">
+<figure class="align-center" id="id4">
 <span id="flightvector2"></span><a class="reference internal image-reference" href="../_images/flightVector.webp"><img alt="Projected Flight Path for the Next Five Minutes" height="22" src="../_images/flightVector.webp" width="178" />
 </a>
 <figcaption>
-<p><span class="caption-text">Projected Flight Path for the Next Five Minutes</span><a class="headerlink" href="#id3" title="Link to this image"></a></p>
+<p><span class="caption-text">Projected Flight Path for the Next Five Minutes</span><a class="headerlink" href="#id4" title="Link to this image"></a></p>
 </figcaption>
 </figure>
 </section>
@@ -407,11 +458,11 @@ white segments corresponds to one minute.</p>
 (typically a FLARM device) and display nearby traffic on the moving map.  The
 section <a class="reference internal" href="../02-senseAndAvoid.html#senseandavoid"><span class="std std-ref">Sense and Avoid</span></a> explains how to establish the connection. The
 figure <a class="reference internal" href="#edtftraffic2"><span class="std std-ref">Approaching EDTF with traffic</span></a> shows a typical situation.</p>
-<figure class="align-center" id="id4">
+<figure class="align-center" id="id5">
 <span id="edtftraffic2"></span><a class="reference internal image-reference" href="../_images/02-01-01-traffic1.webp"><img alt="Approaching EDTF with traffic" height="360" src="../_images/02-01-01-traffic1.webp" width="240" />
 </a>
 <figcaption>
-<p><span class="caption-text">Approaching EDTF with traffic</span><a class="headerlink" href="#id4" title="Link to this image"></a></p>
+<p><span class="caption-text">Approaching EDTF with traffic</span><a class="headerlink" href="#id5" title="Link to this image"></a></p>
 </figcaption>
 </figure>
 <p>To show only relevant traffic, <strong>Enroute Flight Navigation</strong> will display
@@ -679,11 +730,11 @@ side view of the airspace and the terrain.  To open the side view, swipe upwards
 from the Navigation Bar at the bottom of the page.  To close the side view, tap
 the close button in its top right corner, or drag the side view down towards
 the Navigation Bar.</p>
-<figure class="align-center" id="id5">
+<figure class="align-center" id="id6">
 <span id="sideviewimg"></span><a class="reference internal image-reference" href="../_images/05-01-01-SideView.webp"><img alt="Side View of the Airspace while Approaching EDDS" height="360" src="../_images/05-01-01-SideView.webp" width="240" />
 </a>
 <figcaption>
-<p><span class="caption-text">Side View of the Airspace while Approaching EDDS</span><a class="headerlink" href="#id5" title="Link to this image"></a></p>
+<p><span class="caption-text">Side View of the Airspace while Approaching EDDS</span><a class="headerlink" href="#id6" title="Link to this image"></a></p>
 </figcaption>
 </figure>
 <section id="dependence-on-static-pressure-information">
@@ -793,7 +844,7 @@ dashed red line.</p></li>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="../06-referencePages.html" class="btn btn-neutral float-left" title="User Interface: Pages" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="09-routeAndWind.html" class="btn btn-neutral float-right" title="Route and Wind" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="02-aircraft.html" class="btn btn-neutral float-right" title="Aircraft" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

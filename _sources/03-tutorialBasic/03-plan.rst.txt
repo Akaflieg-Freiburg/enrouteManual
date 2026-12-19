@@ -111,7 +111,9 @@ click will add it to the route.
 
    Enter Waypoints by Name
 
-Click on the field "Add Waypoint" again to enter more waypoints.
+Click on the field "Add Waypoint" again to enter more waypoints.  If a point is
+not contained in the list, use the link "enter coordinates manually". The section
+:ref:`addWaypointDialog` explains the details.
 
 
 Option 2: Select Waypoints in the Moving Map
@@ -127,15 +129,15 @@ It is possible to add waypoints directly from the moving map.
 
 The waypoint can be added in several ways.
 
-- Tap on "Direct to" to discard the current route and to add the current
+- Tap on "Direct" to discard the current route and to add the current
   position and the given waypoint to your path.
 
 - Tap on "Append" to append the waypoint to your route. The waypoint becomes the
   last point of your route.
 
-- Tap on "Insert" to insert the waypoint into your route. Depending on the
-  geographical position, the waypoint becomes the first point of your route, the
-  last point of your route, or it will be inserted into the middle of the route.
+- Tap on "Insert" to insert the waypoint into your route. The waypoint is placed
+  between two existing waypoints, at the position where the detour is shortest.
+  This requires that your route contains at least two waypoints.
   This function is particularly useful to add a detour while in flight (for
   instance, to avoid an active parachute jumping exercise area).
 
@@ -148,8 +150,9 @@ Option 3: Load a Route From the Library
 
 Section `Save route for future use`_ will show how to save a route to the
 library for future use. If you have already saved a route to the library, open
-the main menu and choose the item "Library/Routes." The route library
+the main menu and choose the item "Library/Flight Routes." The route library
 page will open. Choose a route by tapping on the respective item in the list.
+The section :ref:`routeLibraryPage` describes the page in full detail.
 
 
 Option 4: Import a File From Another Program

@@ -8,8 +8,8 @@ like to hear your suggestions for improvement.
 To make sure that your report reaches the correct person, please proceed as
 follows.
 
-- Open the main menu and go to "Bug report".
-- The page "Bug report" will open.
+- Open the main menu and go to "Bug Report".
+- The page :ref:`bugReportPage` will open.
 - Choose the part of our software that you would like to report on.
 - At the end, you will be presented with contact information and a short
   explanation of how the error is best reported.

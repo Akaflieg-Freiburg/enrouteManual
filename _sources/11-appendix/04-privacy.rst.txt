@@ -132,13 +132,13 @@ Der Server speichert die folgenden Daten in seinen Loggdateien.
 - **Pseudonymisierte IP-Adresse**: Das letzte Byte Ihrer IP-Adresse wird
   durch eine Zufallszahl ersetzt. Damit können Sie nicht identifiziert
   werden.
-- **Access Data**: Datum und Uhrzeit des Zugriffs, Fehlercodes, und
+- **Zugriffsdaten**: Datum und Uhrzeit des Zugriffs, Fehlercodes und
   gesendete Daten.
-- **Software Information**: Der Name des Web-Browsers oder der
+- **Softwareinformationen**: Der Name des Web-Browsers oder der
   verwendeten Software, falls er von der anfragenden Software übertragen
   wird. **Enroute Flight Navigation** liefert diese Information nicht
   und sendet stattdessen einen Standardtext ('Mozilla/5.0').
-- **Operating System:** Der Name des Betriebssystems, falls er von der
+- **Betriebssystem:** Der Name des Betriebssystems, falls er von der
   anfragenden Software übertragen wird. **Enroute Flight Navigation**
   überträgt diese Information nicht.
 
@@ -286,11 +286,11 @@ notre contrôle et peuvent collecter leurs propres données.
 Les utilisateurs s'attendent à ce que les navigateurs Web suivent
 immédiatement les hyperliens, mais ne s'attendent pas nécessairement au
 même comportement ailleurs dans l'application. Pour répondre à ces
-attentes, la **Enroute Flight Navigation** fonctionne comme suit.
+attentes, **Enroute Flight Navigation** fonctionne comme suit.
 
-- **Navigateur intégré Windows**: cliquer sur un lien hypertexte est
-  considéré comme une autorisation d'ouvrir le site externe.
-- **En dehors du navigateur intégré de Windows**: l'application
+- **Fenêtres de navigateur intégrées**: cliquer sur un lien hypertexte
+  est considéré comme une autorisation d'ouvrir le site externe.
+- **En dehors des fenêtres de navigateur intégrées**: l'application
   demandera l'autorisation explicite de l'utilisateur avant d'ouvrir un
   site ou une application externe.
 
@@ -304,21 +304,21 @@ Traduzione italiana
 
 Questa Privacy Policy evidenzia il processo di gestione dei dati per
 **Enroute Flight Navigation**. Diamo priorità alla tua privacy e non
-raccogliamo o immagazziniamo nessun dato personale. Comunque, per far
-funzionare bene, la app deve comunicare con certi servers su internet.
-La sezione seguente elenca i servers con cui **Enroute Flight
-Navigation** comunica e spiega gli scopi della comunicazione.
+raccogliamo o immagazziniamo nessun dato personale. Comunque, per
+funzionare bene, la app deve comunicare con certi server su internet. La
+sezione seguente elenca i servers con cui **Enroute Flight Navigation**
+comunica e spiega gli scopi della comunicazione.
 
-Usando Enroute Flight Navigation, sei daccordo con questa Privacy
+Usando Enroute Flight Navigation, sei d'accordo con questa Privacy
 Policy. Potremmo aggiornare questa policy periodicamente, e ogni
 modifica sarà evidenziata nella app.
 
-1. Dati e anonimato dei server (dati di Enroute)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. Server per dati e anonimizzazione (enroute-data)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Enroute Flight Navigation** comunica regolarmente con il server di
 **enroute-data.akaflieg-freiburg.de** (chiamato anche **enroute-data**),
-operato per conto di Akaflieg Freiburs da Hetzner Online GmbH. Il ruolo
+operato per conto di Akaflieg Freiburg da Hetzner Online GmbH. Il ruolo
 primario del server è di facilitare le funzionalità della app
 preservando la privacy dell'utente.
 
@@ -329,26 +329,26 @@ In ogni comunicazione con **enroute-data**, l'indirizzo IP del tuo
 dispositivo è trasmesso al server. Il server ha bisogno di conoscere
 l'indirizzo IP per rispondere.
 
-Il server immagazzina i seguenti dati per proprio file log.
+Il server immagazzina i seguenti dati nei propri file di log.
 
 - **Indirizzo IP pseudonimo**: L'ultimo byte del tuo IP è rimpiazzato
   con un numero casuale, per garantire l'anonimato.
-- **Accesso ai Dati**: Data e ora dell'accesso, codici di errore e dati
+- **Dati di accesso**: Data e ora dell'accesso, codici di errore e dati
   inviati.
 - **Informazioni sul Software**: Il nome del browser web o del software
   in uso se il software del visitatore fornisce queste informazioni al
   server. **Enroute Flight Navigation** non fornisce queste
-  informazioni, invia invece un testo standart ('Mozilla/5.0').
-- **Operating System:**: Il nome del sistema operativo se il software
+  informazioni, invia invece un testo standard ('Mozilla/5.0').
+- **Sistema operativo**: Il nome del sistema operativo se il software
   del visitatore fornisce questa informazione al server. **Enroute
   Flight Navigation** non fornisce questa informazione.
 
 1.2. Comunicazione: scaricamento di dati
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-La app controlla gli aggiornamenti e lo scaricamento dei dati da
-**enroute-data** per fornire le mappe installate e dati aeronautici. Il
-tuo indirizzo IP è fornito nel processo.
+La app controlla la presenza di aggiornamenti e scarica dati da
+**enroute-data** per fornire mappe e dati aeronautici aggiornati. Il tuo
+indirizzo IP è fornito nel processo.
 
 1.3. Comunicazioni: NOTAM, METAR e TAF
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -358,15 +358,15 @@ aeroporti vicini alla tua posizione corrente e la tua rotta pianificata.
 Mostra anche NOTAM, METAR e TAF per tutti i punti intermedi che apri
 nella app. Per fornire questa funzione, le richieste sono trasmesse ai
 server di **enroute-data** ad intervalli regolari o ogni volta che un
-nuovo dato viere richiesto. Oltre all'IP del dispositivo, vengono
+nuovo dato viene richiesto. Oltre all'IP del dispositivo, vengono
 trasmessi i seguenti dati.
 
 - La tua posizione corrente
 - Il piano di volo corrente
 - Coordinate dei waypoints
 
-il server inoltra la richiesta di NOTAM ai servizi web della Federal
-Aviation Administration ma nasconde il tuo IP,così il servizio non può
+Il server inoltra la richiesta di NOTAM ai servizi web della Federal
+Aviation Administration ma nasconde il tuo IP, così il servizio non può
 vederlo. I servizi web della Federal Aviation Administration sono
 operati dal governo USA. Noi non controlliamo la gestione dei dati di
 questi server esterni. Informazioni più dettagliate possono essere
@@ -383,12 +383,12 @@ raccogliere i tuoi dati.
 
 Gli utenti si aspettano che il browser segua il link immediatamente ma
 lo stesso comportamento non deve essere atteso in altre parti della app.
-Per giustificare queste aspettative, **Enroute Flight Navigation** opera
-come segue.
+Per tenere conto di queste aspettative, **Enroute Flight Navigation**
+opera come segue.
 
 - **Finestra del Browser integrato**: Cliccare su un link è considerato
   come una autorizzazione ad aprire il sito esterno.
-- **Finestra di un browser integrato esterno**: La app chiederà
+- **Al di fuori delle finestre del browser integrato**: La app chiederà
   esplicitamente all'utente l'autorizzazione prima di aprire qualsiasi
   sito esterno o app.
 
@@ -405,7 +405,7 @@ aplikacji **Enroute Flight Navigation**. Priorytetowo traktujemy Twoją
 prywatność i nie gromadzimy ani nie przechowujemy danych osobowych. Aby
 jednak aplikacja działała prawidłowo, musi komunikować się z określonymi
 serwerami w Internecie. W poniższych sekcjach wymieniono serwery, z
-którymi komunikuje się **Enroute Flight Nawigacja**, i wyjaśniono cele
+którymi komunikuje się **Enroute Flight Navigation**, i wyjaśniono cele
 komunikacji.
 
 Korzystając z Enroute Flight Navigation, wyrażasz zgodę na niniejszą
@@ -415,7 +415,7 @@ wszelkie zmiany będą publikowane w aplikacji.
 1. Serwer danych i anonimizacji (enroute-data)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Enroute Flight Nawigacja** regularnie komunikuje się z serwerem
+**Enroute Flight Navigation** regularnie komunikuje się z serwerem
 **enroute-data.akaflieg-freiburg.de** (określanym jako
 **enroute-data**), obsługiwanym przez firmę Hetzner Online GmbH w
 imieniu Akaflieg Freiburg. Podstawową rolą serwera jest ułatwianie
@@ -432,7 +432,8 @@ Serwer przechowuje następujące elementy danych w swoich plikach
 dziennika.
 
 - **Pseudonimizowany adres IP**: ostatni bajt adresu IP jest zastępowany
-  losową liczbą, dzięki czemu nie można go zidentyfikować.
+  losową liczbą, dzięki czemu nie może on posłużyć do zidentyfikowania
+  Ciebie.
 - **Dane dostępu**: data i godzina dostępu, kody błędów i przesłane
   dane.
 - **Informacje o oprogramowaniu**: nazwa przeglądarki internetowej lub
@@ -458,9 +459,9 @@ tego procesu przesyłany jest Twój adres IP.
 pobliżu Twojej bieżącej lokalizacji i aktualnie zaplanowanej trasy.
 Pokazuje także NOTAM, METAR i TAF dla wszystkich punktów otwartych w
 aplikacji. Aby zapewnić tę funkcjonalność, żądania są przesyłane do
-serwera **dane-enroute-data** w regularnych odstępach czasu oraz za
-każdym razem, gdy wymagane są nowe dane. Oprócz adresu IP Twojego
-urządzenia przesłane zostaną następujące dane.
+serwera **enroute-data** w regularnych odstępach czasu oraz za każdym
+razem, gdy wymagane są nowe dane. Oprócz adresu IP Twojego urządzenia
+przesłane zostaną następujące dane.
 
 - Twoja aktualna lokalizacja
 - Aktualnie planowana trasa
@@ -483,7 +484,7 @@ Mapy Google. Te zewnętrzne witryny i aplikacje są poza naszą kontrolą i
 mogą gromadzić własne dane.
 
 Użytkownicy oczekują, że przeglądarki internetowe będą natychmiast
-podążać za hiperłączami, ale nie mogą spodziewać się takiego samego
+podążać za hiperłączami, ale mogą nie spodziewać się takiego samego
 zachowania w innych miejscach aplikacji. Aby uwzględnić te oczekiwania,
 **Enroute Flight Navigation** działa w następujący sposób.
 
@@ -513,8 +514,8 @@ Al utilizar Enroute Flight Navigation, acepta esta Política de
 privacidad. Podemos actualizar esta política periódicamente y cualquier
 cambio se publicará en la aplicación.
 
-1. Servidor de datos y anonimización (datos en ruta)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. Servidor de datos y anonimización (enroute-data)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Enroute Flight Navigation** se comunica periódicamente con el servidor
 **enroute-data.akaflieg-freiburg.de** (denominado **enroute-data**),
@@ -555,14 +556,14 @@ transmite en el proceso.
 1.3. Comunicación: NOTAM, METAR y TAF
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**Navegación de vuelo en ruta** muestra NOTAM, METAR y TAF para
-aeródromos cercanos a su ubicación actual y su ruta planificada
-actualmente. También muestra NOTAM, METAR y TAF para todos los puntos de
-referencia que abre en la aplicación. Para proporcionar esta
-funcionalidad, las solicitudes se transmiten al servidor
-**enroute-data** a intervalos regulares y cada vez que se solicitan
-nuevos datos. Además de la dirección IP de su dispositivo, se enviarán
-los siguientes elementos de datos.
+**Enroute Flight Navigation** muestra NOTAM, METAR y TAF para aeródromos
+cercanos a su ubicación actual y su ruta planificada actualmente.
+También muestra NOTAM, METAR y TAF para todos los puntos de referencia
+que abre en la aplicación. Para proporcionar esta funcionalidad, las
+solicitudes se transmiten al servidor **enroute-data** a intervalos
+regulares y cada vez que se solicitan nuevos datos. Además de la
+dirección IP de su dispositivo, se enviarán los siguientes elementos de
+datos.
 
 - Su ubicación actual
 - La ruta actualmente planificada
@@ -585,15 +586,16 @@ Estos sitios y aplicaciones externos están fuera de nuestro control y
 pueden recopilar sus propios datos.
 
 Los usuarios esperan que los navegadores web abran los hipervínculos
-inmediatamente, pero es posible que no tengan el mismo comportamiento en
-otras partes de la aplicación. Para tener en cuenta estas expectativas,
-**Enroute Flight Navigation** funciona de la siguiente manera.
+inmediatamente, pero es posible que no esperen el mismo comportamiento
+en otras partes de la aplicación. Para tener en cuenta estas
+expectativas, **Enroute Flight Navigation** funciona de la siguiente
+manera.
 
-- **Navegador integrado de Windows**: hacer clic en un hipervínculo se
+- **Ventanas del navegador integrado**: hacer clic en un hipervínculo se
   considera autorización para abrir el sitio externo.
-- **Windows externo del navegador integrado**: la aplicación solicitará
-  autorización explícita del usuario antes de abrir cualquier sitio o
-  aplicación externa.
+- **Fuera de las ventanas del navegador integrado**: la aplicación
+  solicitará autorización explícita del usuario antes de abrir cualquier
+  sitio o aplicación externa.
 
 Responsable
 ~~~~~~~~~~~

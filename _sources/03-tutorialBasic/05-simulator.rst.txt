@@ -185,9 +185,15 @@ X-Plane 11
 Open the "Settings" window and choose the "Network" tab.  Locate the settings
 group "This machine's role" on the right-hand side of the tab. Open the section
 "iPhone, iPad, and external apps" and select the item "Broadcast to all mapping
-apps on the network" under the headline "other mapping apps".
+apps on the network" under the headline "other mapping apps".  The figure
+:ref:`XPlane11` shows the settings.
 
-.. image:: X-Plane-11.png
+.. _XPlane11:
+.. figure:: X-Plane-11.png
+   :scale: 40 %
+   :align: center
+
+   X-Plane 11 Settings
 
 
 Other Programs

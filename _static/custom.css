@@ -1,0 +1,10 @@
+/*
+ * Draw a thin frame and a soft shadow around screenshots. Screenshots are
+ * included with the figure directive, icons with the image directive. Icons are
+ * therefore not affected. The frame is drawn as a shadow, so that it does not
+ * change the size of the image.
+ */
+figure img {
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2), 0 3px 12px rgba(0, 0, 0, 0.3);
+    margin-bottom: 12px;
+}

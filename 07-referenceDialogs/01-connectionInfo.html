@@ -9,6 +9,7 @@
   <title>Connection Info &mdash; Enroute Flight Navigation  documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=62ed1f07" />
 
   
     <link rel="shortcut icon" href="../_static/de.akaflieg_freiburg.enroute.png"/>
@@ -57,8 +58,16 @@
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../06-referencePages.html">User Interface: Pages</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="../07-referenceDialogs.html">User Interface: Dialogs</a><ul class="current">
-<li class="toctree-l2 current"><a class="current reference internal" href="#">Connection Info</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Connection Info</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#serial-port-settings">Serial Port Settings</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="02-metar.html">METAR and TAF Dialog</a></li>
+<li class="toctree-l2"><a class="reference internal" href="03-waypointDescription.html">Waypoint Description</a></li>
+<li class="toctree-l2"><a class="reference internal" href="04-waypointEditor.html">Waypoint Editor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="05-notam.html">NOTAM List</a></li>
+<li class="toctree-l2"><a class="reference internal" href="06-import.html">Import Dialogs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="07-addWaypoint.html">Add Waypoint to Route</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../08-referenceItems.html">User Interface: Other Elements</a></li>
@@ -103,9 +112,10 @@
   <section id="connection-info">
 <span id="connectioninfodialog"></span><h1>Connection Info<a class="headerlink" href="#connection-info" title="Link to this heading"></a></h1>
 <p>This dialog shows detailed information about a data connection used by
-<strong>Enroute Flight Navigation</strong> and allows configuring connection settings.</p>
+<strong>Enroute Flight Navigation</strong> and allows configuring connection settings. To open
+the dialog, tap on a connection on the page <a class="reference internal" href="../06-referencePages/04-settingsDataConnections.html#settingsdataconnectionspage"><span class="std std-ref">Settings: Data Connections</span></a>.</p>
 <figure class="align-center" id="id1">
-<span id="connectioninfodialogimage"></span><a class="reference internal image-reference" href="../_images/connectionInfo.webp"><img alt="Connection Info Dialog" height="496" src="../_images/connectionInfo.webp" width="456" />
+<span id="connectioninfodialogimage"></span><a class="reference internal image-reference" href="../_images/06-01-01-ConnectionInfo.webp"><img alt="Connection Info Dialog" height="360" src="../_images/06-01-01-ConnectionInfo.webp" width="240" />
 </a>
 <figcaption>
 <p><span class="caption-text">Connection Info for a Serial Port Connection</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
@@ -113,16 +123,33 @@
 </figure>
 <p>The dialog shows the following information.</p>
 <ul class="simple">
-<li><p>Connection Name.</p></li>
-<li><p>Connection Status.</p></li>
-<li><p>Data Format expected by the connection.</p></li>
-<li><p>A monitor field showing incoming data. This field is updated in real time as
-data arrives. The monitor field is only visible if <strong>Enroute Flight Navigation</strong>
-receives data through the connection.</p></li>
-<li><p>For Serial Port or USB Connections: A button to set the baud rate.</p></li>
-<li><p>For Serial Port or USB Connections: A button to set the number of stop bits.</p></li>
-<li><p>For Serial Port or USB Connections: A button to set the flow control.</p></li>
+<li><p>The name of the connection.</p></li>
+<li><p><strong>Status:</strong> Tells if the connection is established.</p></li>
+<li><p><strong>Error:</strong> Describes the problem if the connection failed. This line is visible
+only if there was an error.</p></li>
+<li><p><strong>Data Format:</strong> The data format expected by the connection.</p></li>
+<li><p>A monitor field with the last five lines of incoming data. The field is updated
+in real time and disappears when no data has arrived for five seconds. The
+dialog then shows the line “Currently no incoming data.”</p></li>
 </ul>
+<p>For standard connections, the dialog points out that the connection cannot be
+deleted.</p>
+<section id="serial-port-settings">
+<h2>Serial Port Settings<a class="headerlink" href="#serial-port-settings" title="Link to this heading"></a></h2>
+<p>For serial port and USB connections, the dialog shows three additional items. The
+settings must match those of your traffic data receiver. If the monitor field
+shows unreadable characters, the baud rate is probably wrong.</p>
+<dl class="simple">
+<dt>Baud Rate</dt><dd><p>The speed of the connection, between 1200 and 115200.</p>
+</dd>
+<dt>Stop Bits</dt><dd><p>The number of stop bits, 1 or 2. Most devices use 1.</p>
+</dd>
+<dt>Flow Control</dt><dd><p>Choose “None” unless the manual of your device says otherwise.</p>
+</dd>
+</dl>
+<p>Changes take effect immediately. The app closes the connection and opens it again
+with the new settings.</p>
+</section>
 </section>
 
 
