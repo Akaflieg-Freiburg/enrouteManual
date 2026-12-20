@@ -10,7 +10,7 @@ There are 68 entries. Tick "Done" once an entry is settled. Links to the app exp
 
 ### Import on iOS (entry 29)
 
-- [ ] Tried on an iPhone, an iPad or the iOS simulator
+- [x] Done. Tried on 2026-12-20 in the iOS 27.3 simulator (iPhone and iPad). The steps work for all file types, also for FPL and PLN. The entry in the share menu is called "Enroute"; "Open With" does not offer the app. Manual and the hint in the app corrected.
 - **Why:** The new text follows the hint in the app and the file types in `src/ios/Info.plist`. Nobody has tried the steps.
 - **Text to check:** The last note in the section "Import Files from Local or Remote Storage" of [09-referenceWorkflow/01-share.rst](src/09-referenceWorkflow/01-share.rst): "Use the app "Files" instead: Locate your file, open the share menu and choose **Enroute Flight Navigation**."
 - **Steps:**
@@ -293,7 +293,7 @@ In these cases the manual may describe the intended behaviour, so the app may be
 
 ### 29. Import on iOS
 
-- [x] Done. Manual corrected, with a hint on the app "Files" for iOS. Not tried on iOS yet, see "To try on the MacBook" at the top.
+- [x] Done. Manual corrected, with a hint on the app "Files" for iOS. Tried in the iOS simulator, see "To try on the MacBook" at the top.
 - **Manual:** [09-referenceWorkflow/01-share.rst:88](src/09-referenceWorkflow/01-share.rst#L88), [09-referenceWorkflow/01-share.rst:74](src/09-referenceWorkflow/01-share.rst#L74), [06-referencePages/09-routeAndWind.rst:32](src/06-referencePages/09-routeAndWind.rst#L32), [06-referencePages/15-mapsAndData.rst:111](src/06-referencePages/15-mapsAndData.rst#L111), [06-referencePages/16-waypointLibrary.rst:46](src/06-referencePages/16-waypointLibrary.rst#L46)
 - **Says:** "A file dialog will open."
 - **Actually:** On iOS, "Import…" only shows a hint to open the file from another app.
