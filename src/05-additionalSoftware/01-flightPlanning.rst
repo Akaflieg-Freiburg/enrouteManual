@@ -12,18 +12,18 @@ work well with **Enroute Flight Navigation**.
 autorouter.aero
 ---------------
 
-`autorouter <autorouter.aero>`_ is a free online flight planning tool. While
-primarily aimed at IFR flights, it is popular with VFR pilots because it offers
-convenient briefing packages, including NOTAM, weather, and airport plates. The
-autorouter website also offers comprehensive flight plan management, an
+`autorouter <https://www.autorouter.aero>`_ is a free online flight planning
+tool. While primarily aimed at IFR flights, it is popular with VFR pilots because
+it offers convenient briefing packages, including NOTAM, weather, and airport
+plates. The autorouter website also offers comprehensive flight plan management, an
 interface to Eurocontrol services, and a messenger bot that can be used to
 manage flight plans and access up-to-date airspace information.
 
 The autorouter website is able to export flight routes in GPX format, which can
 be read by **Enroute Flight Navigation**.
 
-- Open the website `autorouter.aero <autorouter.aero>`_ on the device that runs
-  **Enroute Flight Navigation**.  Then log in.
+- Open the website `autorouter.aero <https://www.autorouter.aero>`_ on the device
+  that runs **Enroute Flight Navigation**.  Then log in.
 
 - On the main page, open the tab 'Routes'. You will be presented with a list of
   routes that you have prepared.
@@ -59,16 +59,16 @@ be read by **Enroute Flight Navigation**.
 FL95.de
 -------
 
-`FL95.de <fl95.de>`_ is a free online flight planning website popular in Germany
-and surrounding countries.  It is able to export flight routes in GPX format,
-which can be read by **Enroute Flight Navigation**.
+`FL95.de <https://fl95.de>`_ is a free online flight planning website popular in
+Germany and surrounding countries.  It is able to export flight routes in GPX
+format, which can be read by **Enroute Flight Navigation**.
 
-Since `FL95.de <fl95.de>`_ is not designed for the small screens of mobile
-devices, we recommend using it on a desktop or laptop computer.  Proceed as
-follows.
+Since `FL95.de <https://fl95.de>`_ is not designed for the small screens of
+mobile devices, we recommend using it on a desktop or laptop computer.  Proceed
+as follows.
 
-- On a desktop or laptop computer, open the website `FL95.de <fl95.de>`_ in your
-  web browser.
+- On a desktop or laptop computer, open the website `FL95.de
+  <https://fl95.de>`_ in your web browser.
 
 - Use the website to plan a flight.
 
@@ -76,7 +76,7 @@ follows.
 
 - At "GPS-Export", choose "Dateiformat: GPX" and click on "Datei erzeugen".
 
-- `FL95.de <fl95.de>`_ will generate a file (typically called
+- `FL95.de <https://fl95.de>`_ will generate a file (typically called
   "FL95_EDTF_nach_EDTF.gpx") that will be downloaded via your web browser.  Most
   browsers store the file in the "Download" folder of your home directory.
 

@@ -40,9 +40,10 @@ The following image shows a typical situation.
    Moving Map When Following a Flight Route
 
 .. note::
-  **Enroute Flight Navigation** shows the info box only when airborne, closer
-  than three nautical miles to the intended route and further than three
-  nautical miles from your destination.
+  **Enroute Flight Navigation** shows distance, ETE, and ETA only when you are
+  within five nautical miles of the intended route and more than five nautical
+  miles from your destination. Otherwise, the info box shows a short message
+  such as "Near destination."
 
 
 Set Up a Route
@@ -112,8 +113,8 @@ click will add it to the route.
    Enter Waypoints by Name
 
 Click on the field "Add Waypoint" again to enter more waypoints.  If a point is
-not contained in the list, use the link "enter coordinates manually". The section
-:ref:`addWaypointDialog` explains the details.
+not contained in the list, clear the text field and use the link "enter
+coordinates manually". The section :ref:`addWaypointDialog` explains the details.
 
 
 Option 2: Select Waypoints in the Moving Map
@@ -129,8 +130,9 @@ It is possible to add waypoints directly from the moving map.
 
 The waypoint can be added in several ways.
 
-- Tap on "Direct" to discard the current route and to add the current
-  position and the given waypoint to your path.
+- Tap on "Direct" to fly from your current position directly to the waypoint. If
+  a route is set, waypoints that are no longer needed are skipped and the rest of
+  the route is kept.
 
 - Tap on "Append" to append the waypoint to your route. The waypoint becomes the
   last point of your route.

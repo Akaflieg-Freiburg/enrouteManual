@@ -25,8 +25,17 @@ part of the devices presently on the market.
 - A UDP connection to port 49002, where the app expects datagrams in GDL90 or
   XGPS format.
 
-Users can configure additional data channels between **Enroute Flight
-Navigation** and traffic data receivers with Bluetooth Classic interfaces.
+Users can configure additional data channels of the following types. The section
+:ref:`SettingsDataConnectionsPage` explains how to do that.
+
+- TCP connections to other addresses and ports.
+- UDP connections to other ports.
+- Bluetooth Classic and Bluetooth Low Energy connections. These are not available
+  on iPhone and iPad devices.
+- Serial port and USB connections. These are not available on iPhone and iPad
+  devices.
+- A connection to the Open Glider Network, see
+  :doc:`../04-tutorialAdvanced/05-OGN`.
 
 
 Data Formats
@@ -36,11 +45,11 @@ Data Formats
 
 - FLARM/NMEA sentences must conform to the specification outlined in the
   document FTD-012 `Data Port Interface Control Document (ICD)
-  <https://flarm.com/support/manuals-documents/>`_, Version 7.13, as published
+  <https://www.flarm.com/en/support/downloads/>`_, Version 7.13, as published
   by `FLARM Technology Ltd. <https://flarm.com/>`_.
 - Datagrams in GDL90 format must conform to the `GDL 90 Data Interface
   Specification
-  <https://www.faa.gov/nextgen/programs/adsb/archival/media/gdl90_public_icd_reva.pdf>`_.
+  <https://www.faa.gov/sites/faa.gov/files/air_traffic/technology/adsb/archival/GDL90_Public_ICD_RevA.PDF>`_.
 - Datagrams in XGPS format must conform to the format specified on the
   `ForeFlight Web site <https://www.foreflight.com/support/network-gps/>`_.
 

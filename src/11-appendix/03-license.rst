@@ -623,23 +623,27 @@ are downloaded at runtime.  They are compiled from the following sources.
   `Open Data Commons Open Database License
   <https://www.openstreetmap.org/copyright/en>`_. 
 
-- The aviation maps contain data from `openAIP <http://www.openaip.net>`_,
+- The aviation maps contain data from `openAIP <https://www.openaip.net/>`_,
   licensed under a `CC BY-NC-SA license
   <https://creativecommons.org/licenses/by-nc-sa/3.0/>`_.
 
 - The aviation maps contain data from `open flightmaps
-  <https://www.openflightmaps.org/>`_, licensed under the `OFMA General Users´
-  License <https://www.openflightmaps.org/live/downloads/20150306-LCN.pdf>`_.
+  <https://openflightmaps.org/>`_, licensed under the `OFMA General Users´
+  License
+  <https://web.archive.org/web/20250621093544/https://www.openflightmaps.org/live/downloads/20150306-GUL.pdf>`_
+  (archived copy).
 
 - The VFR raster charts are published by `open flightmaps
-  <https://www.openflightmaps.org/>`_, licensed under the `OFMA General Users´
-  License <https://www.openflightmaps.org/live/downloads/20150306-LCN.pdf>`_.
+  <https://openflightmaps.org/>`_, licensed under the `OFMA General Users´
+  License
+  <https://web.archive.org/web/20250621093544/https://www.openflightmaps.org/live/downloads/20150306-GUL.pdf>`_
+  (archived copy).
 
 - The ICAO raster chart and the visual approach charts for France are published
   by the `Service de l'Information Aéronautique (SIA)
   <https://www.sia.aviation-civile.gouv.fr/>`_, licensed under Version 2.0 of
   the `Licence Ouverte (Open Licence)
-  <https://www.etalab.gouv.fr/licence-ouverte-open-licence/>`_ of Etalab.
+  <https://www.data.gouv.fr/pages/legal/licences/etalab-2-0>`_ of Etalab.
 
 - The ICAO raster chart and the glider chart for Switzerland are published by
   the `Federal Office of Topography swisstopo <https://www.swisstopo.admin.ch>`_

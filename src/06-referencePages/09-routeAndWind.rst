@@ -19,8 +19,9 @@ Page Header
 -----------
 
 The three-dot-menu in the top right corner of the page header opens a menu with
-the following functions. Except for "View Library…," all entries are disabled
-while the route is empty or while the "Wind" tab is selected.
+the following functions. The menu is available in the "Route" tab only. Except
+for "View Library…" and "Import…," all entries are disabled while the route is
+empty.
 
 View Library…
   Open the page :ref:`routeLibraryPage`, where you can select a route that you
@@ -31,7 +32,9 @@ Save to library…
 
 Import…
   Import a route from a file that was written by another program. A list of
-  supported file formats is found in the Section :ref:`supportedFileFormats`.
+  supported file formats is found in the Section :ref:`supportedFileFormats`. On
+  iPhone and iPad devices, this entry only shows a hint. The section
+  :ref:`importData` explains how to import files there.
 
 Share… / Export…
   Share or export the current route as a GeoJSON, GPX, Garmin FPL, or MSFS PLN
@@ -79,11 +82,12 @@ that connect them.
 
 If the route is empty, the tab shows a short text that explains how to add a
 first waypoint. Otherwise, the tab lists the waypoints from departure to
-destination. Each waypoint is shown with its icon, its name, and the distance
-and true course from the previous position. If weather information is available
-for the waypoint, a METAR summary is appended and the row is tinted according to
-the current flight category. Between two waypoints, a leg entry shows the leg
-distance, the estimated time en route, the true course, and the true heading.
+destination. Each waypoint is shown with its icon, its name, and a
+:ref:`direction summary <directionItem>` from your current position. If weather
+information is available for the waypoint, a METAR summary is appended and the
+row is tinted according to the current flight category. Between two waypoints, a
+leg entry shows the leg distance, the estimated time en route, the true course,
+and the true heading.
 
 Every waypoint carries a set of controls on its right-hand side.
 
@@ -107,7 +111,8 @@ Three-dot-menu
 
   Add to waypoint library
     Add the waypoint to the waypoint library. This entry is only available for
-    user-defined waypoints that are not yet contained in the library.
+    user-defined waypoints that are at least 2 km away from every waypoint in
+    the library.
 
 At the bottom of the tab, a summary line shows the total distance, the estimated
 time en route, and the estimated fuel consumption for the whole route. The

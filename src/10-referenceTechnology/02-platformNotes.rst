@@ -78,11 +78,9 @@ arrive.
 iOS
 ---
 
-Users may experience a degraded workflow when connecting to a traffic data
-receiver that requires a password, in addition to the password required to enter
-the Wi-Fi network. Privacy features of iOS prevent **Enroute Flight Navigation**
-from accessing the SSID of the Wi-Fi network, which makes it impossible to
-identify networks and suggest correct passwords from the password storage.
+Traffic data receivers that require a password, in addition to the password
+required to enter the Wi-Fi network, are not supported on iPhone and iPad
+devices.
 
 
 macOS

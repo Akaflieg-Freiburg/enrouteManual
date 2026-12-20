@@ -78,6 +78,17 @@ latex_elements = {
 
 
 #
+# Options for the link check, see checkLinks.py
+#
+
+linkcheck_timeout = 30
+linkcheck_retries = 2
+linkcheck_rate_limit_timeout = 120
+# GitHub generates the anchors of its pages with JavaScript
+linkcheck_anchors_ignore_for_url = [r'https://github\.com/']
+
+
+#
 # WebP conversion of content images (HTML builder only)
 #
 # The manual ships inside the enroute app package, where size matters. Sphinx

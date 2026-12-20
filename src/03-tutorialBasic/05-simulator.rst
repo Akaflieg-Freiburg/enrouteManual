@@ -36,8 +36,9 @@ following conditions are met.
 
 - Open the "Settings" page in the main menu and tap on the entry "Primary
   position data source" and select the "Traffic data receiver" as the main
-  source. **As long as the built-in satnav receiver is selected, all position
-  information provided by your flight simulator is ignored.**
+  source. **As long as the built-in satnav receiver is selected and provides a
+  position, all position information provided by your flight simulator is
+  ignored.**
 
 - The computer that runs the flight simulator and the device that runs **Enroute
   Flight Navigation** are connected to the same Wi-Fi network.  Some routers
@@ -112,9 +113,9 @@ additional software.  Users reported that **Enroute Flight Navigation** works
 well with the following EFB-connector programs.
 
 - `fs2ff <https://github.com/jeffdamp-wave/fs2ff/releases>`__ (free, open source, provides barometric altitude data).
-- `XMapsy Essential <http://xmapsy.com/>`_ (commercial, inexpensive, does not
+- `XMapsy Essential <https://xmapsy.com/>`_ (commercial, inexpensive, does not
   provide barometric altitude data).
-- `XMapsy V3 <http://xmapsy.com/>`_ (commercial, more expensive, provides
+- `XMapsy V3 <https://xmapsy.com/>`_ (commercial, more expensive, provides
   barometric altitude data).
 
 .. note:: In MSFS2020 cold and dark mode, traffic in the air will not be

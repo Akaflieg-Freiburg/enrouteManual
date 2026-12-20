@@ -29,7 +29,8 @@ tools that convert GeoTIFF to MBTILES.
    only to raster maps that replace the base map.
 
 - Official ICAO maps for Denmark are available from the Danish `AIM Naviair
-  <https://aim.naviair.dk/en/charts/>`_
+  <https://aim.naviair.dk/charts/>`_. The website offers the charts as GeoTIFF and
+  PDF files. Choose GeoTIFF.
 
 - Official ICAO maps for Spain are available from the Spanish `Insignia Servicio
   de Información Aeronáutica
@@ -37,7 +38,7 @@ tools that convert GeoTIFF to MBTILES.
 
 - Official ICAO maps for Switzerland are available from the Swiss `Federal
   Office of Topography swisstopo
-  <https://www.swisstopo.admin.ch/en/geodata/aero/icao.html>`_
+  <https://www.swisstopo.admin.ch/en/digital-aeronautical-chart-icao>`_
 
 - Official VFR raster charts are available from the `United States Federal
   Aviation Administration
@@ -47,7 +48,7 @@ tools that convert GeoTIFF to MBTILES.
 Conversion Tool: QGIS
 ---------------------
 
-Users have successfully used the free tool `QGIS <https://qgis.org/en/site>`_ to
+Users have successfully used the free tool `QGIS <https://qgis.org/>`_ to
 convert GeoTIFF files to MBTILES, which can then be used with **Enroute Flight
 Navigation**.
 
@@ -64,7 +65,7 @@ kindly provided the following short tutorial.
 - Install QGIS on your desktop computer. On Fedora Linux, we found that the
   packages provided by the default software repository were outdated and lacked
   the necessary functionality.  We followed the installation instructions on
-  the `QGIS website <https://qgis.org/en/site/forusers/download.html>`_ to
+  the `QGIS website <https://qgis.org/download/>`_ to
   install a current and full-featured version of the program.
 
 - Open QGIS. Create a new project and open the GeoTIFF file in QGIS by
