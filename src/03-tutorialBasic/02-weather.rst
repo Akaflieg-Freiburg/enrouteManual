@@ -25,9 +25,11 @@ this.
    Weather Information
 
 
-The page body displays a list of stations that are within 85 nm around your
-current position or your intended flight route.  As you can see in the picture,
-the following information is shown.
+The page body displays a list of stations in an area that extends about 60 nm or
+more around your current position and your intended flight route.  If your
+position and your route together span more than 500 nm, the app ignores the route
+and requests data for the area around your position only.  As you can see in the
+picture, the following information is shown.
 
 - ICAO identifier for Station and Airport name
 

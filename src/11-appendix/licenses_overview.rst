@@ -4,7 +4,7 @@
 - `Anti-aliasing rasterizer from FreeType 2 <http://www.freetype.org>`_. Freetype Project License or GNU General Public License v2.0 only.
 - `Apache Tika MimeType Definitions <https://github.com/apache/tika/tree/main/tika-core/src/main/resources/org/apache/tika/mime>`_. Apache License 2.0.
 - `BLAKE2 (reference implementation) <https://blake2.net/>`_. Creative Commons Zero v1.0 Universal or Apache License 2.0.
-- `BlueZ <http://www.bluez.org/>`_. GNU General Public License v2.0 only (This does not force user code to be GPL'ed. For more info see details.).
+- `BlueZ <https://git.kernel.org/pub/scm/bluetooth/bluez.git/>`_. GNU General Public License v2.0 only (This does not force user code to be GPL'ed. For more info see details.).
 - `Catch2 <https://github.com/catchorg/Catch2>`_. Boost Software License 1.0.
 - `Clip2Tri Polygon Triangulation Library <https://github.com/raptor/clip2tri>`_. MIT License.
 - `Clipper Polygon Clipping Library <https://sourceforge.net/projects/polyclipping/>`_. Boost Software License 1.0.
@@ -14,7 +14,7 @@
 - `D3D12 Memory Allocator <https://github.com/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator>`_. MIT License.
 - `Data Compression Library (zlib) <https://zlib.net/>`_. zlib License.
 - `DejaVu Fonts <https://dejavu-fonts.github.io/>`_. Bitstream Vera Font License.
-- `Earth Gravitational Model <https://earth-info.nga.mil>`_. Public Domain.
+- `Earth Gravitational Model <https://cddis.nasa.gov/926/egm96/egm96.html>`_. Public Domain.
 - `Easing Equations by Robert Penner <http://robertpenner.com/easing/>`_. BSD 3-clause "New" or "Revised" License.
 - `Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles <https://github.com/google/double-conversion>`_. BSD 3-clause "New" or "Revised" License.
 - `Emoji Segmenter <https://github.com/google/emoji-segmenter>`_. Apache License 2.0.
@@ -56,13 +56,13 @@
 - `Poly2Tri Polygon Triangulation Library <https://github.com/greenm01/poly2tri>`_. BSD 3-clause "New" or "Revised" License.
 - `Presentation Time Protocol <https://wayland.freedesktop.org>`_. MIT License.
 - QEventDispatcher on macOS. BSD 3-clause "New" or "Revised" License.
-- `Qt Toolkit, Libraries and Modules <https://qt.io>`_. GNU General Public License v3.0.
+- `Qt Toolkit, Libraries and Modules <https://www.qt.io/>`_. GNU General Public License v3.0.
 - `Secure Hash Algorithm SHA-1 <http://www.dominik-reichl.de/projects/csha1/>`_. Public Domain.
 - Secure Hash Algorithm SHA-3 - brg_endian. BSD 2-clause "Simplified" License.
 - Secure Hash Algorithm SHA-3 - Keccak. Creative Commons Zero v1.0 Universal.
 - Secure Hash Algorithms SHA-384 and SHA-512. BSD 3-clause "New" or "Revised" License.
 - `Shadow values from Angular Material <https://angularjs.org/>`_. MIT License.
-- `SipHash Algorithm <https://131002.net/siphash/>`_. Creative Commons Zero v1.0 Universal.
+- `SipHash Algorithm <https://www.aumasson.jp/siphash/>`_. Creative Commons Zero v1.0 Universal.
 - Smooth Scaling Algorithm. BSD 2-clause "Simplified" License and Imlib2 License.
 - `SQLite <https://www.sqlite.org/>`_. SQLite Blessing.
 - `sRGB color profile icc file <http://www.color.org/>`_. International Color Consortium License.

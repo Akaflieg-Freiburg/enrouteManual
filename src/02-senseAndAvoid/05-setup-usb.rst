@@ -34,7 +34,9 @@ Step 1: Configure a Data Connection to the USB Device
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Follow the steps described in the Section :ref:`SettingsDataConnectionsPage`.
-You will need to know or guess the name of the USB device on your device.
+On Android, the app adds the connection automatically when you plug in the USB
+cable and grant access to the USB device. On all other platforms, you will need
+to know or guess the name of the USB device.
 
 
 Step 2: Check Connectivity
