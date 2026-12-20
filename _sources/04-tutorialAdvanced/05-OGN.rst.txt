@@ -2,7 +2,7 @@ Receive Traffic Data via the Internet
 =====================================
 
 Starting with version 2.34.0, **Enroute Flight Navigation** is able to receive
-traffic data from the `Open Glider Network <http://wiki.glidernet.org/about>`__
+traffic data from the `Open Glider Network <https://wiki.glidernet.org/about>`__
 and display traffic data in the moving map as long as no proper traffic data
 receiver is available.
 
@@ -42,9 +42,8 @@ To check, open the main menu and navigate to the "Information" menu.  Choose the
 entry "Traffic Receiver". The page "Traffic Data Receiver" will open.
 
 On the page "Traffic Data Receiver", look for the text field "Connection
-Status". If the text field is highlighted in yellow and starts with "OGN
-glidernet.org APRS-IS connection", then your connection has been configured
-successfully.
+Status". If the text field is highlighted in yellow and starts with "Open Glider
+Network-Connection", then your connection has been configured successfully.
 
 
 Step 3: Filtering Out Your Own Aircraft (optional)

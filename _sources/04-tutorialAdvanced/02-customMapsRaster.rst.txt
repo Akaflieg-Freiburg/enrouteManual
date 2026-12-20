@@ -35,7 +35,7 @@ Download Raster Charts
 ----------------------
 
 For many European countries, we distribute the VFR charts published by the
-`open flightmaps <https://www.openflightmaps.org>`_ project.  These charts follow
+`open flightmaps <https://openflightmaps.org/>`_ project.  These charts follow
 the familiar style of the official ICAO charts and cover, among others, Austria,
 France, Germany, Italy, Poland, Sweden and Switzerland.  The charts are updated
 with every AIRAC cycle, that is, every 28 days.  In addition, we distribute the
@@ -74,7 +74,7 @@ is able to import MBTILES files containing raster data.
 MBTILES Map Data Sources
 ........................
 
-The website `open flightmaps <https://www.openflightmaps.org>`_ provides
+The website `open flightmaps <https://openflightmaps.org/>`_ provides
 excellent aviation maps in raster format for a variety of European countries, as
 well as South Africa and Namibia.  Most of these maps can be downloaded
 directly within the app, as explained in the section :ref:`rasterDownload`.  We

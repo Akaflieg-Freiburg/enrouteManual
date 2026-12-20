@@ -47,7 +47,7 @@ Installation on Mac Computers
 
 Installation on Linux Desktop Machines
   **Enroute Flight Navigation** is available for free on `flathub.org
-  <https://flathub.org/apps/details/de.akaflieg_freiburg.enroute>`_.  Depending
+  <https://flathub.org/en/apps/de.akaflieg_freiburg.enroute>`_.  Depending
   on your Linux distribution, you might also find the app in the software
   management application on your computer.
 
@@ -61,10 +61,10 @@ conditions. Depending on the platform, you might need to grant the necessary
 permissions for the app to run.
 
 **Enroute Flight Navigation** cannot be used without geographic maps. As the
-last step, the app will suggest downloading maps that are relevant for your
-current location. Once the map download has finished, **Enroute Flight
-Navigation** will process the map data and update the map display after a minute
-or so.
+last step, the app automatically downloads the maps for your current location and
+may suggest additional ones. This requires that the app has permission to access
+your location. Once the map download has finished, **Enroute Flight Navigation**
+will process the map data and update the map display after a minute or so.
 
 
 .. _setUpSetAircraft:

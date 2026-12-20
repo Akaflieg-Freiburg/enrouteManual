@@ -11,7 +11,7 @@ file formats and text data items is found at the end of this section.
 There are five ways to import files into **Enroute Flight Navigation**.
 
 - Import Files and Text Data Shared by Other Apps
-- Import Files from Local or Remote Storage
+- Import Files from Local or Remote Storage (Android, Linux and macOS only)
 - Drag-and-Drop (Linux and macOS only)
 - Copy-and-Paste (Linux and macOS only)
 - Command line (Linux and macOS only)
@@ -30,7 +30,7 @@ most users employ one of the following programs to transfer and access files
 and data.
 
 - Web browsers allow downloading and opening files from the internet.
-- Apps such as Google Maps share text data items.
+- Apps such as Organic Maps share text data items.
 - File management apps can open files stored on your device.
 - Most file management apps also allow opening files stored on cloud services
   connected to your devices. Some cloud services come with specialized apps.
@@ -71,8 +71,8 @@ scenario, do the following.
   or remote storage, as explained in the next section.
 
 
-Import Files from Local or Remote Storage
------------------------------------------
+Import Files from Local or Remote Storage (Android, Linux and macOS Only)
+-------------------------------------------------------------------------
 
 There are scenarios where the operating system cannot identify the file type and
 does not offer to open a given file with **Enroute Flight Navigation**.  In
@@ -85,7 +85,7 @@ import files.
 2. Open **Enroute Flight Navigation**. Use the main menu to navigate to one of
    the pages listed below.
 3. Open the three-dot-menu in the top right corner of the screen and choose the
-   item "Import".  A file dialog will open.
+   item "Import…".  A file dialog will open.
 4. Select the file and click on the button "Import". Depending on the content, the
    app will ask how to import the data. The section :ref:`importDialogs`
    describes the dialogs.
@@ -93,6 +93,10 @@ import files.
 .. note:: There are systems where the file dialog shows only files of one specific
    type. If you cannot see your file, look for a button or drop-down-menu in the
    file dialog that allows choosing the file types.
+
+.. note:: On iPhone and iPad devices, the item "Import…" does not open a file
+   dialog.  It only shows a hint.  Use the app "Files" instead: Locate your file,
+   open the share menu and choose **Enroute Flight Navigation**.
 
 
 Pages with File Import Functionality
@@ -166,7 +170,7 @@ Functionality             File Format
 Airspace Data             `CUB <https://github.com/naviter/seeyou_file_formats>`_
 Airspace Data             `OpenAir <https://pyopenair.readthedocs.io/en/latest/openair.html>`_
 Approach Charts           `GeoTIFF <https://trac.osgeo.org/geotiff>`_
-Approach Chart Collection `ZIP <https://en.wikipedia.org/wiki/ZIP_(file_format)>`_/`TripKit <https://mpmediasoft.de/products/AIPBrowserDE/help/AIPBrowserDE%20-%20Trip-Kit-Spezifikation.html>`_
+Approach Chart Collection `ZIP <https://en.wikipedia.org/wiki/ZIP_(file_format)>`_/`TripKit <https://mpmediasoft.de/products/AIPBrowserDE/help/AIPBrowserDE-Trip-Kit-Spezifikation.html>`_
 FLARM Test Data           Text file
 Flight Routes             `Garmin FPL <https://www8.garmin.com/xmlschemas/FlightPlanv1.xsd>`_
 Flight Routes             `GPX <https://en.wikipedia.org/wiki/GPS_Exchange_Format>`_
@@ -175,6 +179,7 @@ Flight Routes             `MSFS PLN <https://docs.flightsimulator.com/html/Conte
 Raster Maps               `MBTILES <https://docs.mapbox.com/help/glossary/mbtiles/>`_
 Vector Maps               `MBTILES <https://docs.mapbox.com/help/glossary/mbtiles/>`_
 Waypoint Collections      `GeoJSON <https://en.wikipedia.org/wiki/GeoJSON>`_
+Waypoint Collections      `GPX <https://en.wikipedia.org/wiki/GPS_Exchange_Format>`_
 Waypoints                 `CUP <https://downloads.naviter.com/docs/SeeYou_CUP_file_format.pdf>`_
 ========================= ===================================
 
@@ -184,9 +189,13 @@ Supported Text Data Items
 
 **Enroute Flight Navigation** accepts text data items in the following formats.
 
-* Google Map Link
-* Shortened Google Map Link
+* GEO URLs
+* Google Maps Link
+* Location shared by the app Mapy.com
 * OpenStreetMap Link
 * WeGo Link
-* Shortened WeGo Link
-* GEO URLs
+
+The text must contain the coordinates of the location.  Shortened links usually do
+not contain coordinates and cannot be imported.  This includes the links shared by
+the app "Google Maps".  The section :ref:`mappingTools` describes apps that work
+well with **Enroute Flight Navigation**.

@@ -28,9 +28,11 @@ Data".
 MBTILES Map Data Sources
 ------------------------
 
-The website `maptiler data <https://data.maptiler.com/downloads/planet/>`_
+The website `MapTiler <https://www.maptiler.com/on-prem-datasets/planet/>`_
 provides excellent vector maps that can be installed alongside the base maps
 provided by **Enroute Flight Navigation**, in order to provide high-detail maps
-for specific regions of interest.
+for specific regions of interest.  Open the page of the region that you need and
+choose the dataset "OpenStreetMap vector tiles", which follows the OpenMapTiles
+schema.
 
 Please let us know if you know of other map data sources!

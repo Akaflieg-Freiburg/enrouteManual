@@ -16,7 +16,8 @@ shows only entries that match all of them.
 
 In lists where a tap opens or loads an entry, you can press the Return key to
 choose the first entry. To find the weather at Stuttgart airport, for instance,
-open the page "Weather," type "EDDS" and press Return.
+open the page "Weather," tap on the field "Filter by Name" (or press Ctrl+F),
+type "EDDS" and press Return.
 
 
 .. _selectionMode:
@@ -46,17 +47,18 @@ filter are deselected automatically.
 
 The following pages allow selecting several entries.
 
-============================================== ==============================
+============================================== =============================================
 Page                                           Actions
-============================================== ==============================
+============================================== =============================================
 :ref:`aircraftLibraryPage`                     Remove
 :ref:`routeLibraryPage`                        Remove
 :ref:`Library/Maps and Data <mapsAndDataPage>` Download or update, uninstall
-:ref:`waypointLibraryPage`                     Share or export, save, remove
-============================================== ==============================
+:ref:`waypointLibraryPage`                     Share or export, save (Android only), remove
+============================================== =============================================
 
 In the "VAC" tab of the page "Map and Data Library," only charts that you have
-imported yourself can be selected.
+imported yourself can be selected. The only action available there is to
+uninstall the charts.
 
 
 Swipe to Remove

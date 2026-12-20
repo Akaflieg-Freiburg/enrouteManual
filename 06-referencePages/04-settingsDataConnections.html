@@ -151,8 +151,8 @@ connection.</p>
 </dd>
 <dt>Red</dt><dd><p><strong>Enroute Flight Navigation</strong> failed to open the connection.</p>
 </dd>
-<dt>White</dt><dd><p><strong>Enroute Flight Navigation</strong> has opened the connection, but is not receiving
-any data from a traffic data receiver.</p>
+<dt>No color</dt><dd><p>The connection is being established, or it is open but no heartbeat signal has
+been received.</p>
 </dd>
 </dl>
 <p>Tap on a connection to obtain more detailed information, check the data flow, or
@@ -209,6 +209,11 @@ receiver that we have seen.  Manual configuration of TCP connections should
 never be necessary.  If you are aware of hardware that uses an internet
 address/port combination not covered by the predefined connections, then please
 open the main menu and use the entry “Bug Report” to let us know.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Traffic data receivers that require a password in addition to the Wi-Fi
+password are not supported on iPhone and iPad devices.</p>
 </div>
 <p>To configure a new TCP data connection, proceed as follows.</p>
 <ul class="simple">
@@ -334,6 +339,10 @@ access the USB device.  Choose “Always” to grant permanent access.</p></li>
 <li><p><strong>Enroute Flight Navigation</strong> will start and immediately connect to your
 traffic data receiver.  Check the connectivity status by looking at the
 relevant entry in the list of data connections.</p></li>
+<li><p>New connections use a baud rate of 9600, one stop bit and no flow control.  If
+your traffic data receiver uses other settings, tap on the new entry in the
+list of data connections and change the settings in the dialog “Connection
+Info”, as described in the section <a class="reference internal" href="../07-referenceDialogs/01-connectionInfo.html#connectioninfodialog"><span class="std std-ref">Connection Info</span></a>.</p></li>
 </ul>
 <p>In the future, <strong>Enroute Flight Navigation</strong> will automatically detect and
 connect to your traffic receiver a few seconds after it is connected to your
@@ -354,8 +363,11 @@ from the menu.  A device discovery dialog will open.</p></li>
 device.  If necessary, tap on the button “Scan for Devices” to re-start the
 device discovery process.</p></li>
 <li><p>Choose the relevant serial port from the list. A data connection to that
-serial port has now been configured.  <strong>Enroute Flight Navigation</strong> attempts
-to guess the necessary parameters (such as bit rate) automatically.</p></li>
+serial port has now been configured.  New connections use a baud rate of 9600,
+one stop bit and no flow control.</p></li>
+<li><p>If your traffic data receiver uses other settings, tap on the new entry in the
+list of data connections and change the settings in the dialog “Connection
+Info”, as described in the section <a class="reference internal" href="../07-referenceDialogs/01-connectionInfo.html#connectioninfodialog"><span class="std std-ref">Connection Info</span></a>.</p></li>
 <li><p><strong>Enroute Flight Navigation</strong> will try to connect to your traffic data
 receiver via the serial port.  Check the connectivity status by looking at the
 relevant entry in the list of data connections.</p></li>
@@ -367,7 +379,7 @@ device.</p>
 </section>
 <section id="open-glider-network-connection">
 <h3>Open Glider Network Connection<a class="headerlink" href="#open-glider-network-connection" title="Link to this heading"></a></h3>
-<p>The <a class="reference external" href="http://wiki.glidernet.org/about">Open Glider Network</a> is a network of
+<p>The <a class="reference external" href="https://wiki.glidernet.org/about">Open Glider Network</a> is a network of
 ground stations and internet servers operated by volunteers. It collects FLARM
 and ADS-B data and distributes this data in real time via an internet service.</p>
 <p>Starting with version 2.34.0, <strong>Enroute Flight Navigation</strong> is able to display

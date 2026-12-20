@@ -26,8 +26,8 @@ This section describes the dialog window in detail.
 Title and Subtitle
 ------------------
 
-The title bar shows the name and ICAO identifier of the station whose METAR and
-TAF are shown. Identifiers are shown only if the window is wide enough.
+The title bar shows the ICAO identifier and the name of the station whose METAR
+and TAF are shown. Long names are truncated if the window is too narrow.
 
 If current positioning data is available, the window shows a subtitle line with
 directions for flight to the weather station. The section :ref:`directionItem`
@@ -108,10 +108,10 @@ Warnings Concerning Aircraft Performance
 Explanatory Text
 
   Whenever warnings are shown, **Enroute Flight Navigation** also displays a
-  brief explanatory text.  The text contains hyperlinks that can be used to hide
-  the explanatory text, or hide all performance warnings altogether. Use the
-  :ref:`settings_page` page to re-enable warnings after they have been switched
-  off.
+  brief explanatory text.  Tap on the link "Hide this explanation." to hide
+  the text. The link "Hide performance warnings." then appears in its place; tap
+  on it to hide all performance warnings altogether. Use "Show All Warnings" on
+  the page :ref:`settings_page` to show the warnings and the text again.
 
 **Enroute Flight Navigation** uses the standard rule-of-thumb estimate that the
 takeoff distance increases by 15% and the climb rate decreases by 7.5% for every

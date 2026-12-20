@@ -150,11 +150,15 @@ Germany. Never use true altitudes to judge vertical distances to airspaces!</p>
 </div>
 <p><strong>Enroute Flight Navigation</strong> computes altitude and pressure altitude from
 static pressure data reported by traffic data receivers and from QNH data
-reported by nearby airfields.  If <strong>Enroute Flight Navigation</strong> is not connected
-to a traffic data receiver or if the traffic data receiver does not report
-static pressure, then no pressure altitude is available.  <strong>Enroute Flight
-Navigation</strong> measures cabin altitude using the pressure sensor installed in your
-mobile device.</p>
+reported by nearby airfields.  <strong>Enroute Flight Navigation</strong> measures cabin
+altitude using the pressure sensor installed in your mobile device, if there is
+one.</p>
+<p>If <strong>Enroute Flight Navigation</strong> is not connected to a traffic data receiver or
+if the traffic data receiver does not report static pressure, then no pressure
+altitude is available, unless the option “Use cabin pressure…” on the page
+<a class="reference internal" href="../06-referencePages/02-aircraft.html#aircraftpage"><span class="std std-ref">Aircraft</span></a> is enabled.  In that case, <strong>Enroute Flight Navigation</strong> uses
+the cabin altitude as the pressure altitude.  Please read the warnings on the
+page <a class="reference internal" href="../06-referencePages/02-aircraft.html#aircraftpage"><span class="std std-ref">Aircraft</span></a> before you enable this option.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>As a rule of thumb, any traffic data receiver that handles ADS-B
@@ -173,8 +177,7 @@ causes.</p>
 <section id="density-altitude">
 <h3>Density Altitude<a class="headerlink" href="#density-altitude" title="Link to this heading"></a></h3>
 <p><strong>Density altitude</strong> is the altitude at which an aircraft flying in the ICAO
-standard atmosphere experiences an air density equal to the density measured by
-the ambient pressure/temperature sensors of your device.</p>
+standard atmosphere experiences an air density equal to that of the ambient air.</p>
 <p><strong>Enroute Flight Navigation</strong> computes the density altitude from METAR data, but
 only for airfields reporting the necessary data.</p>
 </section>

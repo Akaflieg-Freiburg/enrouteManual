@@ -30,9 +30,7 @@ The section :ref:`mainPage` covers the traffic display in detail.
 
 .. note:: To show only relevant traffic, **Enroute Flight Navigation** will
     display traffic factors only if the vertical distance is less than 1,500 m
-    and the horizontal distance less than 20 nm. Aircraft on the ground will
-    not be shown at all, provided that your traffic data receiver reports the
-    flight status.
+    and the horizontal distance less than 20 nm.
 
 
 Flarmnet Data
@@ -40,12 +38,10 @@ Flarmnet Data
 
 **Enroute Flight Navigation** is able to use the database from `Flarmnet.org
 <https://www.flarmnet.org/flarmnet/>`_ to identify aircraft and to show the
-aircraft registration in the moving map display.  The process does not require
-user interaction: once the app connects to a FLARM device and receives traffic
-information, the Flarmnet database will automatically be downloaded and updated
-with every map update.  If desired, the database can also be downloaded manually
-on the page "Maps and Data" (open the main menu and go to "Library/Maps and
-Data").
+aircraft registration in the moving map display.  The Flarmnet
+database is downloaded and updated together with the maps.  If desired, the
+database can also be downloaded manually on the page "Maps and Data" (open the
+main menu and go to "Library/Maps and Data").
 
 
 Limitations
@@ -56,7 +52,9 @@ Traffic Warnings
 
 **Enroute Flight Navigation** does not issue traffic warnings.  The app contains
 no collision avoidance algorithms.  Color coding of traffic according to
-relevance works best with FLARM devices.
+relevance works best with FLARM devices.  For traffic data from the Open Glider
+Network, the colors reflect only the current distance; see the section
+:ref:`trafficColorCoding`.
 
 
 Platform Support
@@ -67,8 +65,6 @@ Bluetooth communication is not supported at all on iPhone or iPad devices.  On
 Mac computers running macOS, Bluetooth and serial port connections are
 supported.
 
-Applications are not allowed to read the Wi-Fi status on iOS platforms. For that
-reason, **Enroute Flight Navigation** cannot determine the ID of the traffic
-data receiver when connecting via Wi-Fi. As a result, traffic data receiver
-passwords cannot be stored when using iPhone or iPad devices.
+Some traffic data receivers require a password in addition to the Wi-Fi password.
+Connections to these receivers are not supported on iPhone or iPad devices.
 

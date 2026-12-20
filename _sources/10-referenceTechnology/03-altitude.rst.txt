@@ -47,11 +47,16 @@ vertical aircraft positions.
 
 **Enroute Flight Navigation** computes altitude and pressure altitude from
 static pressure data reported by traffic data receivers and from QNH data
-reported by nearby airfields.  If **Enroute Flight Navigation** is not connected
-to a traffic data receiver or if the traffic data receiver does not report
-static pressure, then no pressure altitude is available.  **Enroute Flight
-Navigation** measures cabin altitude using the pressure sensor installed in your
-mobile device.
+reported by nearby airfields.  **Enroute Flight Navigation** measures cabin
+altitude using the pressure sensor installed in your mobile device, if there is
+one.
+
+If **Enroute Flight Navigation** is not connected to a traffic data receiver or
+if the traffic data receiver does not report static pressure, then no pressure
+altitude is available, unless the option "Use cabin pressure..." on the page
+:ref:`aircraftPage` is enabled.  In that case, **Enroute Flight Navigation** uses
+the cabin altitude as the pressure altitude.  Please read the warnings on the
+page :ref:`aircraftPage` before you enable this option.
 
 .. note:: As a rule of thumb, any traffic data receiver that handles ADS-B
   signals will report static pressure, as static pressure is required to
@@ -71,8 +76,7 @@ Density Altitude
 ^^^^^^^^^^^^^^^^
 
 **Density altitude** is the altitude at which an aircraft flying in the ICAO
-standard atmosphere experiences an air density equal to the density measured by
-the ambient pressure/temperature sensors of your device.
+standard atmosphere experiences an air density equal to that of the ambient air.
 
 **Enroute Flight Navigation** computes the density altitude from METAR data, but
 only for airfields reporting the necessary data.

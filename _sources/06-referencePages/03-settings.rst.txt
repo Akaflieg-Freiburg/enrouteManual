@@ -91,6 +91,10 @@ categories of notifications that you would like to hear.
 - **Warning • Navigation:** Warnings about your flight.
 - **Alert:** Situations that require immediate action.
 
+.. note:: The categories "Information • Navigation", "Warning • Navigation" and
+    "Alert" are reserved for future versions. The app does not issue
+    notifications of these categories at present.
+
 To switch voice notifications off, deselect all categories. Use the button "Voice
 Test" to check that the speech output of your device works.
 
@@ -98,9 +102,15 @@ Test" to check that the speech output of your device works.
 Show All Warnings
 ^^^^^^^^^^^^^^^^^
 
-This entry is visible if you have disabled warnings by selecting "Do not ask
-again" or "Dismiss warning" in an appropriate dialog. Tap on this entry to
-re-enable all warnings.
+This entry is visible if you have disabled warnings in one of the following ways.
+
+- You have checked "Always open external web sites and apps, do not ask again"
+  when the app asked for your consent.
+- You have tapped on "Dismiss this warning." in the :ref:`notamDialog`.
+- You have tapped on "Hide this explanation." or "Hide performance warnings." in
+  the :ref:`metarDialog`.
+
+Tap on this entry to re-enable all warnings.
 
 
 System
@@ -123,8 +133,8 @@ This setting is essential if your device has reception problems or if you use
   **must** choose the traffic receiver as a primary position data source. Flight
   simulators broadcast position information of simulated aircraft via Wi-Fi,
   using the same protocol that a traffic data receiver would use in a real
-  plane. As long as the built-in satnav receiver is selected, all position
-  information provided by your flight simulator is ignored.
+  plane. As long as the built-in satnav receiver is selected and provides a
+  position, all position information provided by your flight simulator is ignored.
 
 .. note:: Setting a traffic receiver as a primary position data source is safe
     even when the app is not connected to a traffic receiver. When no traffic

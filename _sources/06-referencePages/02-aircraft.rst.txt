@@ -128,11 +128,6 @@ volume.  Horizontal distances can be shown in nautical miles, kilometers or
 statute miles, vertical distances in feet or meters, and fuel volumes in liters
 or U.S. gallons (1 U.S. gallon = 3.785 l).
 
-.. note:: Versions of **Enroute Flight Navigation** before 4.0.0 converted
-  gallons with the factor of the imperial gallon (4.546 l).  If you entered the
-  fuel consumption of your aircraft in gallons per hour with an earlier version,
-  please re-check the value shown on this page.
-
 
 True airspeed
 ^^^^^^^^^^^^^

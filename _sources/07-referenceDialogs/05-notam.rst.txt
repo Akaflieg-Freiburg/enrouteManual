@@ -16,9 +16,10 @@ tap on the link "full report" next to the words "NOTAMs available" in the
 
 .. warning::
 
-  **The list is not complete.** It contains only NOTAMs that are centered within
-  20 nm of the point and that cover the point. Other NOTAMs may apply to your
-  flight. Always obtain an official briefing before you fly.
+  **The list is not complete.** It contains only NOTAMs for VFR traffic
+  that are centered within 20 nm of the point and that cover the point. Other
+  NOTAMs may apply to your flight. Always obtain an official briefing before you
+  fly.
 
 The NOTAMs are grouped by the time when they become effective, under headings
 such as "Current," "Next 24h" and "Next 90 days."

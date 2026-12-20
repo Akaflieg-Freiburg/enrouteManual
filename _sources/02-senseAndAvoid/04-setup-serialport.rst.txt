@@ -51,9 +51,10 @@ highlighted in green, then **Enroute Flight Navigation** has already found the
 traffic receiver and has connected to it. Congratulations, you are done!
 
 If the entry "Traffic Receiver" is not highlighted in green, then something has
-gone wrong.  Open the main menu and go to "Information/Traffic Receiver".  Make
-sure that your device is in discoverable mode and use the button "Reconnect".
-Failing that, you are out of luck.
+gone wrong.  Make sure that the cable is connected and that the baud rate is
+correct; the section :ref:`connectionInfoDialog` explains how to change it.  Then
+open the main menu, go to "Information/Traffic Receiver" and use the button
+"Reconnect".  Failing that, you are out of luck.
 
 
 Daily Operations
@@ -121,7 +122,7 @@ running::
 
   ls -l /dev/tty*
 
-The output will show the group name (usually the third column from the left),
+The output will show the group name (usually the fourth column from the left),
 and you can add your user to that group instead.
 
 

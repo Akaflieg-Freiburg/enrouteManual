@@ -26,16 +26,21 @@ This manual uses the words "Bearing Mode" and "Autopan Mode" to describe two
 settings that govern the behavior of the map display.
 
 Bearing Mode
-  The moving map can operate in two "bearing modes". In the mode "north up", the
+  The moving map can operate in three "bearing modes". In the mode "north up", the
   map is rotated so that the north direction is up, as you would expect from a
   paper map.  In the mode "track up", the map is rotated according to your
-  direction of movement, so that your flight direction is up.
+  direction of movement, so that your flight direction is up.  In the mode "user
+  defined direction up", the map keeps the direction that you have chosen. The app
+  enters this mode when you rotate the map with two fingers, or when you move the
+  map in the mode "track up". To return to the previous mode, tap on the button
+  with the north arrow.
 
 Autopan Mode
   If the autopan mode is on, the map is automatically moved, so that the
-  position of your aircraft is near the center of the map display. If the autopan
-  mode is off, the map is not moved and the position of your aircraft might not
-  be visible on the map.
+  position of your aircraft is near the center of the map display. In flight, the
+  app shows your aircraft away from the center, so that you see more of the area
+  ahead of you. If the autopan mode is off, the map is not moved and the position
+  of your aircraft might not be visible on the map.
 
 
 Route Information Bar
@@ -57,6 +62,7 @@ ETE    Estimated Time Enroute to the waypoint.
 ETA    Estimated Arrival Time at the waypoint, in UTC.
 ====== ==============
 
+- The column TC is hidden if the display is too narrow.
 - The units for the distance are chosen according to the settings on the
   Aircraft Page.
 - If the information cannot be computed (e.g. because the position is unknown,
@@ -86,7 +92,9 @@ UTC    Current time.
 - The units for the altitude display are chosen according to the settings on the
   Aircraft Page.
 - The pressure altitude is only available if your device is connected to a traffic
-  receiver (such as a PowerFLARM device) that reports the pressure altitude.
+  receiver (such as a PowerFLARM device) that reports the pressure altitude, or
+  if your device has a pressure sensor and the option "Use cabin pressure..." on
+  the page :ref:`aircraftPage` is enabled.
 - The units for the ground speed display are chosen according to the settings on
   the Aircraft Page.
 - Pressure altitude and current time are hidden if the display is not wide enough.
@@ -164,9 +172,10 @@ Information
   :ref:`make a donation <donate>`.
 
 Manual
-  Read this manual, or download it as an ebook or PDF file. Before the app opens an
-  external web site, it asks for your consent. Check "Always open external web
-  sites, do not ask again" if you do not want to be asked every time. Use "Show
+  Read this manual, or download it as an ebook or PDF file. On Linux and macOS,
+  the manual opens in your web browser. Before the app opens an external web
+  site, it asks for your consent. Check "Always open external web sites and
+  apps, do not ask again" if you do not want to be asked every time. Use "Show
   All Warnings" on the page :ref:`settings_page` to revert this decision.
 
 Bug Report
@@ -190,7 +199,7 @@ Moving Map
 
 The moving map shows a physical map with shaded terrain relief, overlaid with
 aviation data.  At low zoom values, the map looks similar to the standard
-1:50,000 ICAO maps. At higher zoom values, the map will also show traffic
+1:500,000 ICAO maps. At higher zoom values, the map will also show traffic
 circuits and control zone procedures, as you would expect from an approach
 chart.
 
@@ -205,8 +214,8 @@ The moving map shows the following additional items.
 - To give you a rough estimate for the horizontal distances, the map features a
   scale. Depending on screen orientation, the scale is shown at the bottom or at
   the left of the screen.
-- At the very bottom of the screen, there is a copyright notice. Click on the
-  notice to open a dialog window with more detailed information.
+- At the bottom right of the map, there is a copyright notice. Click on the notice
+  to open a dialog window with more detailed information.
 
 
 Gesture Controls
@@ -214,9 +223,10 @@ Gesture Controls
 
 The moving map can be controlled by standard gestures.
 
-- **Mouse Wheel:** On desktop computers, the mouse wheel zooms in and out.
+- **Mouse Wheel:** On desktop computers, the mouse wheel zooms in and out. Hold
+  the Ctrl key while turning the wheel to rotate the map.
 - **Pinch Gesture:** On touch-screen devices, the pinch gesture zooms in and
-  out.
+  out. Turn the two fingers to rotate the map.
 - **Pan Gesture:** On touch-screen devices, the pan gesture moves the
   map and sets the autopan mode to "off".
 - **Tap-and-hold Gesture:** Tap-and-hold anywhere in the map to open the
@@ -289,6 +299,8 @@ horizontal distance less than 20 nm.
     algorithms.
 
 
+.. _trafficColorCoding:
+
 Color Coding
 ~~~~~~~~~~~~
 
@@ -302,6 +314,18 @@ Color  Meaning
 Green  No alarm.
 Yellow Alarm level 1. Collision predicted in 13-18 seconds.
 Red    Alarm level 2 or higher. Collision predicted in less than 13 seconds.
+====== ========
+
+If the app receives traffic data from the Open Glider Network, no alarm levels
+are available. The app then chooses the color from the current distance between
+you and the traffic. These colors do **not** predict a collision.
+
+====== ========
+Color  Meaning
+====== ========
+Green  All other traffic, and all traffic if your position is unknown.
+Yellow Horizontal distance less than 5 km, vertical distance less than 800 ft.
+Red    Horizontal distance less than 2 km, vertical distance less than 600 ft.
 ====== ========
 
 
@@ -340,21 +364,36 @@ Symbol                               Function
 Traffic labeling
 ~~~~~~~~~~~~~~~~~
 
-The traffic is labeled with the following pieces of information about the
-traffic, to the extent known.
+The labels differ for the two kinds of traffic. All information is shown to the
+extent known. Vertical distances use the units chosen in the settings on the
+Aircraft Page. A positive value indicates that the traffic is above you.
 
-- Traffic type. This is one of "Aircraft", "Airship", "Balloon", "Copter",
-  "Drone", "Glider", "Hang Glider", "Jet", "Paraglider", "Skydiver", "Static
-  Obstacle" and "Tow Plane".
+Traffic whose position is precisely known is labeled as follows.
+
+- The traffic type, but only for airships, skydivers and static obstacles, which
+  have no symbol of their own.
+- The relative vertical distance, followed by an arrow symbol pointing upwards,
+  downwards or sideways that indicates the vertical speed of the traffic. If the
+  vertical distance is more than 400 m, the label shows only ``+`` for traffic
+  above you and ``-`` for traffic below you. If the vertical distance is more
+  than 500 m, it shows ``++`` or ``--``.
+
+Traffic whose precise position is unknown is labeled as follows.
+
 - The traffic callsign.
-- The relative vertical distance, in the units for the distance chosen in the
-  settings on the Aircraft Page.  A positive value indicates that the traffic is
-  above you.
-- An arrow symbol pointing upwards, downwards or sideways indicates the
-  vertical speed of the traffic.
+- The traffic type. This is one of "Aircraft", "Airship", "Balloon", "Copter",
+  "Drone", "Glider", "Hang glider", "Jet", "Paraglider", "Skydiver", "Static
+  Obstacle" and "Tow Plane", or "Traffic" if the type is not known.
+- The words "Position unknown".
+- The relative vertical distance.
 
-.. note:: Traffic callsigns are shown only if the "FLARM Database" has been
-    installed in the page "Map and Data Library".
+The callsigns of all traffic, where known, are listed on the page
+:ref:`traffic_infopage`.
+
+.. note:: FLARM devices usually report traffic without callsigns. For this
+    traffic, callsigns are shown only if the "FLARM Database" has been installed
+    in the page "Map and Data Library". Other traffic data receivers report the
+    callsigns themselves.
 
 
 Flight Route
@@ -416,8 +455,9 @@ to traffic pattern are indicated by open ends of the pattern. The traffic
 circuit will show the traffic circuit altitude when the information is
 available.
 
-Entry routes into control zones, transversal routes as well as holding patterns
-are shown as solid blue lines. Exit routes are shown as dashed blue lines.
+Transit routes through control zones and holding patterns are shown as solid blue
+lines. Entry routes into control zones are shown as blue lines with long dashes,
+and exit routes as blue lines with short dashes.
 
 
 .. _sideView:
@@ -520,8 +560,10 @@ scenarios, vertical distances are greatly exaggerated.
   the moving map.
 
 - In vertical direction, **Enroute Flight Navigation** chooses a scale to
-  guarantee that the current position, the flight path for the next 7.5 minutes
-  and a height band of 6,000 ft are visible.
+  guarantee that the current position, the flight path for the next 7.5 minutes
+  and a height band from 3,000 ft below to 3,000 ft above your position are
+  visible. The view never extends more than 100 ft below the lowest terrain
+  shown, so that the height band is smaller when you fly close to the ground.
 
 
 Side View Features
@@ -546,15 +588,17 @@ the moving map. The following airspaces are shown.
 
 - Control Zones: Outlined with a dashed blue line, filled in light red.
 
-- Danger Zones, Restricted and Prohibited Airspaces: Outlined with a dashed red
+- Danger Zones, Restricted and Prohibited Airspaces: Outlined with a solid red
   line, with light red border.
 
-- Nature Preserve Areas: Outlined with a dashed green line, with light green
+- Nature Preserve Areas: Outlined with a solid green line, with light green
   border.
 
 - Radio Mandatory Zones, Traffic Information Areas, Traffic Information Zones,
   Aerodrome Traffic Zone: Outlined with a dashed blue line, filled in light
   blue.
+
+- Transponder Mandatory Zones: Outlined with a black dash-dotted line.
 
 - Parachute Jumping Exercise Areas, Special Use Airspaces: Outlined with a
   dashed red line.

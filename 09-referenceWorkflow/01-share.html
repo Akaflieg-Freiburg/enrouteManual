@@ -62,7 +62,7 @@
 <li class="toctree-l1 current"><a class="reference internal" href="../09-referenceWorkflow.html">User Interface: Workflows</a><ul class="current">
 <li class="toctree-l2 current"><a class="current reference internal" href="#">Import Data</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#import-files-and-text-data-shared-by-other-apps">Import Files and Text Data Shared by Other Apps</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#import-files-from-local-or-remote-storage">Import Files from Local or Remote Storage</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#import-files-from-local-or-remote-storage-android-linux-and-macos-only">Import Files from Local or Remote Storage (Android, Linux and macOS Only)</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="#pages-with-file-import-functionality">Pages with File Import Functionality</a></li>
 </ul>
 </li>
@@ -122,7 +122,7 @@ file formats and text data items is found at the end of this section.</p>
 <p>There are five ways to import files into <strong>Enroute Flight Navigation</strong>.</p>
 <ul class="simple">
 <li><p>Import Files and Text Data Shared by Other Apps</p></li>
-<li><p>Import Files from Local or Remote Storage</p></li>
+<li><p>Import Files from Local or Remote Storage (Android, Linux and macOS only)</p></li>
 <li><p>Drag-and-Drop (Linux and macOS only)</p></li>
 <li><p>Copy-and-Paste (Linux and macOS only)</p></li>
 <li><p>Command line (Linux and macOS only)</p></li>
@@ -138,7 +138,7 @@ most users employ one of the following programs to transfer and access files
 and data.</p>
 <ul class="simple">
 <li><p>Web browsers allow downloading and opening files from the internet.</p></li>
-<li><p>Apps such as Google Maps share text data items.</p></li>
+<li><p>Apps such as Organic Maps share text data items.</p></li>
 <li><p>File management apps can open files stored on your device.</p></li>
 <li><p>Most file management apps also allow opening files stored on cloud services
 connected to your devices. Some cloud services come with specialized apps.</p></li>
@@ -180,8 +180,8 @@ menu after a tap-and-hold gesture.  Alternatively, import the file from local
 or remote storage, as explained in the next section.</p>
 </div>
 </section>
-<section id="import-files-from-local-or-remote-storage">
-<h2>Import Files from Local or Remote Storage<a class="headerlink" href="#import-files-from-local-or-remote-storage" title="Link to this heading"></a></h2>
+<section id="import-files-from-local-or-remote-storage-android-linux-and-macos-only">
+<h2>Import Files from Local or Remote Storage (Android, Linux and macOS Only)<a class="headerlink" href="#import-files-from-local-or-remote-storage-android-linux-and-macos-only" title="Link to this heading"></a></h2>
 <p>There are scenarios where the operating system cannot identify the file type and
 does not offer to open a given file with <strong>Enroute Flight Navigation</strong>.  In
 these settings, <strong>Enroute Flight Navigation</strong> offers an alternative mechanism to
@@ -193,7 +193,7 @@ your device.</p></li>
 <li><p>Open <strong>Enroute Flight Navigation</strong>. Use the main menu to navigate to one of
 the pages listed below.</p></li>
 <li><p>Open the three-dot-menu in the top right corner of the screen and choose the
-item “Import”.  A file dialog will open.</p></li>
+item “Import…”.  A file dialog will open.</p></li>
 <li><p>Select the file and click on the button “Import”. Depending on the content, the
 app will ask how to import the data. The section <a class="reference internal" href="../07-referenceDialogs/06-import.html#importdialogs"><span class="std std-ref">Import Dialogs</span></a>
 describes the dialogs.</p></li>
@@ -203,6 +203,12 @@ describes the dialogs.</p></li>
 <p>There are systems where the file dialog shows only files of one specific
 type. If you cannot see your file, look for a button or drop-down-menu in the
 file dialog that allows choosing the file types.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>On iPhone and iPad devices, the item “Import…” does not open a file
+dialog.  It only shows a hint.  Use the app “Files” instead: Locate your file,
+open the share menu and choose <strong>Enroute Flight Navigation</strong>.</p>
 </div>
 <section id="pages-with-file-import-functionality">
 <h3>Pages with File Import Functionality<a class="headerlink" href="#pages-with-file-import-functionality" title="Link to this heading"></a></h3>
@@ -327,7 +333,7 @@ possible to pass file names as command line arguments.  The Section
 <td><p><a class="reference external" href="https://trac.osgeo.org/geotiff">GeoTIFF</a></p></td>
 </tr>
 <tr class="row-odd"><td><p>Approach Chart Collection</p></td>
-<td><p><a class="reference external" href="https://en.wikipedia.org/wiki/ZIP_(file_format)">ZIP</a>/<a class="reference external" href="https://mpmediasoft.de/products/AIPBrowserDE/help/AIPBrowserDE%20-%20Trip-Kit-Spezifikation.html">TripKit</a></p></td>
+<td><p><a class="reference external" href="https://en.wikipedia.org/wiki/ZIP_(file_format)">ZIP</a>/<a class="reference external" href="https://mpmediasoft.de/products/AIPBrowserDE/help/AIPBrowserDE-Trip-Kit-Spezifikation.html">TripKit</a></p></td>
 </tr>
 <tr class="row-even"><td><p>FLARM Test Data</p></td>
 <td><p>Text file</p></td>
@@ -353,7 +359,10 @@ possible to pass file names as command line arguments.  The Section
 <tr class="row-odd"><td><p>Waypoint Collections</p></td>
 <td><p><a class="reference external" href="https://en.wikipedia.org/wiki/GeoJSON">GeoJSON</a></p></td>
 </tr>
-<tr class="row-even"><td><p>Waypoints</p></td>
+<tr class="row-even"><td><p>Waypoint Collections</p></td>
+<td><p><a class="reference external" href="https://en.wikipedia.org/wiki/GPS_Exchange_Format">GPX</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Waypoints</p></td>
 <td><p><a class="reference external" href="https://downloads.naviter.com/docs/SeeYou_CUP_file_format.pdf">CUP</a></p></td>
 </tr>
 </tbody>
@@ -363,13 +372,16 @@ possible to pass file names as command line arguments.  The Section
 <h2>Supported Text Data Items<a class="headerlink" href="#supported-text-data-items" title="Link to this heading"></a></h2>
 <p><strong>Enroute Flight Navigation</strong> accepts text data items in the following formats.</p>
 <ul class="simple">
-<li><p>Google Map Link</p></li>
-<li><p>Shortened Google Map Link</p></li>
+<li><p>GEO URLs</p></li>
+<li><p>Google Maps Link</p></li>
+<li><p>Location shared by the app Mapy.com</p></li>
 <li><p>OpenStreetMap Link</p></li>
 <li><p>WeGo Link</p></li>
-<li><p>Shortened WeGo Link</p></li>
-<li><p>GEO URLs</p></li>
 </ul>
+<p>The text must contain the coordinates of the location.  Shortened links usually do
+not contain coordinates and cannot be imported.  This includes the links shared by
+the app “Google Maps”.  The section <a class="reference internal" href="../05-additionalSoftware/02-mapping.html#mappingtools"><span class="std std-ref">Mapping Tools</span></a> describes apps that work
+well with <strong>Enroute Flight Navigation</strong>.</p>
 </section>
 </section>
 

@@ -36,7 +36,8 @@ The following points are worth knowing.
 - The section :ref:`importData` explains which text data can be imported from the
   clipboard.
 
-- On Linux, the app asks for confirmation if you exit the app during flight.
+- On Linux and macOS, the app asks for confirmation if you exit the app during
+  flight.
 
 
 Lists

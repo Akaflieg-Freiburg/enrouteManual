@@ -159,12 +159,13 @@ section <a class="reference internal" href="../08-referenceItems/02-lists.html#l
 <p><strong>Enroute Flight Navigation</strong> requests new weather data every 30 minutes and
 whenever you open this page. To request an update manually, scroll to the top of
 the list and pull the list down. While data is being downloaded, the page footer
-shows the words “Downloading data….”</p>
+shows the words “Downloading data….” The app does not request data again that is
+less than five minutes old, so that pulling the list down might have no effect.</p>
 </section>
 <section id="page-footer">
 <h2>Page Footer<a class="headerlink" href="#page-footer" title="Link to this heading"></a></h2>
 <p>The page footer shows the QNH reported by the closest station, together with the
-name of the station and the age of the report. It also shows the time of the
+ICAO code of the station and the age of the report. It also shows the time of the
 next sunrise or sunset at your position.</p>
 </section>
 </section>

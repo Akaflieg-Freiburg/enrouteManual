@@ -6,7 +6,7 @@ Enroute Flight Navigation
 navigation app for mobile phones and pads.  Designed to be simple, functional
 and elegant, it takes the stress out of your next flight. The program is free.
 It has been written by flight enthusiasts, as a project of `Akaflieg Freiburg
-<https://akaflieg-freiburg.de/>`_, a flight club based in Freiburg, Germany.
+<https://www.akaflieg-freiburg.de/>`_, a flight club based in Freiburg, Germany.
 
 **Enroute Flight Navigation** features a moving map, similar in style to the
 official ICAO maps. Your current position and your flight path for the next five

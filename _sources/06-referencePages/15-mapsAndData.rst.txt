@@ -110,7 +110,8 @@ Download all updates…
 
 Import…
   Import maps, approach charts or airspace data from a file. The section
-  :ref:`importData` lists the supported formats.
+  :ref:`importData` lists the supported formats. On iPhone and iPad devices, this
+  entry only shows a hint. The same section explains how to import files there.
 
 Clear VAC library…
   Delete all approach charts that you have imported yourself. Charts that belong

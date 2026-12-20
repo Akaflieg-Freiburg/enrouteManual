@@ -72,8 +72,10 @@ UTC    Current time.
 ====== ==============
 
 The pressure altitude is only available if your device is connected to a traffic
-receiver (such as a PowerFLARM device) that reports the pressure altitude.
-Pressure altitude and current time are hidden if the display is not wide enough.
+receiver (such as a PowerFLARM device) that reports the pressure altitude, or if
+your device has a pressure sensor and the option "Use cabin pressure..." on the
+page :ref:`aircraftPage` is enabled. Pressure altitude and current time are
+hidden if the display is not wide enough.
 
 .. warning:: Vertical airspace boundaries are defined by pressure altitudes
    (with respect to QNH or standard pressure).  Depending on temperature and air
