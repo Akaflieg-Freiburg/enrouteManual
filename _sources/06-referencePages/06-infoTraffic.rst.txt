@@ -40,9 +40,10 @@ SatNav position, this field is invisible.
 True Altitude
 -------------
 
-If your traffic data receiver provides its own altitude information, this field
-shows the true altitude reported by the traffic data receiver. Otherwise, this
-field is invisible.
+This field shows the true altitude reported by the traffic data receiver. Like
+the field "Position," it is visible only if the traffic data receiver provides its
+own SatNav position. If the receiver reports a position without altitude, the
+field shows the symbol "-".
 
 True altitude AGL or AMSL is the vertical distance from the aircraft to the
 terrain or to the mean sea level, respectively.

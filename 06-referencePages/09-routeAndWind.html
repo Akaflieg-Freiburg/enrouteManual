@@ -135,8 +135,9 @@ the tab bar below the page header.</p>
 <section id="page-header">
 <h2>Page Header<a class="headerlink" href="#page-header" title="Link to this heading"></a></h2>
 <p>The three-dot-menu in the top right corner of the page header opens a menu with
-the following functions. Except for “View Library…,” all entries are disabled
-while the route is empty or while the “Wind” tab is selected.</p>
+the following functions. The menu is available in the “Route” tab only. Except
+for “View Library…” and “Import…,” all entries are disabled while the route is
+empty.</p>
 <dl class="simple">
 <dt>View Library…</dt><dd><p>Open the page <a class="reference internal" href="14-routeLibrary.html#routelibrarypage"><span class="std std-ref">Library/Flight Routes</span></a>, where you can select a route that you
 have saved earlier.</p>
@@ -144,7 +145,9 @@ have saved earlier.</p>
 <dt>Save to library…</dt><dd><p>Save the current route to the route library for future use.</p>
 </dd>
 <dt>Import…</dt><dd><p>Import a route from a file that was written by another program. A list of
-supported file formats is found in the Section <a class="reference internal" href="../09-referenceWorkflow/01-share.html#supportedfileformats"><span class="std std-ref">Supported File Formats</span></a>.</p>
+supported file formats is found in the Section <a class="reference internal" href="../09-referenceWorkflow/01-share.html#supportedfileformats"><span class="std std-ref">Supported File Formats</span></a>. On
+iPhone and iPad devices, this entry only shows a hint. The section
+<a class="reference internal" href="../09-referenceWorkflow/01-share.html#importdata"><span class="std std-ref">Import Data</span></a> explains how to import files there.</p>
 </dd>
 <dt>Share… / Export…</dt><dd><p>Share or export the current route as a GeoJSON, GPX, Garmin FPL, or MSFS PLN
 file. The entry is labeled “Share…” on Android and iOS and “Export…” on
@@ -185,11 +188,12 @@ that connect them.</p>
 </figure>
 <p>If the route is empty, the tab shows a short text that explains how to add a
 first waypoint. Otherwise, the tab lists the waypoints from departure to
-destination. Each waypoint is shown with its icon, its name, and the distance
-and true course from the previous position. If weather information is available
-for the waypoint, a METAR summary is appended and the row is tinted according to
-the current flight category. Between two waypoints, a leg entry shows the leg
-distance, the estimated time en route, the true course, and the true heading.</p>
+destination. Each waypoint is shown with its icon, its name, and a
+<a class="reference internal" href="../08-referenceItems/01-directionItem.html#directionitem"><span class="std std-ref">direction summary</span></a> from your current position. If weather
+information is available for the waypoint, a METAR summary is appended and the
+row is tinted according to the current flight category. Between two waypoints, a
+leg entry shows the leg distance, the estimated time en route, the true course,
+and the true heading.</p>
 <p>Every waypoint carries a set of controls on its right-hand side.</p>
 <dl>
 <dt>Edit</dt><dd><p>For waypoints that do not refer to pre-set airfields, navaids, or reporting
@@ -206,7 +210,8 @@ described in the Section <a class="reference internal" href="#reordering-waypoin
 <dt>Remove</dt><dd><p>Delete the waypoint from the route.</p>
 </dd>
 <dt>Add to waypoint library</dt><dd><p>Add the waypoint to the waypoint library. This entry is only available for
-user-defined waypoints that are not yet contained in the library.</p>
+user-defined waypoints that are at least 2 km away from every waypoint in
+the library.</p>
 </dd>
 </dl>
 </dd>

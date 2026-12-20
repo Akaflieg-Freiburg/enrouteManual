@@ -143,19 +143,15 @@ yellow color indicates that the traffic might be close enough to be dangerous.</
 <p class="admonition-title">Note</p>
 <p>To show only relevant traffic, <strong>Enroute Flight Navigation</strong> will
 display traffic factors only if the vertical distance is less than 1,500 m
-and the horizontal distance less than 20 nm. Aircraft on the ground will
-not be shown at all, provided that your traffic data receiver reports the
-flight status.</p>
+and the horizontal distance less than 20 nm.</p>
 </div>
 <section id="flarmnet-data">
 <h2>Flarmnet Data<a class="headerlink" href="#flarmnet-data" title="Link to this heading"></a></h2>
 <p><strong>Enroute Flight Navigation</strong> is able to use the database from <a class="reference external" href="https://www.flarmnet.org/flarmnet/">Flarmnet.org</a> to identify aircraft and to show the
-aircraft registration in the moving map display.  The process does not require
-user interaction: once the app connects to a FLARM device and receives traffic
-information, the Flarmnet database will automatically be downloaded and updated
-with every map update.  If desired, the database can also be downloaded manually
-on the page “Maps and Data” (open the main menu and go to “Library/Maps and
-Data”).</p>
+aircraft registration in the moving map display.  The Flarmnet
+database is downloaded and updated together with the maps.  If desired, the
+database can also be downloaded manually on the page “Maps and Data” (open the
+main menu and go to “Library/Maps and Data”).</p>
 </section>
 <section id="limitations">
 <h2>Limitations<a class="headerlink" href="#limitations" title="Link to this heading"></a></h2>
@@ -163,7 +159,9 @@ Data”).</p>
 <h3>Traffic Warnings<a class="headerlink" href="#traffic-warnings" title="Link to this heading"></a></h3>
 <p><strong>Enroute Flight Navigation</strong> does not issue traffic warnings.  The app contains
 no collision avoidance algorithms.  Color coding of traffic according to
-relevance works best with FLARM devices.</p>
+relevance works best with FLARM devices.  For traffic data from the Open Glider
+Network, the colors reflect only the current distance; see the section
+<a class="reference internal" href="../06-referencePages/01-mainPage.html#trafficcolorcoding"><span class="std std-ref">Color Coding</span></a>.</p>
 </section>
 <section id="platform-support">
 <h3>Platform Support<a class="headerlink" href="#platform-support" title="Link to this heading"></a></h3>
@@ -171,10 +169,8 @@ relevance works best with FLARM devices.</p>
 Bluetooth communication is not supported at all on iPhone or iPad devices.  On
 Mac computers running macOS, Bluetooth and serial port connections are
 supported.</p>
-<p>Applications are not allowed to read the Wi-Fi status on iOS platforms. For that
-reason, <strong>Enroute Flight Navigation</strong> cannot determine the ID of the traffic
-data receiver when connecting via Wi-Fi. As a result, traffic data receiver
-passwords cannot be stored when using iPhone or iPad devices.</p>
+<p>Some traffic data receivers require a password in addition to the Wi-Fi password.
+Connections to these receivers are not supported on iPhone or iPad devices.</p>
 </section>
 </section>
 </section>

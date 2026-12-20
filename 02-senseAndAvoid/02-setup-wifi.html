@@ -138,7 +138,8 @@ wireless access point.</p></li>
 traffic receiver. If the network is encrypted, you also need to know the Wi-Fi
 password.</p></li>
 <li><p>Some devices require an additional password in order to access traffic data.
-If this is the case, you will need to know this password.</p></li>
+If this is the case, you will need to know this password. These devices are not
+supported on iPhone and iPad.</p></li>
 </ul>
 <p><strong>Enroute Flight Navigation</strong> supports all major protocols for traffic data
 sharing, including “FLARM/NMEA” and “GDL90”.  If your traffic receiver supports
@@ -174,7 +175,8 @@ you need not enter it again. Stored passwords are not encrypted. To delete them,
 use the item “Clear Password Storage” on the page <a class="reference internal" href="../06-referencePages/03-settings.html#settings-page"><span class="std std-ref">Settings</span></a>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Passwords cannot be stored on iPhone and iPad devices.</p>
+<p>Traffic receivers that require a password in addition to the Wi-Fi
+password are not supported on iPhone and iPad devices.</p>
 </div>
 </section>
 <section id="step-3-check-connectivity">
@@ -226,10 +228,11 @@ concurrently operate the web interface and transmit traffic data.</p>
 then return to <strong>Enroute Flight Navigation</strong>, open the main menu and go to
 “Settings/Data Connections”.  Look at the connections of type “TCP” and “UDP”.</p>
 <ul>
-<li><p>If none of the TCP/UDP connections has status “Connected”, then <strong>Enroute
-Flight Navigation</strong> cannot see your traffic data receiver in the Wi-Fi
-network.  This means that your traffic data receiver is not available at any
-of the IP address/Port combinations known to <strong>Enroute Flight Navigation</strong>.</p>
+<li><p>If no TCP connection has status “Connected” and no UDP connection has status
+“Receiving Data”, then <strong>Enroute Flight Navigation</strong> cannot see your traffic
+data receiver in the Wi-Fi network.  This means that your traffic data receiver
+is not available at any of the IP address/Port combinations known to <strong>Enroute
+Flight Navigation</strong>.</p>
 <p>Check the manual of your traffic data receiver or Wi-Fi interface and note the
 connection type (TCP or UDP), IP address and port that the traffic data
 receiver uses.  Go back to <strong>Enroute Flight Navigation</strong> and check whether the
@@ -254,13 +257,13 @@ your traffic data receiver. The section <a class="reference internal" href="../0
 explains how to do that.</p></li>
 </ul>
 </li>
-<li><p>If one or several of the TCP/UDP connections have status “Connected” but no
-heartbeat is received, then you are out of luck. <strong>Enroute Flight Navigation</strong>
-does not receive any data or cannot understand the data it receives.  Please
-contact us! We want to support all traffic data receivers on the market, and
-we will be interested to hear about your case. For this, return to the main
-moving map screen of <strong>Enroute Flight Navigation</strong>, open the main menu and go
-to “Bug Report”.</p></li>
+<li><p>If a TCP connection has status “Connected” or a UDP connection has status
+“Receiving Data”, but no heartbeat is received, then you are out of luck.
+<strong>Enroute Flight Navigation</strong> does not receive any data or cannot understand
+the data it receives.  Please contact us! We want to support all traffic data
+receivers on the market, and we will be interested to hear about your case. For
+this, return to the main moving map screen of <strong>Enroute Flight Navigation</strong>,
+open the main menu and go to “Bug Report”.</p></li>
 </ul>
 <p><strong>Step 3: [Censored Profanity]</strong></p>
 <p>If <strong>Enroute Flight Navigation</strong> has connected to your traffic data receiver via

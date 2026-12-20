@@ -164,15 +164,20 @@ flight situation.</p></li>
 <p>This manual uses the words “Bearing Mode” and “Autopan Mode” to describe two
 settings that govern the behavior of the map display.</p>
 <dl class="simple">
-<dt>Bearing Mode</dt><dd><p>The moving map can operate in two “bearing modes”. In the mode “north up”, the
+<dt>Bearing Mode</dt><dd><p>The moving map can operate in three “bearing modes”. In the mode “north up”, the
 map is rotated so that the north direction is up, as you would expect from a
 paper map.  In the mode “track up”, the map is rotated according to your
-direction of movement, so that your flight direction is up.</p>
+direction of movement, so that your flight direction is up.  In the mode “user
+defined direction up”, the map keeps the direction that you have chosen. The app
+enters this mode when you rotate the map with two fingers, or when you move the
+map in the mode “track up”. To return to the previous mode, tap on the button
+with the north arrow.</p>
 </dd>
 <dt>Autopan Mode</dt><dd><p>If the autopan mode is on, the map is automatically moved, so that the
-position of your aircraft is near the center of the map display. If the autopan
-mode is off, the map is not moved and the position of your aircraft might not
-be visible on the map.</p>
+position of your aircraft is near the center of the map display. In flight, the
+app shows your aircraft away from the center, so that you see more of the area
+ahead of you. If the autopan mode is off, the map is not moved and the position
+of your aircraft might not be visible on the map.</p>
 </dd>
 </dl>
 <section id="route-information-bar">
@@ -207,6 +212,7 @@ the final waypoint in your route.</p>
 </tbody>
 </table>
 <ul class="simple">
+<li><p>The column TC is hidden if the display is too narrow.</p></li>
 <li><p>The units for the distance are chosen according to the settings on the
 Aircraft Page.</p></li>
 <li><p>If the information cannot be computed (e.g. because the position is unknown,
@@ -249,7 +255,9 @@ on the field to switch between the two.</p></li>
 <li><p>The units for the altitude display are chosen according to the settings on the
 Aircraft Page.</p></li>
 <li><p>The pressure altitude is only available if your device is connected to a traffic
-receiver (such as a PowerFLARM device) that reports the pressure altitude.</p></li>
+receiver (such as a PowerFLARM device) that reports the pressure altitude, or
+if your device has a pressure sensor and the option “Use cabin pressure…” on
+the page <a class="reference internal" href="02-aircraft.html#aircraftpage"><span class="std std-ref">Aircraft</span></a> is enabled.</p></li>
 <li><p>The units for the ground speed display are chosen according to the settings on
 the Aircraft Page.</p></li>
 <li><p>Pressure altitude and current time are hidden if the display is not wide enough.</p></li>
@@ -350,9 +358,10 @@ also leads to information about the app (see <a class="reference internal" href=
 policy, and to pages that explain how to participate in the project or how to
 <a class="reference internal" href="../03-tutorialBasic/07-donate.html#donate"><span class="std std-ref">make a donation</span></a>.</p>
 </dd>
-<dt>Manual</dt><dd><p>Read this manual, or download it as an ebook or PDF file. Before the app opens an
-external web site, it asks for your consent. Check “Always open external web
-sites, do not ask again” if you do not want to be asked every time. Use “Show
+<dt>Manual</dt><dd><p>Read this manual, or download it as an ebook or PDF file. On Linux and macOS,
+the manual opens in your web browser. Before the app opens an external web
+site, it asks for your consent. Check “Always open external web sites and
+apps, do not ask again” if you do not want to be asked every time. Use “Show
 All Warnings” on the page <a class="reference internal" href="03-settings.html#settings-page"><span class="std std-ref">Settings</span></a> to revert this decision.</p>
 </dd>
 <dt>Bug Report</dt><dd><p>Report a problem or make a suggestion, see <a class="reference internal" href="17-bugReport.html#bugreportpage"><span class="std std-ref">Bug Report</span></a>.</p>
@@ -373,7 +382,7 @@ details.</p>
 <h2>Moving Map<a class="headerlink" href="#moving-map" title="Link to this heading"></a></h2>
 <p>The moving map shows a physical map with shaded terrain relief, overlaid with
 aviation data.  At low zoom values, the map looks similar to the standard
-1:50,000 ICAO maps. At higher zoom values, the map will also show traffic
+1:500,000 ICAO maps. At higher zoom values, the map will also show traffic
 circuits and control zone procedures, as you would expect from an approach
 chart.</p>
 <div class="admonition note">
@@ -389,16 +398,17 @@ will show a little reminder at the top of the screen, with a text such as
 <li><p>To give you a rough estimate for the horizontal distances, the map features a
 scale. Depending on screen orientation, the scale is shown at the bottom or at
 the left of the screen.</p></li>
-<li><p>At the very bottom of the screen, there is a copyright notice. Click on the
-notice to open a dialog window with more detailed information.</p></li>
+<li><p>At the bottom right of the map, there is a copyright notice. Click on the notice
+to open a dialog window with more detailed information.</p></li>
 </ul>
 <section id="gesture-controls">
 <h3>Gesture Controls<a class="headerlink" href="#gesture-controls" title="Link to this heading"></a></h3>
 <p>The moving map can be controlled by standard gestures.</p>
 <ul class="simple">
-<li><p><strong>Mouse Wheel:</strong> On desktop computers, the mouse wheel zooms in and out.</p></li>
+<li><p><strong>Mouse Wheel:</strong> On desktop computers, the mouse wheel zooms in and out. Hold
+the Ctrl key while turning the wheel to rotate the map.</p></li>
 <li><p><strong>Pinch Gesture:</strong> On touch-screen devices, the pinch gesture zooms in and
-out.</p></li>
+out. Turn the two fingers to rotate the map.</p></li>
 <li><p><strong>Pan Gesture:</strong> On touch-screen devices, the pan gesture moves the
 map and sets the autopan mode to “off”.</p></li>
 <li><p><strong>Tap-and-hold Gesture:</strong> Tap-and-hold anywhere in the map to open the
@@ -475,7 +485,7 @@ does not issue traffic warnings.  The app contains no collision avoidance
 algorithms.</p>
 </div>
 <section id="color-coding">
-<h4>Color Coding<a class="headerlink" href="#color-coding" title="Link to this heading"></a></h4>
+<span id="trafficcolorcoding"></span><h4>Color Coding<a class="headerlink" href="#color-coding" title="Link to this heading"></a></h4>
 <p><strong>Enroute Flight Navigation</strong> uses colors to indicate the potential danger of
 the traffic.  This works best when the app is connected to a FLARM device. In
 this setting, the colors have the following precise meaning.</p>
@@ -494,6 +504,27 @@ this setting, the colors have the following precise meaning.</p>
 </tr>
 <tr class="row-even"><td><p>Red</p></td>
 <td><p>Alarm level 2 or higher. Collision predicted in less than 13 seconds.</p></td>
+</tr>
+</tbody>
+</table>
+<p>If the app receives traffic data from the Open Glider Network, no alarm levels
+are available. The app then chooses the color from the current distance between
+you and the traffic. These colors do <strong>not</strong> predict a collision.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Color</p></th>
+<th class="head"><p>Meaning</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Green</p></td>
+<td><p>All other traffic, and all traffic if your position is unknown.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Yellow</p></td>
+<td><p>Horizontal distance less than 5 km, vertical distance less than 800 ft.</p></td>
+</tr>
+<tr class="row-even"><td><p>Red</p></td>
+<td><p>Horizontal distance less than 2 km, vertical distance less than 600 ft.</p></td>
 </tr>
 </tbody>
 </table>
@@ -565,23 +596,36 @@ flight vector.</p></li>
 </section>
 <section id="traffic-labeling">
 <h4>Traffic labeling<a class="headerlink" href="#traffic-labeling" title="Link to this heading"></a></h4>
-<p>The traffic is labeled with the following pieces of information about the
-traffic, to the extent known.</p>
+<p>The labels differ for the two kinds of traffic. All information is shown to the
+extent known. Vertical distances use the units chosen in the settings on the
+Aircraft Page. A positive value indicates that the traffic is above you.</p>
+<p>Traffic whose position is precisely known is labeled as follows.</p>
 <ul class="simple">
-<li><p>Traffic type. This is one of “Aircraft”, “Airship”, “Balloon”, “Copter”,
-“Drone”, “Glider”, “Hang Glider”, “Jet”, “Paraglider”, “Skydiver”, “Static
-Obstacle” and “Tow Plane”.</p></li>
-<li><p>The traffic callsign.</p></li>
-<li><p>The relative vertical distance, in the units for the distance chosen in the
-settings on the Aircraft Page.  A positive value indicates that the traffic is
-above you.</p></li>
-<li><p>An arrow symbol pointing upwards, downwards or sideways indicates the
-vertical speed of the traffic.</p></li>
+<li><p>The traffic type, but only for airships, skydivers and static obstacles, which
+have no symbol of their own.</p></li>
+<li><p>The relative vertical distance, followed by an arrow symbol pointing upwards,
+downwards or sideways that indicates the vertical speed of the traffic. If the
+vertical distance is more than 400 m, the label shows only <code class="docutils literal notranslate"><span class="pre">+</span></code> for traffic
+above you and <code class="docutils literal notranslate"><span class="pre">-</span></code> for traffic below you. If the vertical distance is more
+than 500 m, it shows <code class="docutils literal notranslate"><span class="pre">++</span></code> or <code class="docutils literal notranslate"><span class="pre">--</span></code>.</p></li>
 </ul>
+<p>Traffic whose precise position is unknown is labeled as follows.</p>
+<ul class="simple">
+<li><p>The traffic callsign.</p></li>
+<li><p>The traffic type. This is one of “Aircraft”, “Airship”, “Balloon”, “Copter”,
+“Drone”, “Glider”, “Hang glider”, “Jet”, “Paraglider”, “Skydiver”, “Static
+Obstacle” and “Tow Plane”, or “Traffic” if the type is not known.</p></li>
+<li><p>The words “Position unknown”.</p></li>
+<li><p>The relative vertical distance.</p></li>
+</ul>
+<p>The callsigns of all traffic, where known, are listed on the page
+<a class="reference internal" href="06-infoTraffic.html#traffic-infopage"><span class="std std-ref">Information/Traffic Data Receiver</span></a>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Traffic callsigns are shown only if the “FLARM Database” has been
-installed in the page “Map and Data Library”.</p>
+<p>FLARM devices usually report traffic without callsigns. For this
+traffic, callsigns are shown only if the “FLARM Database” has been installed
+in the page “Map and Data Library”. Other traffic data receivers report the
+callsigns themselves.</p>
 </div>
 </section>
 </section>
@@ -719,8 +763,9 @@ for gliders or ultralight aircraft are shown as red lines. Entry and exit routes
 to traffic pattern are indicated by open ends of the pattern. The traffic
 circuit will show the traffic circuit altitude when the information is
 available.</p>
-<p>Entry routes into control zones, transversal routes as well as holding patterns
-are shown as solid blue lines. Exit routes are shown as dashed blue lines.</p>
+<p>Transit routes through control zones and holding patterns are shown as solid blue
+lines. Entry routes into control zones are shown as blue lines with long dashes,
+and exit routes as blue lines with short dashes.</p>
 </section>
 </section>
 <section id="airspace-side-view">
@@ -804,8 +849,10 @@ scenarios, vertical distances are greatly exaggerated.</p>
 <li><p>In horizontal direction, the scale of the Side View follows the scale used in
 the moving map.</p></li>
 <li><p>In vertical direction, <strong>Enroute Flight Navigation</strong> chooses a scale to
-guarantee that the current position, the flight path for the next 7.5 minutes
-and a height band of 6,000 ft are visible.</p></li>
+guarantee that the current position, the flight path for the next 7.5 minutes
+and a height band from 3,000 ft below to 3,000 ft above your position are
+visible. The view never extends more than 100 ft below the lowest terrain
+shown, so that the height band is smaller when you fly close to the ground.</p></li>
 </ul>
 </section>
 <section id="side-view-features">
@@ -825,13 +872,14 @@ the moving map. The following airspaces are shown.</p>
 <li><p>Airspaces of class “A”, “B”, “C” and “D”: Outlined with a solid blue line,
 with light blue border.</p></li>
 <li><p>Control Zones: Outlined with a dashed blue line, filled in light red.</p></li>
-<li><p>Danger Zones, Restricted and Prohibited Airspaces: Outlined with a dashed red
+<li><p>Danger Zones, Restricted and Prohibited Airspaces: Outlined with a solid red
 line, with light red border.</p></li>
-<li><p>Nature Preserve Areas: Outlined with a dashed green line, with light green
+<li><p>Nature Preserve Areas: Outlined with a solid green line, with light green
 border.</p></li>
 <li><p>Radio Mandatory Zones, Traffic Information Areas, Traffic Information Zones,
 Aerodrome Traffic Zone: Outlined with a dashed blue line, filled in light
 blue.</p></li>
+<li><p>Transponder Mandatory Zones: Outlined with a black dash-dotted line.</p></li>
 <li><p>Parachute Jumping Exercise Areas, Special Use Airspaces: Outlined with a
 dashed red line.</p></li>
 </ul>

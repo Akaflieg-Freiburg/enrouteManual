@@ -2,8 +2,9 @@ Compatibility List
 ##################
 
 **Enroute Flight Navigation** should work with all modern, standard-compliant
-traffic receivers that offer Wi-Fi or Bluetooth Classic connectivity.  If you have
-experience with a device not listed here, then please let us know!
+traffic receivers that offer Wi-Fi, Bluetooth Classic or Bluetooth Low Energy
+connectivity.  If you have experience with a device not listed here, then please
+let us know!
 
 
 Wi-Fi Devices
@@ -11,15 +12,14 @@ Wi-Fi Devices
 
 The author has tested the following receivers.
 
-- `AT-1 AIR Traffic <http://www.air-avionics.com/?page_id=253>`_ by `Air
-  Avionics <http://www.air-avionics.com/>`__.
-- `PowerFLARM Fusion <https://flarm.com/flarm-product/powerflarm-fusion/>`_ by
+- `AT-1 AIR Traffic <https://www.air-avionics.com/traffic-avoidance/>`_ by `Air
+  Avionics <https://www.air-avionics.com/>`__.
+- `PowerFLARM Fusion <https://www.flarm.com/en/general-aviation/powerflarm-fusion/>`_ by
   `FLARM Technology Ltd <https://flarm.com/>`_, in Wi-Fi mode.
-- `Stratux devices <http://stratux.me/>`_
-- `PowerFLARM Core <https://flarm.com/flarm-product/powerflarm-core-pure/>`_ by
-  `FLARM Technology Ltd <https://flarm.com/>`_, and `AIR Connect
-  <https://www.air-avionics.com/?page_id=401>`_ Wi-Fi Adapter by `Air Avionics
-  <http://www.air-avionics.com/>`__.
+- `Stratux devices <https://stratux.com/>`_
+- PowerFLARM Core by `FLARM Technology Ltd <https://flarm.com/>`_, and `AIR Connect
+  <https://www.air-avionics.com/customer-support/>`_ Wi-Fi Adapter by `Air Avionics
+  <https://www.air-avionics.com/>`__.
 
 
 Users reported success with the following traffic receiver hardware.
@@ -28,7 +28,7 @@ Users reported success with the following traffic receiver hardware.
   Wi-Fi adapter, set to IP 192.168.1.1 and TCP Port 2000.
 - `SkyEcho2 <https://uavionix.com/products/skyecho/>`_ -- but see the Sections
   :ref:`skyEcho` and :ref:`gdl90problems`
-- `PilotAware Rosetta <https://www.pilotaware.com/rosetta/>`_
+- `PilotAware Rosetta <https://www.pilotaware.com/help/rosetta>`_
 - `pingUSB <https://uavionix.com/products/pingusb>`_ -- but see the Sections
   :ref:`pingUSB` and :ref:`gdl90problems`
 
@@ -38,7 +38,7 @@ Bluetooth Devices
 
 The author has tested the following receivers.
 
-- `PowerFLARM Fusion <https://flarm.com/flarm-product/powerflarm-fusion/>`_ by
+- `PowerFLARM Fusion <https://www.flarm.com/en/general-aviation/powerflarm-fusion/>`_ by
   `FLARM Technology Ltd <https://flarm.com/>`_, in Bluetooth mode.
 - Classic FLARM and `XCVario <https://xcvario.de/>`_.
 - Classic FLARM and `SH-B23A(SH-B30) Bluetooth 2.0 to RS232 Serial Adapter

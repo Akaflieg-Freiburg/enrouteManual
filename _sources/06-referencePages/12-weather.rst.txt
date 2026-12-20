@@ -47,12 +47,13 @@ Updating the Data
 **Enroute Flight Navigation** requests new weather data every 30 minutes and
 whenever you open this page. To request an update manually, scroll to the top of
 the list and pull the list down. While data is being downloaded, the page footer
-shows the words "Downloading data…."
+shows the words "Downloading data…." The app does not request data again that is
+less than five minutes old, so that pulling the list down might have no effect.
 
 
 Page Footer
 -----------
 
 The page footer shows the QNH reported by the closest station, together with the
-name of the station and the age of the report. It also shows the time of the
+ICAO code of the station and the age of the report. It also shows the time of the
 next sunrise or sunset at your position.

@@ -16,8 +16,8 @@ new data is available. Note, however, that we do not **guarantee** regular
 updates.
 
 The aeronautical maps are compiled from databases provided by the `openAIP
-<http://openaip.net>`_ and the `open flightmaps
-<https://www.openflightmaps.org/>`_ projects.  While openAIP covers most of the
+<https://www.openaip.net/>`_ and the `open flightmaps
+<https://openflightmaps.org/>`_ projects.  While openAIP covers most of the
 world, the open flightmaps cover fewer countries but contain more detailed
 information.
 
@@ -29,7 +29,7 @@ Airspace: Nature Preserve Areas   open flightmaps
 Airspace: all other               openAIP
 Navaids                           openAIP
 Procedures (Traffic Circuits, …)  open flightmaps
-Reporting Points                  open flightmaps
+Reporting Points                  open flightmaps, openAIP
 ================================  ===============
 
 
@@ -38,13 +38,13 @@ List of maps
 
 For simplicity, our maps are divided into "Class 1" and "Class 2".
 
-- Class 1 maps are compiled from `openAIP <http://openaip.net>`_ and `open
-  flightmaps <https://www.openflightmaps.org/>`_ data. These maps contain
+- Class 1 maps are compiled from `openAIP <https://www.openaip.net/>`_ and `open
+  flightmaps <https://openflightmaps.org/>`_ data. These maps contain
   information about airspaces, airfields, navaids, and reporting points. Some of
   our class 1 maps also show traffic circuits and flight procedures for control
   zones.
 
-- Class 2 maps are compiled from `openAIP <http://openaip.net>`_ data only. They
+- Class 2 maps are compiled from `openAIP <https://www.openaip.net/>`_ data only. They
   contain information about airspaces, airfields, navaids, and reporting points.
 
 Below is a complete list of the maps that we offer.
@@ -147,7 +147,7 @@ Raster Maps
 For many countries, we offer raster charts for download, as described in the
 section :ref:`rasterDownload`.  The following charts are currently available.
 
-VFR charts by `open flightmaps <https://www.openflightmaps.org>`_, updated
+VFR charts by `open flightmaps <https://openflightmaps.org/>`_, updated
 with every AIRAC cycle:
 
 - Austria
@@ -277,7 +277,7 @@ METAR/TAF
 ---------
 
 METAR and TAF data is provided by the `Aviation Weather Center
-<https://www.aviationweather.gov/>`_, an office of the United States Department
+<https://aviationweather.gov/>`_, an office of the United States Department
 of Commerce.
 
 
@@ -285,5 +285,5 @@ NOTAMs
 ------
 
 NOTAMs are provided by the `Federal Aviation Administration
-<https://api.faa.gov>`_, an office of the United States Department of
+<https://portal.apic4e.faa.gov/>`_, an office of the United States Department of
 Transportation.

@@ -79,8 +79,9 @@ Route
   Opens a menu that allows using the point in your flight route.
 
   Direct
-    Replace the current route by a route that leads from your position directly
-    to the point. This entry is only available if your position is known.
+    Fly from your current position directly to the point. If a route is set,
+    waypoints that are no longer needed are skipped and the rest of the route is
+    kept. This entry is only available if your position is known.
 
   Append
     Add the point to the end of the route.

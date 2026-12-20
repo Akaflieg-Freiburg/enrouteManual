@@ -151,9 +151,10 @@ final waypoint.</p></li>
 </figure>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p><strong>Enroute Flight Navigation</strong> shows the info box only when airborne, closer
-than three nautical miles to the intended route and further than three
-nautical miles from your destination.</p>
+<p><strong>Enroute Flight Navigation</strong> shows distance, ETE, and ETA only when you are
+within five nautical miles of the intended route and more than five nautical
+miles from your destination. Otherwise, the info box shows a short message
+such as “Near destination.”</p>
 </div>
 </section>
 <section id="set-up-a-route">
@@ -210,8 +211,8 @@ click will add it to the route.</p>
 </figcaption>
 </figure>
 <p>Click on the field “Add Waypoint” again to enter more waypoints.  If a point is
-not contained in the list, use the link “enter coordinates manually”. The section
-<a class="reference internal" href="../07-referenceDialogs/07-addWaypoint.html#addwaypointdialog"><span class="std std-ref">Add Waypoint to Route</span></a> explains the details.</p>
+not contained in the list, clear the text field and use the link “enter
+coordinates manually”. The section <a class="reference internal" href="../07-referenceDialogs/07-addWaypoint.html#addwaypointdialog"><span class="std std-ref">Add Waypoint to Route</span></a> explains the details.</p>
 </section>
 <section id="option-2-select-waypoints-in-the-moving-map">
 <h4>Option 2: Select Waypoints in the Moving Map<a class="headerlink" href="#option-2-select-waypoints-in-the-moving-map" title="Link to this heading"></a></h4>
@@ -224,8 +225,9 @@ will open.</p></li>
 </ul>
 <p>The waypoint can be added in several ways.</p>
 <ul class="simple">
-<li><p>Tap on “Direct” to discard the current route and to add the current
-position and the given waypoint to your path.</p></li>
+<li><p>Tap on “Direct” to fly from your current position directly to the waypoint. If
+a route is set, waypoints that are no longer needed are skipped and the rest of
+the route is kept.</p></li>
 <li><p>Tap on “Append” to append the waypoint to your route. The waypoint becomes the
 last point of your route.</p></li>
 <li><p>Tap on “Insert” to insert the waypoint into your route. The waypoint is placed

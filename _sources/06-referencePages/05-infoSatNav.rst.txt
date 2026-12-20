@@ -18,13 +18,17 @@ presently received.
 Position
 --------
 
-This field shows the position reported by the satellite navigation system.
+This field shows the position that the app currently uses. Depending on the
+setting "Primary Position Data Source" on the page :ref:`settings_page` and on the
+data available, the position comes from the satellite navigation system of your
+device or from a traffic data receiver. The field "Status" names the source.
 
 
 True Altitude
 -------------
 
-This field shows the true altitude reported by the satellite navigation system.
+This field shows the true altitude that the app currently uses. It comes from the
+same source as the position.
 
 True altitude AGL or AMSL is the vertical distance from the aircraft to the
 terrain or to the mean sea level, respectively.

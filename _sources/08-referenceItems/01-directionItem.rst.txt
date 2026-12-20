@@ -16,7 +16,9 @@ summary with the following data.
 
 - **E:** Gliding ratio required to reach the geographic point from your current
   position by straight flight, arriving at 300 m AGL. If the gliding ratio is
-  negative or extremely high, the symbol '∞' is shown.
+  negative or extremely high, the symbol '∞' is shown. The value is left out if
+  you are within 1 km of the geographic point, or if your altitude or the
+  elevation of the point is unknown.
 
 .. warning::
 

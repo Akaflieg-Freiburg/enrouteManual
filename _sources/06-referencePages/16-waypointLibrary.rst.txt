@@ -45,7 +45,9 @@ library.
 
 Import…
   Add waypoints from a file in CUP, GeoJSON or GPX format. The section
-  :ref:`importData` explains the process in detail.
+  :ref:`importData` explains the process in detail. On iPhone and iPad devices,
+  this entry only shows a hint. The same section explains how to import files
+  there.
 
 Share… / Export…
   Share or export the library as a GeoJSON or GPX file. The entry is labeled
