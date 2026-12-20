@@ -113,6 +113,10 @@ device.  The Section :ref:`importData` explains the process in detail.
   or menu item labeled "Open with…".  Some utilities open an appropriate context
   menu after a tap-and-hold gesture.
 
+  On iPhone and iPad devices, the menu item "Open With" in the app "Files" does
+  not list **Enroute Flight Navigation**.  Tap and hold the file, choose "Share"
+  and then "Enroute".
+
 
 Manage Your Approach Chart Library
 ----------------------------------

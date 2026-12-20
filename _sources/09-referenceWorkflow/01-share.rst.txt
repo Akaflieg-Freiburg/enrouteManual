@@ -70,6 +70,10 @@ scenario, do the following.
   menu after a tap-and-hold gesture.  Alternatively, import the file from local
   or remote storage, as explained in the next section.
 
+  On iPhone and iPad devices, the menu item "Open With" in the app "Files" does
+  not list **Enroute Flight Navigation**.  Tap and hold the file, choose "Share"
+  and then "Enroute".
+
 
 Import Files from Local or Remote Storage (Android, Linux and macOS Only)
 -------------------------------------------------------------------------
@@ -96,7 +100,7 @@ import files.
 
 .. note:: On iPhone and iPad devices, the item "Import…" does not open a file
    dialog.  It only shows a hint.  Use the app "Files" instead: Locate your file,
-   open the share menu and choose **Enroute Flight Navigation**.
+   open the share menu and choose "Enroute".
 
 
 Pages with File Import Functionality
