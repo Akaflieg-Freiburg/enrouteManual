@@ -86,6 +86,8 @@ linkcheck_retries = 2
 linkcheck_rate_limit_timeout = 120
 # GitHub generates the anchors of its pages with JavaScript
 linkcheck_anchors_ignore_for_url = [r'https://github\.com/']
+# This server does not answer requests from GitHub's runners
+linkcheck_ignore = [r'https://xmapsy\.com/']
 
 
 #
