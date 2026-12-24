@@ -150,14 +150,6 @@ Navigation** uses to communicate with traffic data receivers, and to register
 traffic data receivers that communicate via Bluetooth.
 
 
-Ignore Network Security Errors
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-This entry is visible if you have asked the app to download data via insecure
-internet connections after a secure connection attempt failed. Uncheck this item
-to revert to the standard policy, which enforces secure connections.
-
-
 Help
 ----
 
