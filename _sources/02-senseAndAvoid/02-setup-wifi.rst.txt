@@ -20,9 +20,8 @@ following conditions are met.
 - You know the network name (=SSID) of the Wi-Fi network deployed by your
   traffic receiver. If the network is encrypted, you also need to know the Wi-Fi
   password.
-- Some devices require an additional password in order to access traffic data.
-  If this is the case, you will need to know this password. These devices are not
-  supported on iPhone and iPad.
+- Your traffic receiver does not require an additional password in order to
+  access traffic data. Devices that require such a password are not supported.
 
 **Enroute Flight Navigation** supports all major protocols for traffic data
 sharing, including "FLARM/NMEA" and "GDL90".  If your traffic receiver supports
@@ -50,22 +49,7 @@ device will automatically connect to this Wi-Fi in the future. We recommend
 using this option.
 
 
-Step 2: Enter the Traffic Receiver's Password
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Skip this step unless your traffic receiver requires a password in addition to the
-Wi-Fi password. If it does, **Enroute Flight Navigation** opens a dialog as soon
-as it has reached the receiver. Enter the password and tap on "OK".
-
-Once the connection is established, the app offers to store the password, so that
-you need not enter it again. Stored passwords are not encrypted. To delete them,
-use the item "Clear Password Storage" on the page :ref:`settings_page`.
-
-.. note:: Traffic receivers that require a password in addition to the Wi-Fi
-   password are not supported on iPhone and iPad devices.
-
-
-Step 3: Check Connectivity
+Step 2: Check Connectivity
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 After your device has entered the traffic receiver's Wi-Fi network in Step 1,
