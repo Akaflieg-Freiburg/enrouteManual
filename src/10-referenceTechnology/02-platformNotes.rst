@@ -33,15 +33,16 @@ that will silently revert to insecure communication.  These apps appear to run
 as normal, but leave communication (and eventually the system) open to tampering
 and manipulation.
 
-The author of **Enroute Flight Navigation** believes that pilots should be able
-to make an informed decision about the security of their systems.  **Enroute
-Flight Navigation** will tell the user of any network security errors.  Users
-can then decide to do one of the following.
+**Enroute Flight Navigation** always requires secure connections. If a secure
+connection cannot be established, the app will show an error message and will not
+download maps, weather data or NOTAMs. In that case, please check the following.
 
-- Replace the device with a more recent model, preferably from one of the few
+- Make sure that date and time of your device are set correctly.
+- If your Wi-Fi network requires you to log in on a web page, do that first.
+- Install all available system updates.
+- If the problem persists in several networks and the device no longer receives
+  updates, replace it with a more recent model, preferably from one of the few
   manufacturers who offer long-time support for their products.
-- Accept the risk of insecure communication and ignore network security errors
-  in the future.
 
 .. note:: The author, who is concerned about short-lived digital
     products, uses a `Fairphone <https://www.fairphone.com>`_ personally.
