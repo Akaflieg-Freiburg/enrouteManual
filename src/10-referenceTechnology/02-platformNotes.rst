@@ -75,14 +75,6 @@ soon as the app receives heartbeat messages from one of the channels where it
 listens for traffic receivers.  The lock is released when the messages no longer
 arrive.
 
-iOS
----
-
-Traffic data receivers that require a password, in addition to the password
-required to enter the Wi-Fi network, are not supported on iPhone and iPad
-devices.
-
-
 macOS
 -----
 
