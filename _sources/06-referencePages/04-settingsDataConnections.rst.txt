@@ -94,7 +94,7 @@ need the following data.
     open the main menu and use the entry "Bug Report" to let us know.
 
 .. note:: Traffic data receivers that require a password in addition to the Wi-Fi
-    password are not supported on iPhone and iPad devices.
+    password are not supported.
 
 To configure a new TCP data connection, proceed as follows.
 

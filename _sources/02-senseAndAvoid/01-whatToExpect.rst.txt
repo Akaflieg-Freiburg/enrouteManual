@@ -66,5 +66,5 @@ Mac computers running macOS, Bluetooth and serial port connections are
 supported.
 
 Some traffic data receivers require a password in addition to the Wi-Fi password.
-Connections to these receivers are not supported on iPhone or iPad devices.
+Connections to these receivers are not supported.
 
