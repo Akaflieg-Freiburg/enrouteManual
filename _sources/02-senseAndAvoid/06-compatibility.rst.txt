@@ -17,9 +17,6 @@ The author has tested the following receivers.
 - `PowerFLARM Fusion <https://www.flarm.com/en/general-aviation/powerflarm-fusion/>`_ by
   `FLARM Technology Ltd <https://flarm.com/>`_, in Wi-Fi mode.
 - `Stratux devices <https://stratux.com/>`_
-- PowerFLARM Core by `FLARM Technology Ltd <https://flarm.com/>`_, and `AIR Connect
-  <https://www.air-avionics.com/customer-support/>`_ Wi-Fi Adapter by `Air Avionics
-  <https://www.air-avionics.com/>`__.
 
 
 Users reported success with the following traffic receiver hardware.
@@ -57,3 +54,15 @@ Bluetooth LE Devices
 Users reported success with the following traffic receiver hardware.
 
 - SoftRF `Badge Edition <https://github.com/lyusupov/SoftRF/wiki/Badge-Edition>`_.
+
+
+Unsupported Devices
+-------------------
+
+**Enroute Flight Navigation** does not support traffic receivers that require a
+password or PIN code in addition to the Wi-Fi password.  This applies to the
+following hardware.
+
+- `AIR Connect <https://www.air-avionics.com/customer-support/>`_ Wi-Fi adapter by
+  `Air Avionics <https://www.air-avionics.com/>`__, for instance in combination
+  with PowerFLARM Core, if the adapter requires a PIN code.
