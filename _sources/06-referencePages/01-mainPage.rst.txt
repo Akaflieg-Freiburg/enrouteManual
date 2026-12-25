@@ -68,7 +68,9 @@ ETA    Estimated Arrival Time at the waypoint, in UTC.
 - If the information cannot be computed (e.g. because the position is unknown,
   or because you are flying too far away from the route), the panel shows a
   brief error message.
-- Close to the final destination, the panel shows the words "Near destination."
+- During flight, the information is shown all the way to the final destination.
+  If you are not flying and within five nautical miles of the final destination,
+  the panel shows the words "Near destination."
 
 
 Navigation Bar

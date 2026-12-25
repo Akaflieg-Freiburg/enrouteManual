@@ -41,9 +41,9 @@ The following image shows a typical situation.
 
 .. note::
   **Enroute Flight Navigation** shows distance, ETE, and ETA only when you are
-  within five nautical miles of the intended route and more than five nautical
-  miles from your destination. Otherwise, the info box shows a short message
-  such as "Near destination."
+  within five nautical miles of the intended route. Otherwise, the info box
+  shows a short message. If you are not flying and within five nautical miles
+  of your destination, the info box shows the words "Near destination."
 
 
 Set Up a Route
