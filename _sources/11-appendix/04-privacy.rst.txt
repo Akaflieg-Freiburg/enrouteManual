@@ -197,20 +197,20 @@ Genaue Informationen finden Sie auf **api.faa.gov**.
 
 Dieser Abschnitt gilt nur, wenn Sie eine Verbindung zum Open Glider
 Network hinzufügen. Die App richtet diese Verbindung niemals von selbst
-ein. Solange die Verbindung eingerichtet ist, kommuniziert die App mit
+ein. Solange die Verbindung konfiguriert ist, kommuniziert die App mit
 dem Server **aprs.glidernet.org**, um Verkehrsdaten zu empfangen.
 
 Zusätzlich zur IP-Adresse Ihres Geräts werden noch folgende Daten
 gesendet.
 
 - Ihre aktuelle Position
-- Der Mittelpunkt der in der App angezeigten Karte, falls keine aktuelle
-  Position vorliegt
+- Der angezeigte Kartenmittelpunkt, wenn keine aktuelle Position
+  verfügbar ist
 - Die Versionsnummer der App und eine zufällige Kennung
 
-Der Server benötigt eine Position, um Verkehrsdaten für die Umgebung zu
-senden. Auf die Datenverarbeitung dieser externen Dienste haben wir
-keinen Einfluss. Genaue Informationen finden Sie auf
+Der Server benötigt eine Position, um Verkehrsdaten für die Umgebung
+senden zu können. Auf die Datenverarbeitung dieser externen Dienste
+haben wir keinen Einfluss. Detaillierte Informationen finden Sie unter
 **www.glidernet.org**.
 
 Andere Server
@@ -319,24 +319,24 @@ externes. Des informations détaillées sont disponibles sur
 2. Open Glider Network
 ~~~~~~~~~~~~~~~~~~~~~~
 
-Cette section ne s'applique que si vous ajoutez une connexion à l'Open
-Glider Network. L'application n'établit jamais cette connexion
-d'elle-même. Tant que la connexion est configurée, l'application
-communique avec le serveur **aprs.glidernet.org** pour recevoir des
+Cette section ne s’applique que si vous ajoutez une connexion à l’Open
+Glider Network. L’application n’établit jamais cette connexion
+d’elle-même. Tant que la connexion est configurée, l’application
+communique avec le serveur **aprs.glidernet.org** pour recevoir les
 données de trafic.
 
 En plus de l'adresse IP de votre appareil, les éléments de données
 suivants seront envoyés.
 
 - Votre position actuelle
-- Le centre de la carte affichée dans l'application, si aucune position
-  récente n'est disponible
-- Le numéro de version de l'application et un identifiant aléatoire
+- Le centre de la carte affichée dans l’application, si aucune position
+  récente n’est disponible
+- Le numéro de version de l’application et un identifiant aléatoire
 
-Le serveur a besoin d'une position pour envoyer les données de trafic
-des environs. Nous ne contrôlons pas les pratiques de traitement des
-données de ces services externes. Des informations détaillées sont
-disponibles sur **www.glidernet.org**.
+Le serveur a besoin d’une localisation afin de transmettre des données
+de trafic pour la zone environnante. Nous ne contrôlons pas les
+pratiques de traitement des données de ces services externes. Des
+informations détaillées sont disponibles sur **www.glidernet.org**.
 
 Autres serveurs
 ~~~~~~~~~~~~~~~
@@ -436,25 +436,25 @@ operati dal governo USA. Noi non controlliamo la gestione dei dati di
 questi server esterni. Informazioni più dettagliate possono essere
 trovate su **api.faa.gov**.
 
-2. Open Glider Network
-~~~~~~~~~~~~~~~~~~~~~~
+2. Rete Open Glider
+~~~~~~~~~~~~~~~~~~~
 
-Questa sezione si applica solo se aggiungi una connessione all'Open
-Glider Network. La app non configura mai questa connessione da sola.
-Finché la connessione è configurata, la app comunica con il server
-**aprs.glidernet.org** per ricevere i dati sul traffico.
+Questa sezione si applica solo se aggiungi una connessione alla rete
+Open Glider. L'app non configura mai questa connessione da sola. Finché
+la connessione è configurata, l'app comunica con il server
+**aprs.glidernet.org** per ricevere dati di traffico.
 
 Oltre all'IP del dispositivo, vengono trasmessi i seguenti dati.
 
 - La tua posizione corrente
-- Il centro della mappa mostrata nella app, se non è disponibile una
+- Il centro della mappa mostrata nell'app, se non è disponibile una
   posizione recente
-- Il numero di versione della app e un identificativo casuale
+- Il numero di versione dell'app e un identificatore casuale
 
-Il server ha bisogno di una posizione per inviare i dati sul traffico
-della zona circostante. Noi non controlliamo la gestione dei dati di
-questi server esterni. Informazioni più dettagliate possono essere
-trovate su **www.glidernet.org**.
+Il server ha bisogno di una posizione per poter inviare i dati di
+traffico dell'area circostante. Noi non controlliamo la gestione dei
+dati di questi server esterni. Informazioni più dettagliate possono
+essere trovate su **www.glidernet.org**.
 
 Altri server
 ~~~~~~~~~~~~
@@ -558,14 +558,14 @@ obsługiwane przez rząd Stanów Zjednoczonych. Nie kontrolujemy praktyk
 przetwarzania danych w tych usługach zewnętrznych. Szczegółowe
 informacje można znaleźć na stronie **api.faa.gov**.
 
-2. Open Glider Network
-~~~~~~~~~~~~~~~~~~~~~~
+2. Sieć Open Glider
+~~~~~~~~~~~~~~~~~~~
 
 Ta sekcja ma zastosowanie tylko wtedy, gdy dodasz połączenie z Open
 Glider Network. Aplikacja nigdy nie konfiguruje tego połączenia
 samodzielnie. Dopóki połączenie jest skonfigurowane, aplikacja
 komunikuje się z serwerem **aprs.glidernet.org**, aby odbierać dane o
-ruchu lotniczym.
+ruchu.
 
 Oprócz adresu IP Twojego urządzenia przesłane zostaną następujące dane.
 
@@ -574,10 +574,9 @@ Oprócz adresu IP Twojego urządzenia przesłane zostaną następujące dane.
   dostępna
 - Numer wersji aplikacji i losowy identyfikator
 
-Serwer potrzebuje pozycji, aby przesyłać dane o ruchu lotniczym w
-okolicy. Nie kontrolujemy praktyk przetwarzania danych w tych usługach
-zewnętrznych. Szczegółowe informacje można znaleźć na stronie
-**www.glidernet.org**.
+Serwer potrzebuje lokalizacji, aby przesyłać dane o ruchu w okolicy. Nie
+kontrolujemy praktyk przetwarzania danych w tych usługach zewnętrznych.
+Szczegółowe informacje można znaleźć na stronie **www.glidernet.org**.
 
 Inne serwery
 ~~~~~~~~~~~~
@@ -681,23 +680,23 @@ Federal de Aviación son operados por el gobierno de EE. UU. No
 controlamos las prácticas de manejo de datos de estos servicios
 externos. Puede encontrar información detallada en **api.faa.gov**.
 
-2. Open Glider Network
-~~~~~~~~~~~~~~~~~~~~~~
+2. Red Open Glider
+~~~~~~~~~~~~~~~~~~
 
-Esta sección solo se aplica si usted añade una conexión a Open Glider
-Network. La aplicación nunca configura esta conexión por sí misma.
-Mientras la conexión esté configurada, la aplicación se comunica con el
-servidor **aprs.glidernet.org** para recibir datos de tráfico.
+Esta sección solo se aplica si agrega una conexión a la red Open Glider.
+La aplicación nunca configura esta conexión por sí misma. Mientras la
+conexión esté configurada, la aplicación se comunica con el servidor
+**aprs.glidernet.org** para recibir datos de tráfico.
 
 Además de la dirección IP de su dispositivo, se enviarán los siguientes
 elementos de datos.
 
 - Su ubicación actual
-- El centro del mapa mostrado en la aplicación, si no hay ninguna
+- El centro del mapa que se muestra en la aplicación, si no hay ninguna
   posición reciente disponible
 - El número de versión de la aplicación y un identificador aleatorio
 
-El servidor necesita una ubicación para enviar los datos de tráfico de
+El servidor necesita una ubicación para poder enviar datos de tráfico de
 los alrededores. No controlamos las prácticas de manejo de datos de
 estos servicios externos. Puede encontrar información detallada en
 **www.glidernet.org**.

@@ -111,7 +111,7 @@
 <li class="toctree-l4"><a class="reference internal" href="#comunicazioni-notam-metar-e-taf">1.3. Comunicazioni: NOTAM, METAR e TAF</a></li>
 </ul>
 </li>
-<li class="toctree-l3"><a class="reference internal" href="#id3">2. Open Glider Network</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#rete-open-glider">2. Rete Open Glider</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#altri-server">Altri server</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#responsabile">Responsabile</a></li>
 </ul>
@@ -123,7 +123,7 @@
 <li class="toctree-l4"><a class="reference internal" href="#komunikacja-notam-metar-i-taf">1.3. Komunikacja: NOTAM, METAR i TAF</a></li>
 </ul>
 </li>
-<li class="toctree-l3"><a class="reference internal" href="#id4">2. Open Glider Network</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#siec-open-glider">2. Sieć Open Glider</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#inne-serwery">Inne serwery</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#odpowiedzialny">Odpowiedzialny</a></li>
 </ul>
@@ -135,9 +135,9 @@
 <li class="toctree-l4"><a class="reference internal" href="#comunicacion-notam-metar-y-taf">1.3. Comunicación: NOTAM, METAR y TAF</a></li>
 </ul>
 </li>
-<li class="toctree-l3"><a class="reference internal" href="#id5">2. Open Glider Network</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#red-open-glider">2. Red Open Glider</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#otros-servidores">Otros servidores</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#id6">Responsable</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id3">Responsable</a></li>
 </ul>
 </li>
 </ul>
@@ -351,19 +351,19 @@ Genaue Informationen finden Sie auf <strong>api.faa.gov</strong>.</p>
 <h3>2. Open Glider Network<a class="headerlink" href="#id1" title="Link to this heading"></a></h3>
 <p>Dieser Abschnitt gilt nur, wenn Sie eine Verbindung zum Open Glider
 Network hinzufügen. Die App richtet diese Verbindung niemals von selbst
-ein. Solange die Verbindung eingerichtet ist, kommuniziert die App mit
+ein. Solange die Verbindung konfiguriert ist, kommuniziert die App mit
 dem Server <strong>aprs.glidernet.org</strong>, um Verkehrsdaten zu empfangen.</p>
 <p>Zusätzlich zur IP-Adresse Ihres Geräts werden noch folgende Daten
 gesendet.</p>
 <ul class="simple">
 <li><p>Ihre aktuelle Position</p></li>
-<li><p>Der Mittelpunkt der in der App angezeigten Karte, falls keine aktuelle
-Position vorliegt</p></li>
+<li><p>Der angezeigte Kartenmittelpunkt, wenn keine aktuelle Position
+verfügbar ist</p></li>
 <li><p>Die Versionsnummer der App und eine zufällige Kennung</p></li>
 </ul>
-<p>Der Server benötigt eine Position, um Verkehrsdaten für die Umgebung zu
-senden. Auf die Datenverarbeitung dieser externen Dienste haben wir
-keinen Einfluss. Genaue Informationen finden Sie auf
+<p>Der Server benötigt eine Position, um Verkehrsdaten für die Umgebung
+senden zu können. Auf die Datenverarbeitung dieser externen Dienste
+haben wir keinen Einfluss. Detaillierte Informationen finden Sie unter
 <strong>www.glidernet.org</strong>.</p>
 </section>
 <section id="andere-server">
@@ -466,7 +466,7 @@ externes. Des informations détaillées sont disponibles sur
 <p>Cette section ne s’applique que si vous ajoutez une connexion à l’Open
 Glider Network. L’application n’établit jamais cette connexion
 d’elle-même. Tant que la connexion est configurée, l’application
-communique avec le serveur <strong>aprs.glidernet.org</strong> pour recevoir des
+communique avec le serveur <strong>aprs.glidernet.org</strong> pour recevoir les
 données de trafic.</p>
 <p>En plus de l’adresse IP de votre appareil, les éléments de données
 suivants seront envoyés.</p>
@@ -476,10 +476,10 @@ suivants seront envoyés.</p>
 récente n’est disponible</p></li>
 <li><p>Le numéro de version de l’application et un identifiant aléatoire</p></li>
 </ul>
-<p>Le serveur a besoin d’une position pour envoyer les données de trafic
-des environs. Nous ne contrôlons pas les pratiques de traitement des
-données de ces services externes. Des informations détaillées sont
-disponibles sur <strong>www.glidernet.org</strong>.</p>
+<p>Le serveur a besoin d’une localisation afin de transmettre des données
+de trafic pour la zone environnante. Nous ne contrôlons pas les
+pratiques de traitement des données de ces services externes. Des
+informations détaillées sont disponibles sur <strong>www.glidernet.org</strong>.</p>
 </section>
 <section id="autres-serveurs">
 <h3>Autres serveurs<a class="headerlink" href="#autres-serveurs" title="Link to this heading"></a></h3>
@@ -571,23 +571,23 @@ questi server esterni. Informazioni più dettagliate possono essere
 trovate su <strong>api.faa.gov</strong>.</p>
 </section>
 </section>
-<section id="id3">
-<h3>2. Open Glider Network<a class="headerlink" href="#id3" title="Link to this heading"></a></h3>
-<p>Questa sezione si applica solo se aggiungi una connessione all’Open
-Glider Network. La app non configura mai questa connessione da sola.
-Finché la connessione è configurata, la app comunica con il server
-<strong>aprs.glidernet.org</strong> per ricevere i dati sul traffico.</p>
+<section id="rete-open-glider">
+<h3>2. Rete Open Glider<a class="headerlink" href="#rete-open-glider" title="Link to this heading"></a></h3>
+<p>Questa sezione si applica solo se aggiungi una connessione alla rete
+Open Glider. L’app non configura mai questa connessione da sola. Finché
+la connessione è configurata, l’app comunica con il server
+<strong>aprs.glidernet.org</strong> per ricevere dati di traffico.</p>
 <p>Oltre all’IP del dispositivo, vengono trasmessi i seguenti dati.</p>
 <ul class="simple">
 <li><p>La tua posizione corrente</p></li>
-<li><p>Il centro della mappa mostrata nella app, se non è disponibile una
+<li><p>Il centro della mappa mostrata nell’app, se non è disponibile una
 posizione recente</p></li>
-<li><p>Il numero di versione della app e un identificativo casuale</p></li>
+<li><p>Il numero di versione dell’app e un identificatore casuale</p></li>
 </ul>
-<p>Il server ha bisogno di una posizione per inviare i dati sul traffico
-della zona circostante. Noi non controlliamo la gestione dei dati di
-questi server esterni. Informazioni più dettagliate possono essere
-trovate su <strong>www.glidernet.org</strong>.</p>
+<p>Il server ha bisogno di una posizione per poter inviare i dati di
+traffico dell’area circostante. Noi non controlliamo la gestione dei
+dati di questi server esterni. Informazioni più dettagliate possono
+essere trovate su <strong>www.glidernet.org</strong>.</p>
 </section>
 <section id="altri-server">
 <h3>Altri server<a class="headerlink" href="#altri-server" title="Link to this heading"></a></h3>
@@ -683,13 +683,13 @@ przetwarzania danych w tych usługach zewnętrznych. Szczegółowe
 informacje można znaleźć na stronie <strong>api.faa.gov</strong>.</p>
 </section>
 </section>
-<section id="id4">
-<h3>2. Open Glider Network<a class="headerlink" href="#id4" title="Link to this heading"></a></h3>
+<section id="siec-open-glider">
+<h3>2. Sieć Open Glider<a class="headerlink" href="#siec-open-glider" title="Link to this heading"></a></h3>
 <p>Ta sekcja ma zastosowanie tylko wtedy, gdy dodasz połączenie z Open
 Glider Network. Aplikacja nigdy nie konfiguruje tego połączenia
 samodzielnie. Dopóki połączenie jest skonfigurowane, aplikacja
 komunikuje się z serwerem <strong>aprs.glidernet.org</strong>, aby odbierać dane o
-ruchu lotniczym.</p>
+ruchu.</p>
 <p>Oprócz adresu IP Twojego urządzenia przesłane zostaną następujące dane.</p>
 <ul class="simple">
 <li><p>Twoja aktualna lokalizacja</p></li>
@@ -697,10 +697,9 @@ ruchu lotniczym.</p>
 dostępna</p></li>
 <li><p>Numer wersji aplikacji i losowy identyfikator</p></li>
 </ul>
-<p>Serwer potrzebuje pozycji, aby przesyłać dane o ruchu lotniczym w
-okolicy. Nie kontrolujemy praktyk przetwarzania danych w tych usługach
-zewnętrznych. Szczegółowe informacje można znaleźć na stronie
-<strong>www.glidernet.org</strong>.</p>
+<p>Serwer potrzebuje lokalizacji, aby przesyłać dane o ruchu w okolicy. Nie
+kontrolujemy praktyk przetwarzania danych w tych usługach zewnętrznych.
+Szczegółowe informacje można znaleźć na stronie <strong>www.glidernet.org</strong>.</p>
 </section>
 <section id="inne-serwery">
 <h3>Inne serwery<a class="headerlink" href="#inne-serwery" title="Link to this heading"></a></h3>
@@ -796,21 +795,21 @@ controlamos las prácticas de manejo de datos de estos servicios
 externos. Puede encontrar información detallada en <strong>api.faa.gov</strong>.</p>
 </section>
 </section>
-<section id="id5">
-<h3>2. Open Glider Network<a class="headerlink" href="#id5" title="Link to this heading"></a></h3>
-<p>Esta sección solo se aplica si usted añade una conexión a Open Glider
-Network. La aplicación nunca configura esta conexión por sí misma.
-Mientras la conexión esté configurada, la aplicación se comunica con el
-servidor <strong>aprs.glidernet.org</strong> para recibir datos de tráfico.</p>
+<section id="red-open-glider">
+<h3>2. Red Open Glider<a class="headerlink" href="#red-open-glider" title="Link to this heading"></a></h3>
+<p>Esta sección solo se aplica si agrega una conexión a la red Open Glider.
+La aplicación nunca configura esta conexión por sí misma. Mientras la
+conexión esté configurada, la aplicación se comunica con el servidor
+<strong>aprs.glidernet.org</strong> para recibir datos de tráfico.</p>
 <p>Además de la dirección IP de su dispositivo, se enviarán los siguientes
 elementos de datos.</p>
 <ul class="simple">
 <li><p>Su ubicación actual</p></li>
-<li><p>El centro del mapa mostrado en la aplicación, si no hay ninguna
+<li><p>El centro del mapa que se muestra en la aplicación, si no hay ninguna
 posición reciente disponible</p></li>
 <li><p>El número de versión de la aplicación y un identificador aleatorio</p></li>
 </ul>
-<p>El servidor necesita una ubicación para enviar los datos de tráfico de
+<p>El servidor necesita una ubicación para poder enviar datos de tráfico de
 los alrededores. No controlamos las prácticas de manejo de datos de
 estos servicios externos. Puede encontrar información detallada en
 <strong>www.glidernet.org</strong>.</p>
@@ -835,8 +834,8 @@ solicitará autorización explícita del usuario antes de abrir cualquier
 sitio o aplicación externa.</p></li>
 </ul>
 </section>
-<section id="id6">
-<h3>Responsable<a class="headerlink" href="#id6" title="Link to this heading"></a></h3>
+<section id="id3">
+<h3>Responsable<a class="headerlink" href="#id3" title="Link to this heading"></a></h3>
 <p>Stefan Kebekus, Wintererstraße 77, 79104 Freiburg im Breisgau, Germany</p>
 </section>
 </section>
