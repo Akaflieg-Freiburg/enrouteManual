@@ -21,11 +21,7 @@ of Android devices are often not interested in after-sales support and provide
 updates only for a very short period of time, if at all.
 
 If a device does not receive regular system updates, the certificates will
-expire after a while, and secure network connections are no longer possible. `As
-covered in the media
-<https://techcrunch.com/2021/09/21/lets-encrypt-root-expiry>`_, many users of
-systems running Android 7.1 (or below) started to experience problems on 30
-September 2021, when an important certificate expired.
+expire after a while, and secure network connections are no longer possible.
 
 When certificates expire, some apps will stop working.  Other app authors prefer
 to hide the complexity of secure communication from their users and write apps
@@ -35,7 +31,9 @@ and manipulation.
 
 **Enroute Flight Navigation** always requires secure connections. If a secure
 connection cannot be established, the app will show an error message and will not
-download maps, weather data or NOTAMs. In that case, please check the following.
+download maps, weather data or NOTAMs. The message is shown only once after the
+app is started, and never during flight. If you see it, please check the
+following.
 
 - Make sure that date and time of your device are set correctly.
 - If your Wi-Fi network requires you to log in on a web page, do that first.
